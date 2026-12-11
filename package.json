@@ -1,7 +1,7 @@
 {
   "name": "geotrainer",
   "version": "1.0.0",
-  "description": "",
+  "description": "Bollard: Geo Clue Trainer — GeoGuessr training PWA",
   "main": "index.js",
   "scripts": {
     "dev": "vite",
@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "keywords": [],
-  "author": "",
+  "author": "Gidrok Apps",
   "license": "ISC",
   "dependencies": {
     "preact": "^11.3.0"

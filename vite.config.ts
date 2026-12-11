@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon-192.png', 'icon-512.png'],
       manifest: {
-        name: 'GeoTrainer — GeoGuessr training',
-        short_name: 'GeoTrainer',
+        name: 'Bollard: Geo Clue Trainer',
+        short_name: 'Bollard',
         description: 'Train for GeoGuessr: scripts, place names, sun and real street photos',
         theme_color: '#0f1218',
         background_color: '#0f1218',

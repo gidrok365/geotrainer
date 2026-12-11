@@ -119,8 +119,8 @@ function Home({ go }: { go: (r: Route) => void }) {
       <header class="hero">
         <div class="hero-top">
           <div>
-            <div class="brand">GeoTrainer</div>
-            <div class="tag">{lang === 'ru' ? 'Тренировка для GeoGuessr' : 'GeoGuessr training'}</div>
+            <div class="brand">Bollard</div>
+            <div class="tag">{lang === 'ru' ? 'Geo Clue Trainer · тренировка для GeoGuessr' : 'Geo Clue Trainer for GeoGuessr'}</div>
           </div>
           <button class="lang" onClick={() => setState({ lang: lang === 'ru' ? 'en' : 'ru' })}>{lang === 'ru' ? 'EN' : 'RU'}</button>
         </div>
@@ -373,8 +373,8 @@ function Settings({ go: _go }: { go: (r: Route) => void }) {
           }}>{lang === 'ru' ? 'Сбросить' : 'Reset'}</button>
         </div>
         <p class="about">{lang === 'ru'
-          ? 'Тестовая версия. Фото улиц: Mapillary, лицензия CC BY-SA 4.0, автор указан на каждом фото. Вывески и схемы нарисованы приложением.'
-          : 'Test build. Street photos: Mapillary, CC BY-SA 4.0, author credited on each photo. Signs and diagrams are drawn by the app.'}</p>
+          ? 'Тестовая версия. Фото улиц: Mapillary, лицензия CC BY-SA 4.0, автор указан на каждом фото. Вывески и схемы нарисованы приложением. Разработчик: Gidrok Apps.'
+          : 'Test build. Street photos: Mapillary, CC BY-SA 4.0, author credited on each photo. Signs and diagrams are drawn by the app. Developer: Gidrok Apps.'}</p>
       </div>
     </main>
   )
@@ -386,7 +386,7 @@ function Paywall({ onClose }: { onClose: () => void }) {
     <div class="sheet-bg" onClick={onClose}>
       <div class="sheet paywall" onClick={e => e.stopPropagation()}>
         <div class="pw-star">★</div>
-        <h2>GeoTrainer {tr(S.premium, lang)}</h2>
+        <h2>Bollard {tr(S.premium, lang)}</h2>
         <ul>{PREMIUM_FEATURES.map((f, i) => <li key={i}>{tr(f, lang)}</li>)}</ul>
         <button class="btn primary wide" onClick={() => { setState({ premium: true }); onClose() }}>{tr(S.unlockTest, lang)}</button>
         <button class="btn ghost wide" onClick={onClose}>{tr(S.close, lang)}</button>
