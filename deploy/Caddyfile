@@ -1,0 +1,15 @@
+# Замени домен. Нет домена? Используй sslip.io: geo.<IP-через-дефисы>.sslip.io, напр. geo.51-75-10-20.sslip.io
+geo.51-75-10-20.sslip.io {
+	root * /srv/geotrainer
+	encode zstd gzip
+
+	@assets path /assets/*
+	header @assets Cache-Control "public, max-age=31536000, immutable"
+	@photos path /photos/*
+	header @photos Cache-Control "public, max-age=2592000"
+	header /sw.js Cache-Control "no-cache"
+	header /photos.json Cache-Control "no-cache"
+
+	try_files {path} /index.html
+	file_server
+}
