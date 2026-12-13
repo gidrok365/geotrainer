@@ -1,0 +1,207 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "/v1/lessons/lesson_01"
+ },
+ "status": 200,
+ "response": {
+  "id": "lesson_01",
+  "level": "beginner",
+  "title": {
+   "en": "Left or right? Driving sides of the world",
+   "ru": "Лево или право? Сторона движения"
+  },
+  "status": "ready",
+  "position": 1,
+  "selector": {
+   "tags": [
+    "driving_side"
+   ],
+   "types": [
+    "compare_countries"
+   ]
+  },
+  "objectives": {
+   "en": "Know which countries drive on the left",
+   "ru": "Знать страны с левосторонним движением"
+  },
+  "exercise_ids": [
+   "ex_eb4ecf80c49cac73",
+   "ex_6f7a771cbf3fd979",
+   "ex_d66e9081643d1805",
+   "ex_1bb756a7014c8662",
+   "ex_07532af67d56a803",
+   "ex_d7cc5776340410c4",
+   "ex_b8cb1c3679574d54",
+   "ex_8f478437110a0ba8",
+   "ex_6df0b256f7bb3f5c",
+   "ex_cbac3b56eab29da2",
+   "ex_22275baf40b76ca5",
+   "ex_e4477e59c0640997",
+   "ex_78fd0ac39987319d",
+   "ex_10765a6be9e31dca",
+   "ex_f6e0f288a23afd0a"
+  ],
+  "exercise_count": 15,
+  "skill_category": "country_comparison",
+  "target_exercises": 15,
+  "exercises": [
+   {
+    "id": "ex_eb4ecf80c49cac73",
+    "tags": [
+     "BR",
+     "SR",
+     "driving_side"
+    ],
+    "type": "compare_countries",
+    "level": "beginner",
+    "media": null,
+    "prompt": {
+     "en": "Brazil or Suriname: which one drives on the left?",
+     "ru": "Бразилия или Суринам: где левостороннее движение?"
+    },
+    "options": [
+     {
+      "id": "a",
+      "label": {
+       "en": "Brazil",
+       "ru": "Бразилия"
+      },
+      "value": "BR"
+     },
+     {
+      "id": "b",
+      "label": {
+       "en": "Suriname",
+       "ru": "Суринам"
+      },
+      "value": "SR"
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://gitlab.com/restcountries/restcountries",
+      "type": "dataset",
+      "title": "REST Countries",
+      "license": "MPL-2.0 (REST Countries project)"
+     },
+     {
+      "url": "https://gitlab.com/restcountries/restcountries",
+      "type": "dataset",
+      "title": "REST Countries",
+      "license": "MPL-2.0 (REST Countries project)"
+     }
+    ],
+    "evidence": {
+     "facts_used": [
+      "driving_side"
+     ],
+     "verification": "verified"
+    },
+    "qa_report": {
+     "errors": [],
+     "warnings": [],
+     "checks_version": 1
+    },
+    "qa_status": "auto_verified",
+    "difficulty": 2,
+    "explanation": {
+     "en": "Suriname drives on the left, Brazil on the right.",
+     "ru": "В стране Суринам левостороннее движение, в стране Бразилия — правостороннее."
+    },
+    "country_code": "SR",
+    "answer_format": "single_choice",
+    "image_license": null,
+    "correct_answer": {
+     "country_code": "SR"
+    },
+    "schema_version": "1.0",
+    "skill_category": "country_comparison",
+    "correct_option_id": "b",
+    "distractor_option_ids": [
+     "a"
+    ],
+    "version": 1,
+    "updated_at": "2026-12-13T05:21:52.771824+00:00"
+   },
+   {
+    "id": "ex_6f7a771cbf3fd979",
+    "tags": [
+     "RW",
+     "UG",
+     "driving_side"
+    ],
+    "type": "compare_countries",
+    "level": "beginner",
+    "media": null,
+    "prompt": {
+     "en": "Rwanda or Uganda: which one drives on the left?",
+     "ru": "Руанда или Уганда: где левостороннее движение?"
+    },
+    "options": [
+     {
+      "id": "a",
+      "label": {
+       "en": "Uganda",
+       "ru": "Уганда"
+      },
+      "value": "UG"
+     },
+     {
+      "id": "b",
+      "label": {
+       "en": "Rwanda",
+       "ru": "Руанда"
+      },
+      "value": "RW"
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://gitlab.com/restcountries/restcountries",
+      "type": "dataset",
+      "title": "REST Countries",
+      "license": "MPL-2.0 (REST Countries project)"
+     },
+     {
+      "url": "https://gitlab.com/restcountries/restcountries",
+      "type": "dataset",
+      "title": "REST Countries",
+      "license": "MPL-2.0 (REST Countries project)"
+     }
+    ],
+    "evidence": {
+     "facts_used": [
+      "driving_side"
+     ],
+     "verification": "verified"
+    },
+    "qa_report": {
+     "errors": [],
+     "warnings": [],
+     "checks_version": 1
+    },
+    "qa_status": "auto_verified",
+    "difficulty": 2,
+    "explanation": {
+     "en": "Uganda drives on the left, Rwanda on the right.",
+     "ru": "В стране Уганда левостороннее движение, в стране Руанда — правостороннее."
+    },
+    "country_code": "UG",
+    "answer_format": "single_choice",
+    "image_license": null,
+    "correct_answer": {
+     "country_code": "UG"
+    },
+    "schema_version": "1.0",
+    "skill_category": "country_comparison",
+    "correct_option_id": "a",
+    "distractor_option_ids": [
+     "b"
+    ],
+    "version": 1,
+    "updated_at": "2026-12-13T05:21:52.754533+00:00"
+   }
+  ]
+ }
+}

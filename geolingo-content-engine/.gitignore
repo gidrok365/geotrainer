@@ -1,0 +1,11 @@
+data/cache/
+data/media/
+data/harvest/raw/
+*.db
+__pycache__/
+*.pyc
+.pytest_cache/
+admin-ui/node_modules/
+admin-ui/dist/
+geolingo/admin_static/
+.env

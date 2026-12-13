@@ -1,0 +1,713 @@
+{
+ "_meta": {
+  "status": "editorial_draft",
+  "note": "Original explanations written for GeoLingo. Research used public references (Wikipedia, Wikidata, official road-sign regulations, community guides such as Plonk It and GeoHints) but no text was copied. Every clue must be confirmed by a reviewer before it is shown as a fact; exercises built from these clues start with qa_status=needs_review."
+ },
+ "distinctive_letters": {
+  "pl": {
+   "letters": "ą ć ę ł ń ó ś ź ż",
+   "tip": "Ł (L with a stroke) and Ż/Ź are strong Polish markers."
+  },
+  "cs": {
+   "letters": "č ď ě ň ř š ť ů ž",
+   "tip": "Ř and Ů exist only in Czech."
+  },
+  "sk": {
+   "letters": "ä č ď ľ ĺ ň ô ŕ š ť ž",
+   "tip": "Ľ, Ĺ, Ŕ and Ô point to Slovak rather than Czech."
+  },
+  "ro": {
+   "letters": "ă â î ș ț",
+   "tip": "Ș and Ț (comma below) are Romanian."
+  },
+  "hu": {
+   "letters": "á é í ó ö ő ú ü ű",
+   "tip": "The double acute Ő and Ű are unique to Hungarian."
+  },
+  "tr": {
+   "letters": "ç ğ ı İ ö ş ü",
+   "tip": "Dotless ı and dotted İ, plus Ğ, mark Turkish."
+  },
+  "lt": {
+   "letters": "ą č ę ė į š ų ū ž",
+   "tip": "Ė and Į/Ų are Lithuanian; Latvian uses ā ē ī ū with macrons and ķ ļ ņ."
+  },
+  "lv": {
+   "letters": "ā č ē ģ ī ķ ļ ņ š ū ž",
+   "tip": "Macrons (ā ē ī ū) and cedilla letters ķ ļ ņ ģ are Latvian."
+  },
+  "es": {
+   "letters": "ñ á é í ó ú ü",
+   "tip": "Ñ is the classic Spanish marker (also used in some other languages)."
+  },
+  "pt": {
+   "letters": "ã õ ç á â ê ô à",
+   "tip": "Ã and Õ (tilde on vowels) point to Portuguese."
+  },
+  "de": {
+   "letters": "ä ö ü ß",
+   "tip": "ß is used in Germany and Austria but not in Switzerland."
+  },
+  "sv": {
+   "letters": "å ä ö",
+   "tip": "Å with Ä/Ö suggests Swedish or Finnish; Danish and Norwegian use Æ and Ø instead of Ä/Ö."
+  },
+  "da": {
+   "letters": "æ ø å",
+   "tip": "Æ and Ø point to Danish or Norwegian."
+  },
+  "is": {
+   "letters": "þ ð æ ö",
+   "tip": "Þ and Ð are Icelandic."
+  },
+  "vi": {
+   "letters": "ă â đ ê ô ơ ư + tone marks",
+   "tip": "Stacked diacritics and Đ/Ư/Ơ mean Vietnamese."
+  },
+  "uk": {
+   "letters": "і ї є ґ",
+   "tip": "Cyrillic with і, ї, є is Ukrainian, not Russian."
+  },
+  "be": {
+   "letters": "і ў",
+   "tip": "Ў (short u) is Belarusian."
+  },
+  "sr": {
+   "letters": "ђ ј љ њ ћ џ",
+   "tip": "Ј, Љ, Њ, Ћ, Ђ, Џ are Serbian Cyrillic; Macedonian has ѓ ќ ѕ instead of ђ ћ."
+  },
+  "mk": {
+   "letters": "ѓ ѕ ј љ њ ќ џ",
+   "tip": "Ѓ and Ќ are Macedonian."
+  },
+  "bg": {
+   "letters": "ъ щ ь ю я",
+   "tip": "Bulgarian has no ы or э; frequent Ъ inside words is typical."
+  },
+  "ru": {
+   "letters": "ы э ё ъ",
+   "tip": "Ы and Э are common in Russian but absent from Bulgarian and Ukrainian."
+  },
+  "kk": {
+   "letters": "ә ғ қ ң ө ұ ү һ і",
+   "tip": "Ә, Қ, Ң, Ө, Ұ mark Kazakh Cyrillic."
+  },
+  "mn": {
+   "letters": "ө ү",
+   "tip": "Cyrillic with Ө and Ү but none of the Kazakh extras suggests Mongolian."
+  }
+ },
+ "countries": {
+  "JP": {
+   "plates": {
+    "text": "Small, near-square plates; private cars white with green characters, kei cars yellow with black characters.",
+    "confidence": "high"
+   },
+   "road_markings": {
+    "text": "White centre lines; a solid yellow centre line marks a no-overtaking section.",
+    "confidence": "medium"
+   },
+   "poles": {
+    "text": "Very dense overhead wiring on concrete utility poles, often with yellow-black striped guards at the base.",
+    "confidence": "medium"
+   },
+   "architecture": {
+    "text": "Compact detached houses, tiled roofs, narrow streets, vending machines everywhere.",
+    "confidence": "medium"
+   },
+   "key_clues": [
+    "Japanese text (kanji + kana)",
+    "left-hand traffic",
+    "dense utility wires"
+   ]
+  },
+  "KR": {
+   "road_markings": {
+    "text": "Yellow centre lines separate opposing traffic.",
+    "confidence": "high"
+   },
+   "architecture": {
+    "text": "Large numbered apartment towers and dense multi-storey shop buildings with many signs.",
+    "confidence": "medium"
+   },
+   "key_clues": [
+    "Hangul text (round circles and squares in syllable blocks)",
+    "right-hand traffic"
+   ]
+  },
+  "TW": {
+   "key_clues": [
+    "Traditional Chinese characters",
+    "very many scooters",
+    "right-hand traffic"
+   ],
+   "architecture": {
+    "text": "Narrow multi-storey shophouses with covered arcades at street level.",
+    "confidence": "medium"
+   }
+  },
+  "TH": {
+   "plates": {
+    "text": "White plates with black Thai characters and the province name written underneath.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Thai script (looped letters without spaces between words)",
+    "left-hand traffic"
+   ],
+   "nature": {
+    "text": "Tropical vegetation: palms, banana plants, rice fields in the countryside.",
+    "confidence": "medium"
+   }
+  },
+  "MY": {
+   "plates": {
+    "text": "Black plates with white characters are standard for private cars.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Malay in Latin script",
+    "left-hand traffic"
+   ]
+  },
+  "ID": {
+   "plates": {
+    "text": "Historically black plates with white characters; a switch to white plates with black characters began in 2022.",
+    "confidence": "medium"
+   },
+   "key_clues": [
+    "Indonesian in Latin script",
+    "left-hand traffic",
+    "many motorbikes"
+   ]
+  },
+  "PH": {
+   "key_clues": [
+    "English and Filipino signs",
+    "right-hand traffic",
+    "jeepneys and tricycles"
+   ]
+  },
+  "IN": {
+   "plates": {
+    "text": "Private vehicles white with black characters; commercial vehicles yellow with black characters.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Devanagari or other Indic scripts together with English",
+    "left-hand traffic",
+    "auto-rickshaws"
+   ]
+  },
+  "RU": {
+   "plates": {
+    "text": "White plates with black characters; a small field on the right shows the region number and the Russian flag.",
+    "confidence": "high"
+   },
+   "architecture": {
+    "text": "Soviet-era panel apartment blocks are common in cities and towns.",
+    "confidence": "medium"
+   },
+   "nature": {
+    "text": "Birch and conifer forests across central and northern regions.",
+    "confidence": "medium"
+   },
+   "key_clues": [
+    "Cyrillic with ы and э",
+    "right-hand traffic"
+   ]
+  },
+  "UA": {
+   "plates": {
+    "text": "European-style plates with a blue band on the left containing the Ukrainian flag and the code UA.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Cyrillic with і, ї, є",
+    "right-hand traffic"
+   ]
+  },
+  "BG": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Bulgarian Cyrillic",
+    "EU plates (code BG)"
+   ]
+  },
+  "RS": {
+   "plates": {
+    "text": "European-style plates with a blue band labelled SRB; Serbia is not an EU member, so there are no EU stars.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Both Cyrillic and Latin script on signs",
+    "right-hand traffic"
+   ]
+  },
+  "TR": {
+   "plates": {
+    "text": "White plates with a blue band on the left showing TR (no EU stars).",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Turkish letters ı, ğ, ş",
+    "right-hand traffic"
+   ]
+  },
+  "DE": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "bollards": {
+    "text": "White delineator posts with a black band and a rectangular reflector.",
+    "confidence": "high"
+   },
+   "signs": {
+    "text": "Town-entry signs are yellow rectangles with black lettering.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "German language (ß, ä, ö, ü)",
+    "yellow town signs"
+   ]
+  },
+  "FR": {
+   "plates": {
+    "text": "EU plates with a second blue band on the right showing a regional logo and department number.",
+    "confidence": "high"
+   },
+   "signs": {
+    "text": "Town-entry signs are white with a red border.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "French language",
+    "blue bands on both ends of plates"
+   ]
+  },
+  "IT": {
+   "plates": {
+    "text": "EU plates with blue bands on both ends (country code left, year and province area right).",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Italian language",
+    "terracotta roofs and stucco facades"
+   ]
+  },
+  "ES": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "architecture": {
+    "text": "White or ochre houses with terracotta roofs, especially in the south.",
+    "confidence": "medium"
+   },
+   "key_clues": [
+    "Spanish (ñ) and in some regions Catalan, Basque or Galician",
+    "dry landscapes in the interior"
+   ]
+  },
+  "PT": {
+   "plates": {
+    "text": "EU plates with an extra yellow band on the right showing year and month of registration.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Portuguese (ã, õ)",
+    "patterned stone pavements (calçada)"
+   ]
+  },
+  "GB": {
+   "plates": {
+    "text": "White front plate, yellow rear plate, black characters.",
+    "confidence": "high"
+   },
+   "road_markings": {
+    "text": "Double yellow lines along the kerb mark parking restrictions.",
+    "confidence": "high"
+   },
+   "architecture": {
+    "text": "Brick terraced houses and chimneys.",
+    "confidence": "medium"
+   },
+   "key_clues": [
+    "left-hand traffic",
+    "yellow rear plates"
+   ]
+  },
+  "NL": {
+   "plates": {
+    "text": "Yellow plates (front and rear) with black characters and an EU band.",
+    "confidence": "high"
+   },
+   "nature": {
+    "text": "Very flat terrain, canals, red-asphalt cycle paths.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Dutch language (ij)",
+    "yellow plates",
+    "flat landscape with brick houses"
+   ]
+  },
+  "SE": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "signs": {
+    "text": "Warning signs are yellow triangles with a red border.",
+    "confidence": "high"
+   },
+   "architecture": {
+    "text": "Red-painted wooden houses with white trim in the countryside.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Swedish (å, ä, ö)",
+    "yellow warning signs"
+   ]
+  },
+  "PL": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "signs": {
+    "text": "Warning signs are yellow triangles with a red border.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Polish letters (ł, ż, ą, ę)",
+    "yellow warning signs"
+   ]
+  },
+  "CZ": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Czech letters ř, ů, ě"
+   ]
+  },
+  "RO": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Romanian letters ș, ț, ă"
+   ]
+  },
+  "HU": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Hungarian letters ő, ű and very long words"
+   ]
+  },
+  "LT": {
+   "plates": {
+    "text": "EU-format plates: white plate with a blue band on the left showing the EU stars and the country code.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Lithuanian letters ė, į, ų"
+   ]
+  },
+  "US": {
+   "plates": {
+    "text": "Plates differ by state; many states require only a rear plate.",
+    "confidence": "high"
+   },
+   "road_markings": {
+    "text": "Yellow centre lines separate opposing traffic; white lines mark lanes and edges.",
+    "confidence": "high"
+   },
+   "signs": {
+    "text": "Warning signs are yellow diamonds; regulatory signs are white rectangles.",
+    "confidence": "high"
+   },
+   "poles": {
+    "text": "Wooden utility poles are very common.",
+    "confidence": "medium"
+   },
+   "key_clues": [
+    "yellow centre lines",
+    "yellow diamond warning signs",
+    "English"
+   ]
+  },
+  "MX": {
+   "key_clues": [
+    "Spanish",
+    "speed bumps (topes)",
+    "right-hand traffic"
+   ],
+   "plates": {
+    "text": "Plates differ by state.",
+    "confidence": "high"
+   }
+  },
+  "BR": {
+   "plates": {
+    "text": "Mercosur-format plates (white with a blue top band showing BRASIL) introduced from 2018; older plates are grey.",
+    "confidence": "high"
+   },
+   "road_markings": {
+    "text": "Yellow centre lines separate opposing traffic.",
+    "confidence": "medium"
+   },
+   "key_clues": [
+    "Portuguese (ã, õ, ç)",
+    "right-hand traffic"
+   ]
+  },
+  "AR": {
+   "plates": {
+    "text": "Mercosur-format plates (white with a blue top band) for new registrations since 2016; older plates are black with white characters.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Spanish",
+    "right-hand traffic"
+   ]
+  },
+  "UY": {
+   "plates": {
+    "text": "Mercosur-format plates (white with a blue top band).",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Spanish",
+    "flat grassland"
+   ]
+  },
+  "CL": {
+   "key_clues": [
+    "Spanish",
+    "Andes visible in many central regions"
+   ],
+   "nature": {
+    "text": "Very long country: desert in the north, Mediterranean centre, wet forests in the south.",
+    "confidence": "high"
+   }
+  },
+  "CO": {
+   "plates": {
+    "text": "Private car plates are yellow with black characters.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "Spanish",
+    "yellow plates",
+    "mountainous terrain"
+   ]
+  },
+  "PE": {
+   "key_clues": [
+    "Spanish",
+    "desert coast and Andean highlands"
+   ]
+  },
+  "EC": {
+   "key_clues": [
+    "Spanish",
+    "Andean highlands and tropical lowlands"
+   ]
+  },
+  "AU": {
+   "signs": {
+    "text": "Warning signs are yellow diamonds.",
+    "confidence": "high"
+   },
+   "nature": {
+    "text": "Eucalyptus trees; red soil in the interior.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "left-hand traffic",
+    "yellow diamond warning signs",
+    "English"
+   ]
+  },
+  "ZA": {
+   "road_markings": {
+    "text": "Yellow lines mark the road edges / shoulders.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "left-hand traffic",
+    "yellow edge lines",
+    "English and Afrikaans signs"
+   ]
+  },
+  "KE": {
+   "plates": {
+    "text": "White front plate and yellow rear plate.",
+    "confidence": "high"
+   },
+   "key_clues": [
+    "left-hand traffic",
+    "English and Swahili",
+    "red soil"
+   ]
+  }
+ },
+ "confusable_pairs": [
+  [
+   "ES",
+   "PT",
+   "Spanish vs Portuguese spelling (ñ vs ã/õ), Portuguese plates have a yellow band."
+  ],
+  [
+   "BR",
+   "PT",
+   "Same language; Brazil uses Mercosur plates and tropical vegetation."
+  ],
+  [
+   "AR",
+   "UY",
+   "Both Spanish and Mercosur plates; Uruguay is flatter and smaller."
+  ],
+  [
+   "AR",
+   "CL",
+   "Both Spanish; Chile is long and narrow with the Andes always near."
+  ],
+  [
+   "CZ",
+   "SK",
+   "Check letters: ř/ů (Czech) vs ľ/ô (Slovak)."
+  ],
+  [
+   "RS",
+   "BG",
+   "Serbian Cyrillic has ј/љ/њ; Bulgaria uses EU plates."
+  ],
+  [
+   "RS",
+   "MK",
+   "Macedonian Cyrillic has ѓ/ќ; Serbian has ђ/ћ."
+  ],
+  [
+   "RU",
+   "UA",
+   "Ukrainian has і/ї/є; Russian has ы/э."
+  ],
+  [
+   "RU",
+   "KZ",
+   "Kazakh Cyrillic adds ә, қ, ң, ө, ұ."
+  ],
+  [
+   "RU",
+   "BY",
+   "Belarusian has ў and і."
+  ],
+  [
+   "MY",
+   "ID",
+   "Both drive left and use Latin script; Malaysian private plates are black."
+  ],
+  [
+   "KE",
+   "UG",
+   "Both drive left in East Africa; Kenya's rear plates are yellow."
+  ],
+  [
+   "KE",
+   "TZ",
+   "Both drive left; look at plates and Swahili vs English signage."
+  ],
+  [
+   "AU",
+   "NZ",
+   "Both drive left; Australia has yellow diamond warning signs and drier landscapes."
+  ],
+  [
+   "US",
+   "CA",
+   "Canada uses metric speed signs and often bilingual (English/French) text."
+  ],
+  [
+   "NL",
+   "BE",
+   "Dutch-language signs in both; Dutch plates are yellow, Belgian plates are white with red characters."
+  ],
+  [
+   "SE",
+   "NO",
+   "Swedish uses ä/ö, Norwegian æ/ø."
+  ],
+  [
+   "SE",
+   "FI",
+   "Finnish words have many double vowels and no å in native words."
+  ],
+  [
+   "LT",
+   "LV",
+   "Lithuanian ė/į/ų vs Latvian macrons ā/ē/ī/ū."
+  ],
+  [
+   "HU",
+   "RO",
+   "Hungarian ő/ű vs Romanian ș/ț."
+  ],
+  [
+   "PE",
+   "EC",
+   "Both Spanish-speaking Andean countries."
+  ],
+  [
+   "CO",
+   "EC",
+   "Colombia's private plates are yellow."
+  ],
+  [
+   "MX",
+   "GT",
+   "Both Spanish-speaking; check plates and landscape."
+  ],
+  [
+   "TH",
+   "LA",
+   "Thai and Lao scripts look related; Lao letters are rounder with fewer loops."
+  ],
+  [
+   "TW",
+   "HK",
+   "Both use Traditional Chinese; Hong Kong drives on the left."
+  ],
+  [
+   "JP",
+   "KR",
+   "Kana vs Hangul; Japan drives on the left."
+  ],
+  [
+   "IN",
+   "BD",
+   "Both drive left; Bangladesh uses Bengali script."
+  ],
+  [
+   "DE",
+   "AT",
+   "Same language; Austria's plates have red-white-red flag bands."
+  ],
+  [
+   "FR",
+   "BE",
+   "French-language signs in both; Belgian plates are white with red characters."
+  ]
+ ]
+}

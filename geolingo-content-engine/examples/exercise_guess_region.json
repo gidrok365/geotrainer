@@ -1,0 +1,116 @@
+{
+ "id": "ex_080d15b7009ae66b",
+ "tags": [
+  "KR",
+  "world_subregion"
+ ],
+ "type": "guess_region",
+ "level": "beginner",
+ "media": {
+  "kind": "photo",
+  "source": "mapillary",
+  "is_pano": null,
+  "license": "CC-BY-SA-4.0",
+  "image_url": "/media/mapillary/KR/1323759568174720.jpg",
+  "source_url": "https://www.mapillary.com/app/?pKey=1323759568174720",
+  "attribution": "rororiro / Mapillary, CC BY-SA 4.0",
+  "location_id": "loc_1bec033fa2e21595"
+ },
+ "prompt": {
+  "en": "In which part of the world was this photo taken?",
+  "ru": "В какой части света сделано это фото?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": "South-Eastern Asia",
+    "ru": "Юго-Восточная Азия"
+   },
+   "value": "South-Eastern Asia"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": "Eastern Asia",
+    "ru": "Восточная Азия"
+   },
+   "value": "Eastern Asia"
+  },
+  {
+   "id": "c",
+   "label": {
+    "en": "North America",
+    "ru": "Северная Америка"
+   },
+   "value": "North America"
+  },
+  {
+   "id": "d",
+   "label": {
+    "en": "Northern Africa",
+    "ru": "Северная Африка"
+   },
+   "value": "Northern Africa"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.mapillary.com/app/?pKey=1323759568174720",
+   "type": "image_source",
+   "title": "Image location from source metadata",
+   "license": "CC-BY-SA-4.0"
+  },
+  {
+   "url": "https://gitlab.com/restcountries/restcountries",
+   "type": "dataset",
+   "title": "REST Countries",
+   "license": "MPL-2.0 (REST Countries project)"
+  },
+  {
+   "url": "https://github.com/unicode-org/cldr-json",
+   "type": "dataset",
+   "title": "Unicode CLDR territoryInfo",
+   "license": "Unicode-3.0"
+  },
+  {
+   "url": "https://www.naturalearthdata.com/",
+   "type": "dataset",
+   "title": "Natural Earth",
+   "license": "Public domain"
+  }
+ ],
+ "evidence": {
+  "region_level": "world_subregion",
+  "verification": "verified"
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [],
+  "checks_version": 1
+ },
+ "qa_status": "auto_verified",
+ "difficulty": 1,
+ "explanation": {
+  "en": "The photo is from South Korea, which belongs to Eastern Asia.",
+  "ru": "Фото из страны Южная Корея, она относится к региону «Восточная Азия»."
+ },
+ "location_id": "loc_1bec033fa2e21595",
+ "country_code": "KR",
+ "answer_format": "single_choice",
+ "image_license": "CC-BY-SA-4.0",
+ "correct_answer": {
+  "region": "Eastern Asia",
+  "region_level": "world_subregion"
+ },
+ "schema_version": "1.0",
+ "skill_category": "regional_knowledge",
+ "correct_option_id": "b",
+ "distractor_option_ids": [
+  "a",
+  "c",
+  "d"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:21:51.798377+00:00"
+}

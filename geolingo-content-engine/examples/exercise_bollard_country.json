@@ -1,0 +1,97 @@
+{
+ "id": "ex_ef8c22e592f846da",
+ "tags": [
+  "DE",
+  "bollards"
+ ],
+ "type": "bollard_country",
+ "level": "beginner",
+ "media": null,
+ "prompt": {
+  "en": "Clue (roadside posts (bollards)): “White delineator posts with a black band and a rectangular reflector.” Which country matches?",
+  "ru": "Подсказка (придорожные столбики): «White delineator posts with a black band and a rectangular reflector.» Какой стране это соответствует?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": "Russia",
+    "ru": "Россия"
+   },
+   "value": "RU"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": "Albania",
+    "ru": "Албания"
+   },
+   "value": "AL"
+  },
+  {
+   "id": "c",
+   "label": {
+    "en": "Bosnia and Herzegovina",
+    "ru": "Босния и Герцеговина"
+   },
+   "value": "BA"
+  },
+  {
+   "id": "d",
+   "label": {
+    "en": "Germany",
+    "ru": "Германия"
+   },
+   "value": "DE"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Germany",
+   "type": "research",
+   "title": "Wikipedia: Germany",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Germany",
+   "type": "research",
+   "title": "Wikipedia: Vehicle registration plates of Germany",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "evidence": {
+  "editorial": "bollards",
+  "verification": "unverified",
+  "clue_confidence": "high",
+  "needs_translation": true
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [
+   "uses_unverified_or_editorial_content"
+  ],
+  "checks_version": 1
+ },
+ "qa_status": "needs_review",
+ "difficulty": 2,
+ "explanation": {
+  "en": "Germany: White delineator posts with a black band and a rectangular reflector.",
+  "ru": "Германия: [EN, нужен перевод] White delineator posts with a black band and a rectangular reflector."
+ },
+ "country_code": "DE",
+ "answer_format": "single_choice",
+ "image_license": null,
+ "correct_answer": {
+  "country_code": "DE"
+ },
+ "schema_version": "1.0",
+ "skill_category": "road_furniture",
+ "correct_option_id": "d",
+ "distractor_option_ids": [
+  "a",
+  "b",
+  "c"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:23:07.100098+00:00"
+}

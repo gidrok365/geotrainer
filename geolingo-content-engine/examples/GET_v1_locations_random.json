@@ -1,0 +1,95 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "/v1/locations/random?count=3&seed=1"
+ },
+ "status": 200,
+ "response": [
+  {
+   "id": "loc_7198bcc94f2190c2",
+   "source": "mapillary",
+   "source_image_id": "2075188736712013",
+   "source_url": "https://www.mapillary.com/app/?pKey=2075188736712013",
+   "image_url": "/media/mapillary/PL/2075188736712013.jpg",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "ondrejlopatka / Mapillary, CC BY-SA 4.0",
+   "lat": null,
+   "lon": null,
+   "country_code": "PL",
+   "country_confidence": 0.95,
+   "region_name": null,
+   "landscape": "suburban",
+   "difficulty": 4,
+   "quality_score": 1.0,
+   "status": "auto_checked",
+   "features": null,
+   "coord_source": "none",
+   "heading": null,
+   "captured_at": null,
+   "is_pano": null,
+   "country_method": "sampling_bbox",
+   "region_code": null,
+   "duplicate_of": null,
+   "metadata": {
+    "width": 1024,
+    "height": 768,
+    "import": "geotrainer_bundle",
+    "bundle_file": "photos/PL/2075188736712013.jpg",
+    "quality_reasons": [],
+    "country_evidence": {
+     "min_border_km": 41.72
+    },
+    "difficulty_factors": {
+     "settlement": "suburban",
+     "confusables": 5,
+     "visible_text": false,
+     "script_shared_by": 141
+    }
+   }
+  },
+  {
+   "id": "loc_2f9d1f4217672836",
+   "source": "mapillary",
+   "source_image_id": "908588876353130",
+   "source_url": "https://www.mapillary.com/app/?pKey=908588876353130",
+   "image_url": "/media/mapillary/RU/908588876353130.jpg",
+   "license": "CC-BY-SA-4.0",
+   "attribution": "talpidae / Mapillary, CC BY-SA 4.0",
+   "lat": null,
+   "lon": null,
+   "country_code": "RU",
+   "country_confidence": 0.95,
+   "region_name": null,
+   "landscape": "rural",
+   "difficulty": 4,
+   "quality_score": 0.85,
+   "status": "auto_checked",
+   "features": null,
+   "coord_source": "none",
+   "heading": null,
+   "captured_at": null,
+   "is_pano": null,
+   "country_method": "sampling_bbox",
+   "region_code": null,
+   "duplicate_of": null,
+   "metadata": {
+    "width": 1024,
+    "height": 768,
+    "import": "geotrainer_bundle",
+    "bundle_file": "photos/RU/908588876353130.jpg",
+    "quality_reasons": [
+     "soft"
+    ],
+    "country_evidence": {
+     "min_border_km": 43.52
+    },
+    "difficulty_factors": {
+     "settlement": "rural",
+     "confusables": 5,
+     "visible_text": false,
+     "script_shared_by": 10
+    }
+   }
+  }
+ ]
+}

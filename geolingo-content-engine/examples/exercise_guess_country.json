@@ -1,0 +1,131 @@
+{
+ "id": "ex_013d16d458d7d206",
+ "tags": [
+  "PT",
+  "Europe"
+ ],
+ "tips": [
+  {
+   "text": "Portuguese (ã, õ)",
+   "status": "editorial_draft"
+  },
+  {
+   "text": "patterned stone pavements (calçada)",
+   "status": "editorial_draft"
+  }
+ ],
+ "type": "guess_country",
+ "level": "expert",
+ "media": {
+  "kind": "photo",
+  "source": "mapillary",
+  "is_pano": null,
+  "license": "CC-BY-SA-4.0",
+  "image_url": "/media/mapillary/PT/2042908379182186.jpg",
+  "source_url": "https://www.mapillary.com/app/?pKey=2042908379182186",
+  "attribution": "sashazykov / Mapillary, CC BY-SA 4.0",
+  "location_id": "loc_1e22a859a4144474"
+ },
+ "prompt": {
+  "en": "In which country was this photo taken?",
+  "ru": "В какой стране сделано это фото?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": "Portugal",
+    "ru": "Португалия"
+   },
+   "value": "PT"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": "Spain",
+    "ru": "Испания"
+   },
+   "value": "ES"
+  },
+  {
+   "id": "c",
+   "label": {
+    "en": "Andorra",
+    "ru": "Андорра"
+   },
+   "value": "AD"
+  },
+  {
+   "id": "d",
+   "label": {
+    "en": "Brazil",
+    "ru": "Бразилия"
+   },
+   "value": "BR"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.mapillary.com/app/?pKey=2042908379182186",
+   "type": "image_source",
+   "title": "Image location from source metadata",
+   "license": "CC-BY-SA-4.0"
+  },
+  {
+   "url": "https://gitlab.com/restcountries/restcountries",
+   "type": "dataset",
+   "title": "REST Countries",
+   "license": "MPL-2.0 (REST Countries project)"
+  },
+  {
+   "url": "https://github.com/unicode-org/cldr-json",
+   "type": "dataset",
+   "title": "Unicode CLDR territoryInfo",
+   "license": "Unicode-3.0"
+  },
+  {
+   "url": "https://www.naturalearthdata.com/",
+   "type": "dataset",
+   "title": "Natural Earth",
+   "license": "Public domain"
+  }
+ ],
+ "evidence": {
+  "facts_used": [
+   "driving_side",
+   "scripts",
+   "languages"
+  ],
+  "verification": "verified",
+  "country_method": "sampling_bbox",
+  "country_confidence": 0.95
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [],
+  "checks_version": 1
+ },
+ "qa_status": "auto_verified",
+ "difficulty": 5,
+ "explanation": {
+  "en": "This photo is from Portugal. Traffic drives on the right (right-hand traffic). Official writing: Latin. Languages: Portuguese.",
+  "ru": "Это фото из страны Португалия. Движение правостороннее. Официальная письменность: латиница. Языки: Portuguese."
+ },
+ "location_id": "loc_1e22a859a4144474",
+ "country_code": "PT",
+ "answer_format": "single_choice",
+ "image_license": "CC-BY-SA-4.0",
+ "correct_answer": {
+  "country_code": "PT"
+ },
+ "schema_version": "1.0",
+ "skill_category": "country_recognition",
+ "correct_option_id": "a",
+ "distractor_option_ids": [
+  "b",
+  "c",
+  "d"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:21:51.935262+00:00"
+}

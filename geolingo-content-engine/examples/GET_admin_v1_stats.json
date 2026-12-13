@@ -1,0 +1,142 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "/admin/v1/stats",
+  "headers": {
+   "X-Admin-Token": "<token>"
+  }
+ },
+ "status": 200,
+ "response": {
+  "generated_at": "2026-12-13T05:23:26.769702+00:00",
+  "countries_in_encyclopedia": 250,
+  "locations": {
+   "total": 1109,
+   "by_status": {
+    "auto_checked": 1091,
+    "rejected": 18
+   },
+   "by_source": {
+    "mapillary": 1109
+   },
+   "with_coordinates": 0,
+   "panoramas": 0,
+   "by_country": {
+    "AR": 30,
+    "AU": 30,
+    "BG": 30,
+    "BR": 30,
+    "CL": 30,
+    "CO": 30,
+    "CZ": 30,
+    "DE": 30,
+    "ES": 30,
+    "FR": 30,
+    "GB": 30,
+    "HU": 30,
+    "IN": 30,
+    "IT": 30,
+    "KE": 30,
+    "MX": 30,
+    "MY": 30,
+    "NL": 30,
+    "PE": 30,
+    "PH": 30,
+    "RO": 30,
+    "RS": 30,
+    "SE": 30,
+    "US": 30,
+    "UY": 30,
+    "EC": 29,
+    "KR": 29,
+    "LT": 29,
+    "PL": 29,
+    "TH": 29,
+    "TR": 29,
+    "TW": 29,
+    "ZA": 29,
+    "JP": 28,
+    "PT": 28,
+    "RU": 28,
+    "ID": 25
+   },
+   "by_continent": {
+    "South America": 209,
+    "Oceania": 30,
+    "Europe": 503,
+    "Asia": 230,
+    "Africa": 59,
+    "North America": 60
+   },
+   "max_country_share": 0.027,
+   "by_difficulty": {
+    "1": 8,
+    "2": 133,
+    "3": 75,
+    "4": 788,
+    "5": 105
+   },
+   "by_landscape": {
+    "rural": 204,
+    "suburban": 825,
+    "urban": 80
+   }
+  },
+  "features": {
+   "by_type": {
+    "settlement": 1109,
+    "vegetation": 1109,
+    "climate": 59,
+    "road_surface": 492,
+    "script": 474,
+    "image_quality": 1109,
+    "terrain": 624
+   },
+   "by_review_status": {
+    "unverified": 4976
+   }
+  },
+  "exercises": {
+   "total": 1375,
+   "by_status": {
+    "auto_verified": 1009,
+    "needs_review": 366
+   },
+   "by_type": {
+    "architecture_country": 6,
+    "bollard_country": 1,
+    "choose_explanation": 24,
+    "compare_countries": 341,
+    "find_clue": 72,
+    "guess_country": 272,
+    "guess_region": 148,
+    "identify_script": 310,
+    "place_on_map": 195,
+    "sign_country": 6
+   },
+   "by_level": {
+    "advanced": 456,
+    "beginner": 301,
+    "expert": 21,
+    "intermediate": 597
+   },
+   "by_skill": {
+    "architecture": 6,
+    "clue_spotting": 72,
+    "country_comparison": 341,
+    "country_recognition": 272,
+    "map_skills": 195,
+    "reasoning": 24,
+    "regional_knowledge": 148,
+    "road_furniture": 1,
+    "road_signs": 6,
+    "scripts_languages": 310
+   }
+  },
+  "lessons": {
+   "draft": 2,
+   "planned": 30,
+   "ready": 18
+  }
+ }
+}

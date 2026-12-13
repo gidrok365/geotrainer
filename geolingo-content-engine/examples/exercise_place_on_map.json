@@ -1,0 +1,56 @@
+{
+ "id": "ex_02b0e7cf156861e0",
+ "tags": [
+  "JM",
+  "capital"
+ ],
+ "type": "place_on_map",
+ "level": "intermediate",
+ "media": null,
+ "prompt": {
+  "en": "Place Kingston, the capital of Jamaica, on the map.",
+  "ru": "Отметьте на карте столицу страны Ямайка — Kingston."
+ },
+ "sources": [
+  {
+   "url": "https://gitlab.com/restcountries/restcountries",
+   "type": "dataset",
+   "title": "REST Countries",
+   "license": "MPL-2.0 (REST Countries project)"
+  }
+ ],
+ "evidence": {
+  "facts_used": [
+   "capital_latlng"
+  ],
+  "verification": "verified"
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [],
+  "checks_version": 1
+ },
+ "qa_status": "auto_verified",
+ "difficulty": 3,
+ "explanation": {
+  "en": "Kingston is at 18.00, -76.79.",
+  "ru": "Kingston: 18.00, -76.79."
+ },
+ "country_code": "JM",
+ "answer_format": "map_point",
+ "image_license": null,
+ "correct_answer": {
+  "lat": 17.99702,
+  "lon": -76.79358,
+  "scoring": {
+   "curve": "exponential",
+   "full_km": 50,
+   "zero_km": 3000
+  },
+  "country_code": "JM"
+ },
+ "schema_version": "1.0",
+ "skill_category": "map_skills",
+ "version": 1,
+ "updated_at": "2026-12-13T05:21:52.262981+00:00"
+}

@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: geolingo-content-engine
+Version: 0.1.0
+Summary: GeoLingo Content Engine: real street-level locations, local CV feature detection and educational exercise generation
+License: Proprietary (code); see LICENSES.md for data/model licenses
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.110
+Requires-Dist: uvicorn[standard]>=0.29
+Requires-Dist: pydantic>=2.6
+Requires-Dist: pydantic-settings>=2.2
+Requires-Dist: sqlalchemy>=2.0
+Requires-Dist: psycopg[binary]>=3.1
+Requires-Dist: httpx>=0.27
+Requires-Dist: shapely>=2.0
+Requires-Dist: numpy>=1.26
+Requires-Dist: pillow>=10
+Requires-Dist: imagehash>=4.3
+Requires-Dist: opencv-python-headless>=4.9
+Requires-Dist: python-multipart>=0.0.9
+Provides-Extra: ocr
+Requires-Dist: rapidocr-onnxruntime>=1.2; extra == "ocr"
+Requires-Dist: pytesseract>=0.3; extra == "ocr"
+Provides-Extra: clip
+Requires-Dist: open_clip_torch>=2.24; extra == "clip"
+Requires-Dist: torch>=2.2; extra == "clip"
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"

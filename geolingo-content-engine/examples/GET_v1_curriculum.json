@@ -1,0 +1,74 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "/v1/curriculum"
+ },
+ "status": 200,
+ "response": {
+  "levels": [
+   "beginner",
+   "intermediate",
+   "advanced",
+   "expert"
+  ],
+  "targets": {
+   "lessons": 50,
+   "exercises": 1000,
+   "phase1_lessons": 20,
+   "phase1_exercises": 300
+  },
+  "lessons": [
+   {
+    "id": "lesson_01",
+    "level": "beginner",
+    "position": 1,
+    "title": {
+     "en": "Left or right? Driving sides of the world",
+     "ru": "Лево или право? Сторона движения"
+    },
+    "skill_category": "country_comparison",
+    "objectives": {
+     "en": "Know which countries drive on the left",
+     "ru": "Знать страны с левосторонним движением"
+    },
+    "status": "ready",
+    "exercise_count": 15,
+    "target_exercises": 15
+   },
+   {
+    "id": "lesson_02",
+    "level": "beginner",
+    "position": 2,
+    "title": {
+     "en": "Alphabets at a glance",
+     "ru": "Алфавиты с первого взгляда"
+    },
+    "skill_category": "scripts_languages",
+    "objectives": {
+     "en": "Tell Latin, Cyrillic, Greek, Arabic and Hebrew apart",
+     "ru": "Различать латиницу, кириллицу, греческий, арабский и иврит"
+    },
+    "status": "ready",
+    "exercise_count": 15,
+    "target_exercises": 15
+   },
+   {
+    "id": "lesson_03",
+    "level": "beginner",
+    "position": 3,
+    "title": {
+     "en": "Scripts of East Asia",
+     "ru": "Письменности Восточной Азии"
+    },
+    "skill_category": "scripts_languages",
+    "objectives": {
+     "en": "Distinguish Japanese, Korean and Chinese writing",
+     "ru": "Отличать японское, корейское и китайское письмо"
+    },
+    "status": "ready",
+    "exercise_count": 14,
+    "target_exercises": 15
+   }
+  ]
+ }
+}

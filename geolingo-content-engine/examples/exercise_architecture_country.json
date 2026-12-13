@@ -1,0 +1,97 @@
+{
+ "id": "ex_46de03f76f404338",
+ "tags": [
+  "GB",
+  "architecture"
+ ],
+ "type": "architecture_country",
+ "level": "intermediate",
+ "media": null,
+ "prompt": {
+  "en": "Clue (architecture): “Brick terraced houses and chimneys.” Which country matches?",
+  "ru": "Подсказка (архитектура): «Brick terraced houses and chimneys.» Какой стране это соответствует?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": "United Kingdom",
+    "ru": "Великобритания"
+   },
+   "value": "GB"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": "Portugal",
+    "ru": "Португалия"
+   },
+   "value": "PT"
+  },
+  {
+   "id": "c",
+   "label": {
+    "en": "North Macedonia",
+    "ru": "Северная Македония"
+   },
+   "value": "MK"
+  },
+  {
+   "id": "d",
+   "label": {
+    "en": "Albania",
+    "ru": "Албания"
+   },
+   "value": "AL"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+   "type": "research",
+   "title": "Wikipedia: United Kingdom",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_Kingdom",
+   "type": "research",
+   "title": "Wikipedia: Vehicle registration plates of the United Kingdom",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "evidence": {
+  "editorial": "architecture",
+  "verification": "unverified",
+  "clue_confidence": "medium",
+  "needs_translation": true
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [
+   "uses_unverified_or_editorial_content"
+  ],
+  "checks_version": 1
+ },
+ "qa_status": "needs_review",
+ "difficulty": 3,
+ "explanation": {
+  "en": "United Kingdom: Brick terraced houses and chimneys.",
+  "ru": "Великобритания: [EN, нужен перевод] Brick terraced houses and chimneys."
+ },
+ "country_code": "GB",
+ "answer_format": "single_choice",
+ "image_license": null,
+ "correct_answer": {
+  "country_code": "GB"
+ },
+ "schema_version": "1.0",
+ "skill_category": "architecture",
+ "correct_option_id": "a",
+ "distractor_option_ids": [
+  "b",
+  "c",
+  "d"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:23:07.124192+00:00"
+}

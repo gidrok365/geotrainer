@@ -1,0 +1,117 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "/admin/v1/costs",
+  "headers": {
+   "X-Admin-Token": "<token>"
+  }
+ },
+ "status": 200,
+ "response": {
+  "allow_paid_services": false,
+  "monthly_budget_usd": 0.0,
+  "usage": [],
+  "total_cost_usd": 0,
+  "projections": {
+   "assumptions": {
+    "avg_image_kb": 93,
+    "cpu_seconds_per_image": 1.2,
+    "search_calls_per_stored_location": 4,
+    "exercises_per_location": 1.6,
+    "review_seconds_per_exercise": 12,
+    "share_needing_review": 0.35,
+    "sessions_per_active_user_per_day": 1,
+    "photos_per_session": 12,
+    "json_kb_per_session": 60,
+    "api_requests_per_session": 25,
+    "vps_month_usd": 6.0,
+    "r2_storage_gb_month_usd": 0.015,
+    "r2_class_b_per_million_usd": 0.36,
+    "r2_free_class_b_millions": 10,
+    "r2_free_storage_gb": 10
+   },
+   "sources": {
+    "Mapillary Graph API": "free (token, rate-limited)",
+    "Panoramax API": "free, no key",
+    "KartaView API": "free, no key",
+    "Wikimedia Commons API": "free, no key (User-Agent required)",
+    "Natural Earth / REST Countries / CLDR": "free downloads",
+    "Local CV (OpenCV, RapidOCR, Tesseract, optional OpenCLIP)": "free, runs on own CPU",
+    "Google Street View": "not used (terms forbid storing imagery)"
+   },
+   "acquisition": [
+    {
+     "locations": 1000,
+     "api_calls": 4000,
+     "api_cost_usd": 0.0,
+     "image_storage_gb": 0.09,
+     "storage_cost_usd_month_r2": 0.0,
+     "cpu_hours": 0.3,
+     "compute_cost_usd": 0.0,
+     "exercises": 1600,
+     "human_review_hours": 1.9,
+     "llm_cost_usd": 0.0
+    },
+    {
+     "locations": 10000,
+     "api_calls": 40000,
+     "api_cost_usd": 0.0,
+     "image_storage_gb": 0.89,
+     "storage_cost_usd_month_r2": 0.0,
+     "cpu_hours": 3.3,
+     "compute_cost_usd": 0.0,
+     "exercises": 16000,
+     "human_review_hours": 18.7,
+     "llm_cost_usd": 0.0
+    },
+    {
+     "locations": 100000,
+     "api_calls": 400000,
+     "api_cost_usd": 0.0,
+     "image_storage_gb": 8.87,
+     "storage_cost_usd_month_r2": 0.0,
+     "cpu_hours": 33.3,
+     "compute_cost_usd": 0.0,
+     "exercises": 160000,
+     "human_review_hours": 186.7,
+     "llm_cost_usd": 0.0
+    }
+   ],
+   "serving": [
+    {
+     "active_users": 1000,
+     "traffic_gb_month": 33.6,
+     "api_requests_month": 750000,
+     "avg_requests_per_second": 0.29,
+     "peak_rps_estimate": 1.7,
+     "vps_cost_usd_month": 6.0,
+     "image_delivery": "from VPS (traffic included)",
+     "r2_cost_usd_month": 0.0,
+     "total_usd_month": 6.0
+    },
+    {
+     "active_users": 10000,
+     "traffic_gb_month": 336.5,
+     "api_requests_month": 7500000,
+     "avg_requests_per_second": 2.89,
+     "peak_rps_estimate": 17.4,
+     "vps_cost_usd_month": 6.0,
+     "image_delivery": "from VPS (traffic included)",
+     "r2_cost_usd_month": 0.0,
+     "total_usd_month": 6.0
+    },
+    {
+     "active_users": 100000,
+     "traffic_gb_month": 3364.6,
+     "api_requests_month": 75000000,
+     "avg_requests_per_second": 28.94,
+     "peak_rps_estimate": 173.6,
+     "vps_cost_usd_month": 12.0,
+     "image_delivery": "from VPS (traffic included)",
+     "r2_cost_usd_month": 0.0,
+     "total_usd_month": 12.0
+    }
+   ]
+  }
+ }
+}

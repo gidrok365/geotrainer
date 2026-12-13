@@ -1,0 +1,43 @@
+# GeoLingo Content Engine - self-contained stack. Uses its own network, volumes and port;
+# it does not touch other services, Caddy or existing Docker projects on the host.
+name: geolingo-content-engine
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-geolingo}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-geolingo}
+      POSTGRES_DB: ${POSTGRES_DB:-geolingo}
+    volumes:
+      - geolingo_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-geolingo}"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  engine:
+    build: .
+    env_file: .env
+    environment:
+      GEOLINGO_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-geolingo}:${POSTGRES_PASSWORD:-geolingo}@db:5432/${POSTGRES_DB:-geolingo}
+      GEOLINGO_MEDIA_DIR: /data/media
+      GEOLINGO_BUNDLE_DIR: /bundle
+      GEOLINGO_DATA_DIR: /app/data
+    volumes:
+      - geolingo_media:/data/media
+      - geolingo_cache:/app/data/cache
+      # read-only access to the main app's existing photo bundle (public/photos + photos.json)
+      - ../public:/bundle:ro
+    ports:
+      - "127.0.0.1:${GEOLINGO_PORT:-8090}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  geolingo_pg:
+  geolingo_media:
+  geolingo_cache:

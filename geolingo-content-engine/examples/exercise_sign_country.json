@@ -1,0 +1,97 @@
+{
+ "id": "ex_209de1fbcfa55409",
+ "tags": [
+  "US",
+  "signs"
+ ],
+ "type": "sign_country",
+ "level": "beginner",
+ "media": null,
+ "prompt": {
+  "en": "Clue (road signs): “Warning signs are yellow diamonds; regulatory signs are white rectangles.” Which country matches?",
+  "ru": "Подсказка (дорожные знаки): «Warning signs are yellow diamonds; regulatory signs are white rectangles.» Какой стране это соответствует?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": "El Salvador",
+    "ru": "Сальвадор"
+   },
+   "value": "SV"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": "Nicaragua",
+    "ru": "Никарагуа"
+   },
+   "value": "NI"
+  },
+  {
+   "id": "c",
+   "label": {
+    "en": "United States",
+    "ru": "Соединённые Штаты Америки"
+   },
+   "value": "US"
+  },
+  {
+   "id": "d",
+   "label": {
+    "en": "Haiti",
+    "ru": "Гаити"
+   },
+   "value": "HT"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/United_States",
+   "type": "research",
+   "title": "Wikipedia: United States",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_the_United_States",
+   "type": "research",
+   "title": "Wikipedia: Vehicle registration plates of the United States",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "evidence": {
+  "editorial": "signs",
+  "verification": "unverified",
+  "clue_confidence": "high",
+  "needs_translation": true
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [
+   "uses_unverified_or_editorial_content"
+  ],
+  "checks_version": 1
+ },
+ "qa_status": "needs_review",
+ "difficulty": 2,
+ "explanation": {
+  "en": "United States: Warning signs are yellow diamonds; regulatory signs are white rectangles.",
+  "ru": "Соединённые Штаты Америки: [EN, нужен перевод] Warning signs are yellow diamonds; regulatory signs are white rectangles."
+ },
+ "country_code": "US",
+ "answer_format": "single_choice",
+ "image_license": null,
+ "correct_answer": {
+  "country_code": "US"
+ },
+ "schema_version": "1.0",
+ "skill_category": "road_signs",
+ "correct_option_id": "c",
+ "distractor_option_ids": [
+  "a",
+  "b",
+  "d"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:23:07.312925+00:00"
+}

@@ -1,0 +1,108 @@
+{
+ "id": "ex_04c5649e2ac81938",
+ "tags": [
+  "PH",
+  "MY",
+  "driving_side"
+ ],
+ "type": "choose_explanation",
+ "level": "advanced",
+ "media": {
+  "kind": "photo",
+  "source": "mapillary",
+  "is_pano": null,
+  "license": "CC-BY-SA-4.0",
+  "image_url": "/media/mapillary/PH/382771500577501.jpg",
+  "source_url": "https://www.mapillary.com/app/?pKey=382771500577501",
+  "attribution": "WBGCP / Mapillary, CC BY-SA 4.0",
+  "location_id": "loc_2b0db3d7d2ec0e3e"
+ },
+ "prompt": {
+  "en": "This photo is from Philippines, not Malaysia. Which explanation is correct?",
+  "ru": "Это фото из страны Филиппины, а не Малайзия. Какое объяснение верное?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": "Cars drive on the right here; in Malaysia they drive on the left.",
+    "ru": "Здесь правостороннее движение, а в стране Малайзия — левостороннее."
+   },
+   "value": "good"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": "Cars drive on the left here, exactly like in Malaysia.",
+    "ru": "Здесь левостороннее движение, как и в стране Малайзия."
+   },
+   "value": "bad"
+  },
+  {
+   "id": "c",
+   "label": {
+    "en": "Malaysia has no paved roads, so it cannot be there.",
+    "ru": "В стране Малайзия нет асфальтированных дорог, значит это не она."
+   },
+   "value": "f1"
+  },
+  {
+   "id": "d",
+   "label": {
+    "en": "The sun is always in the north everywhere on Earth, so the country cannot be told.",
+    "ru": "Солнце везде на Земле всегда на севере, поэтому страну определить нельзя."
+   },
+   "value": "f2"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.mapillary.com/app/?pKey=382771500577501",
+   "type": "image_source",
+   "title": "Image location from source metadata",
+   "license": "CC-BY-SA-4.0"
+  },
+  {
+   "url": "https://gitlab.com/restcountries/restcountries",
+   "type": "dataset",
+   "title": "REST Countries",
+   "license": "MPL-2.0 (REST Countries project)"
+  }
+ ],
+ "evidence": {
+  "facts_used": [
+   "driving_side"
+  ],
+  "verification": "verified"
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [],
+  "checks_version": 1
+ },
+ "qa_status": "auto_verified",
+ "difficulty": 4,
+ "explanation": {
+  "en": "Cars drive on the right here; in Malaysia they drive on the left.",
+  "ru": "Здесь правостороннее движение, а в стране Малайзия — левостороннее."
+ },
+ "location_id": "loc_2b0db3d7d2ec0e3e",
+ "country_code": "PH",
+ "answer_format": "single_choice",
+ "image_license": "CC-BY-SA-4.0",
+ "correct_answer": {
+  "fact": "driving_side",
+  "versus": "MY",
+  "statement": "good"
+ },
+ "schema_version": "1.0",
+ "skill_category": "reasoning",
+ "correct_option_id": "a",
+ "distractor_option_ids": [
+  "b",
+  "c",
+  "d"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:21:51.895818+00:00"
+}

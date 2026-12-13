@@ -1,0 +1,208 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "/v1/countries/JP"
+ },
+ "status": 200,
+ "response": {
+  "code": "JP",
+  "name": "Japan",
+  "facts": {
+   "tlds": [
+    ".jp",
+    ".みんな"
+   ],
+   "status": "verified",
+   "borders": [],
+   "scripts": [
+    {
+     "name": "Japanese (Kanji + Kana)",
+     "script": "Jpan",
+     "status": "official",
+     "languages": [
+      "ja"
+     ]
+    }
+   ],
+   "area_km2": 377930,
+   "languages": [
+    {
+     "code": "jpn",
+     "name": "Japanese"
+    }
+   ],
+   "landlocked": false,
+   "population": 123210000,
+   "provenance": {
+    "tlds": "restcountries",
+    "borders": "restcountries",
+    "scripts": "cldr",
+    "languages": "restcountries",
+    "population": "restcountries",
+    "driving_side": "restcountries+samayo",
+    "calling_codes": "restcountries"
+   },
+   "driving_side": "left",
+   "calling_codes": [
+    "+81"
+   ],
+   "vehicle_codes": [
+    "J"
+   ],
+   "driving_side_check": "agree"
+  },
+  "names": {
+   "en": "Japan",
+   "ru": "Япония"
+  },
+  "latlng": [
+   36,
+   138
+  ],
+  "capital": [
+   "Tokyo"
+  ],
+  "regions": {
+   "type": "Prefecture",
+   "count": 47,
+   "names": [
+    "Aichi Prefecture",
+    "Akita Prefecture",
+    "Aomori Prefecture",
+    "Chiba Prefecture",
+    "Ehime Prefecture",
+    "Fukui Prefecture",
+    "Fukuoka Prefecture",
+    "Fukushima Prefecture",
+    "Gifu Prefecture",
+    "Gunma Prefecture",
+    "Hiroshima Prefecture",
+    "Hokkaidō",
+    "Hyōgo Prefecture",
+    "Ibaraki Prefecture",
+    "Ishikawa Prefecture",
+    "Iwate Prefecture",
+    "Kagawa Prefecture",
+    "Kagoshima Prefecture",
+    "Kanagawa Prefecture",
+    "Kumamoto Prefecture",
+    "Kyōto Prefecture",
+    "Kōchi Prefecture",
+    "Mie Prefecture",
+    "Miyagi Prefecture",
+    "Miyazaki Prefecture",
+    "Nagano Prefecture",
+    "Nagasaki Prefecture",
+    "Nara Prefecture",
+    "Niigata Prefecture",
+    "Okayama Prefecture",
+    "Okinawa Prefecture",
+    "Saga Prefecture",
+    "Saitama Prefecture",
+    "Shiga Prefecture",
+    "Shimane Prefecture",
+    "Shizuoka Prefecture",
+    "Tochigi Prefecture",
+    "Tokushima Prefecture",
+    "Tokyo",
+    "Tottori Prefecture",
+    "Toyama Prefecture",
+    "Wakayama Prefecture",
+    "Yamagata Prefecture",
+    "Yamaguchi Prefecture",
+    "Yamanashi Prefecture",
+    "Ōita Prefecture",
+    "Ōsaka Prefecture"
+   ],
+   "source": "Natural Earth admin-1"
+  },
+  "sources": [
+   {
+    "url": "https://gitlab.com/restcountries/restcountries",
+    "type": "dataset",
+    "title": "REST Countries",
+    "license": "MPL-2.0 (REST Countries project)"
+   },
+   {
+    "url": "https://github.com/unicode-org/cldr-json",
+    "type": "dataset",
+    "title": "Unicode CLDR territoryInfo",
+    "license": "Unicode-3.0"
+   },
+   {
+    "url": "https://www.naturalearthdata.com/",
+    "type": "dataset",
+    "title": "Natural Earth",
+    "license": "Public domain"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Japan",
+    "type": "research",
+    "title": "Wikipedia: Japan",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Japan",
+    "type": "research",
+    "title": "Wikipedia: Vehicle registration plates of Japan",
+    "license": "CC BY-SA 4.0"
+   },
+   {
+    "url": "https://www.wikidata.org/w/index.php?search=Japan",
+    "type": "research",
+    "title": "Wikidata search",
+    "license": "CC0"
+   }
+  ],
+  "continent": "Asia",
+  "key_clues": [
+   "Japanese text (kanji + kana)",
+   "left-hand traffic",
+   "dense utility wires"
+  ],
+  "subregion": "Eastern Asia",
+  "flag_emoji": "🇯🇵",
+  "independent": true,
+  "visual_clues": {
+   "poles": {
+    "text": "Very dense overhead wiring on concrete utility poles, often with yellow-black striped guards at the base.",
+    "status": "editorial_draft",
+    "confidence": "medium"
+   },
+   "plates": {
+    "text": "Small, near-square plates; private cars white with green characters, kei cars yellow with black characters.",
+    "status": "editorial_draft",
+    "confidence": "high"
+   },
+   "architecture": {
+    "text": "Compact detached houses, tiled roofs, narrow streets, vending machines everywhere.",
+    "status": "editorial_draft",
+    "confidence": "medium"
+   },
+   "road_markings": {
+    "text": "White centre lines; a solid yellow centre line marks a no-overtaking section.",
+    "status": "editorial_draft",
+    "confidence": "medium"
+   }
+  },
+  "official_name": "Japan",
+  "capital_latlng": [
+   35.68,
+   139.75
+  ],
+  "confusable_with": [
+   {
+    "code": "KR",
+    "score": 5.0,
+    "reasons": [
+     "same_subregion",
+     "curated"
+    ],
+    "how_to_tell": "Kana vs Hangul; Japan drives on the left."
+   }
+  ],
+  "editorial_status": "editorial_draft",
+  "distinctive_letters": [],
+  "regional_differences": []
+ }
+}

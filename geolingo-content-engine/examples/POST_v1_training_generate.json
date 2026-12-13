@@ -1,0 +1,249 @@
+{
+ "request": {
+  "method": "POST",
+  "url": "/v1/training/generate",
+  "json": {
+   "country": "JP",
+   "count": 3,
+   "seed": 42
+  }
+ },
+ "status": 200,
+ "response": {
+  "count": 3,
+  "filters": {
+   "country": "JP",
+   "count": 3,
+   "seed": 42,
+   "include_unreviewed": false
+  },
+  "exercises": [
+   {
+    "id": "ex_85a37c770426acd0",
+    "schema_version": "1.0",
+    "type": "guess_region",
+    "skill_category": "regional_knowledge",
+    "difficulty": 1,
+    "level": "beginner",
+    "country_code": "JP",
+    "location_id": "loc_49da0df48f1b4fbd",
+    "prompt": {
+     "en": "In which part of the world was this photo taken?",
+     "ru": "В какой части света сделано это фото?"
+    },
+    "media": {
+     "kind": "photo",
+     "location_id": "loc_49da0df48f1b4fbd",
+     "image_url": "/media/mapillary/JP/1388297125062980.jpg",
+     "source_url": "https://www.mapillary.com/app/?pKey=1388297125062980",
+     "source": "mapillary",
+     "license": "CC-BY-SA-4.0",
+     "attribution": "ChenJJ / Mapillary, CC BY-SA 4.0",
+     "is_pano": null
+    },
+    "answer_format": "single_choice",
+    "options": [
+     {
+      "id": "a",
+      "value": "Eastern Africa",
+      "label": {
+       "en": "Eastern Africa",
+       "ru": "Восточная Африка"
+      }
+     },
+     {
+      "id": "b",
+      "value": "Eastern Asia",
+      "label": {
+       "en": "Eastern Asia",
+       "ru": "Восточная Азия"
+      }
+     },
+     {
+      "id": "c",
+      "value": "Southern Asia",
+      "label": {
+       "en": "Southern Asia",
+       "ru": "Южная Азия"
+      }
+     },
+     {
+      "id": "d",
+      "value": "Australia and New Zealand",
+      "label": {
+       "en": "Australia and New Zealand",
+       "ru": "Австралия и Новая Зеландия"
+      }
+     }
+    ],
+    "correct_option_id": "b",
+    "distractor_option_ids": [
+     "a",
+     "c",
+     "d"
+    ],
+    "correct_answer": {
+     "region": "Eastern Asia",
+     "region_level": "world_subregion"
+    },
+    "explanation": {
+     "en": "The photo is from Japan, which belongs to Eastern Asia.",
+     "ru": "Фото из страны Япония, она относится к региону «Восточная Азия»."
+    },
+    "tips": null,
+    "sources": [
+     {
+      "title": "Image location from source metadata",
+      "url": "https://www.mapillary.com/app/?pKey=1388297125062980",
+      "type": "image_source",
+      "license": "CC-BY-SA-4.0"
+     },
+     {
+      "title": "REST Countries",
+      "url": "https://gitlab.com/restcountries/restcountries",
+      "type": "dataset",
+      "license": "MPL-2.0 (REST Countries project)"
+     },
+     {
+      "title": "Unicode CLDR territoryInfo",
+      "url": "https://github.com/unicode-org/cldr-json",
+      "type": "dataset",
+      "license": "Unicode-3.0"
+     },
+     {
+      "title": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/",
+      "type": "dataset",
+      "license": "Public domain"
+     }
+    ],
+    "image_license": "CC-BY-SA-4.0",
+    "qa_status": "auto_verified",
+    "evidence": {
+     "region_level": "world_subregion",
+     "verification": "verified"
+    },
+    "tags": [
+     "JP",
+     "world_subregion"
+    ],
+    "qa_report": {
+     "errors": [],
+     "warnings": [],
+     "checks_version": 1
+    },
+    "version": 1,
+    "updated_at": "2026-12-13T05:21:51.769886+00:00"
+   },
+   {
+    "id": "ex_845be348c442c7f1",
+    "schema_version": "1.0",
+    "type": "choose_explanation",
+    "skill_category": "reasoning",
+    "difficulty": 2,
+    "level": "beginner",
+    "country_code": "JP",
+    "location_id": "loc_674b7e53ded8bf07",
+    "prompt": {
+     "en": "This photo is from Japan, not South Korea. Which explanation is correct?",
+     "ru": "Это фото из страны Япония, а не Южная Корея. Какое объяснение верное?"
+    },
+    "media": {
+     "kind": "photo",
+     "location_id": "loc_674b7e53ded8bf07",
+     "image_url": "/media/mapillary/JP/1753823578740834.jpg",
+     "source_url": "https://www.mapillary.com/app/?pKey=1753823578740834",
+     "source": "mapillary",
+     "license": "CC-BY-SA-4.0",
+     "attribution": "okadatsuneo / Mapillary, CC BY-SA 4.0",
+     "is_pano": null
+    },
+    "answer_format": "single_choice",
+    "options": [
+     {
+      "id": "a",
+      "value": "f2",
+      "label": {
+       "en": "The sun is always in the north everywhere on Earth, so the country cannot be told.",
+       "ru": "Солнце везде на Земле всегда на севере, поэтому страну определить нельзя."
+      }
+     },
+     {
+      "id": "b",
+      "value": "good",
+      "label": {
+       "en": "Cars drive on the left here; in South Korea they drive on the right.",
+       "ru": "Здесь левостороннее движение, а в стране Южная Корея — правостороннее."
+      }
+     },
+     {
+      "id": "c",
+      "value": "bad",
+      "label": {
+       "en": "Cars drive on the right here, exactly like in South Korea.",
+       "ru": "Здесь правостороннее движение, как и в стране Южная Корея."
+      }
+     },
+     {
+      "id": "d",
+      "value": "f1",
+      "label": {
+       "en": "South Korea has no paved roads, so it cannot be there.",
+       "ru": "В стране Южная Корея нет асфальтированных дорог, значит это не она."
+      }
+     }
+    ],
+    "correct_option_id": "b",
+    "distractor_option_ids": [
+     "a",
+     "c",
+     "d"
+    ],
+    "correct_answer": {
+     "fact": "driving_side",
+     "versus": "KR",
+     "statement": "good"
+    },
+    "explanation": {
+     "en": "Cars drive on the left here; in South Korea they drive on the right.",
+     "ru": "Здесь левостороннее движение, а в стране Южная Корея — правостороннее."
+    },
+    "tips": null,
+    "sources": [
+     {
+      "title": "Image location from source metadata",
+      "url": "https://www.mapillary.com/app/?pKey=1753823578740834",
+      "type": "image_source",
+      "license": "CC-BY-SA-4.0"
+     },
+     {
+      "title": "REST Countries",
+      "url": "https://gitlab.com/restcountries/restcountries",
+      "type": "dataset",
+      "license": "MPL-2.0 (REST Countries project)"
+     }
+    ],
+    "image_license": "CC-BY-SA-4.0",
+    "qa_status": "auto_verified",
+    "evidence": {
+     "facts_used": [
+      "driving_side"
+     ],
+     "verification": "verified"
+    },
+    "tags": [
+     "JP",
+     "KR",
+     "driving_side"
+    ],
+    "qa_report": {
+     "errors": [],
+     "warnings": [],
+     "checks_version": 1
+    },
+    "version": 1,
+    "updated_at": "2026-12-13T05:21:51.772053+00:00"
+   }
+  ]
+ }
+}

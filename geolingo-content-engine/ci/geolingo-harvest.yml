@@ -1,0 +1,54 @@
+# TEMPLATE - not active. To use it, copy to .github/workflows/geolingo-harvest.yml on the default
+# branch (this is a change to the shared repository CI, so it is left to the repo owner).
+# It reuses the existing repository secret MAPILLARY_TOKEN (already used by photos.yml).
+#
+# What it does: enriches the imported app bundle with real coordinates/regions, harvests new
+# balanced locations, re-generates exercises and commits the refreshed seed JSON (no images).
+name: GeoLingo harvest
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Target number of locations (balanced across continents)
+        default: '1000'
+      countries:
+        description: Optional ISO2 list, e.g. NG,GH,KE (empty = all)
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    services:
+      db:
+        image: postgis/postgis:16-3.4
+        env: { POSTGRES_USER: geolingo, POSTGRES_PASSWORD: geolingo, POSTGRES_DB: geolingo }
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 20
+    env:
+      GEOLINGO_DATABASE_URL: postgresql+psycopg://geolingo:geolingo@localhost:5432/geolingo
+      GEOLINGO_MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+      OMP_THREAD_LIMIT: '1'
+    defaults:
+      run:
+        working-directory: geolingo-content-engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-script-{latn,cyrl,grek,arab,hebr,thai,hang,jpan,deva,geor,armn}
+      - run: pip install -r requirements.txt && pip install --no-deps -e .
+      - run: geolingo fetch-data && geolingo load-seed --dir data/seed
+      - run: geolingo enrich-mapillary
+      - run: geolingo harvest --target "${{ inputs.target }}" --countries "${{ inputs.countries }}" --sources mapillary
+      - run: geolingo generate && geolingo export --out data/seed
+      - name: Commit seed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/seed data/harvest/last_report.json
+          git diff --cached --quiet || git commit -m "GeoLingo: refresh harvested seed"
+          git push

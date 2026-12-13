@@ -1,0 +1,78 @@
+{
+ "id": "ex_00922690fbe6f9b1",
+ "tags": [
+  "CD",
+  "CF",
+  "tld"
+ ],
+ "type": "compare_countries",
+ "level": "intermediate",
+ "media": null,
+ "prompt": {
+  "en": "A billboard shows a website. Which domain belongs to DR Congo (not Central African Republic)?",
+  "ru": "На рекламе адрес сайта. Какой домен принадлежит стране Демократическая Республика Конго (а не Центральноафриканская Республика)?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": ".cf",
+    "ru": ".cf"
+   },
+   "value": ".cf"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": ".cd",
+    "ru": ".cd"
+   },
+   "value": ".cd"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://gitlab.com/restcountries/restcountries",
+   "type": "dataset",
+   "title": "REST Countries",
+   "license": "MPL-2.0 (REST Countries project)"
+  },
+  {
+   "url": "https://gitlab.com/restcountries/restcountries",
+   "type": "dataset",
+   "title": "REST Countries",
+   "license": "MPL-2.0 (REST Countries project)"
+  }
+ ],
+ "evidence": {
+  "facts_used": [
+   "tlds"
+  ],
+  "verification": "verified"
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [],
+  "checks_version": 1
+ },
+ "qa_status": "auto_verified",
+ "difficulty": 3,
+ "explanation": {
+  "en": "DR Congo: .cd, Central African Republic: .cf.",
+  "ru": "Демократическая Республика Конго: .cd, Центральноафриканская Республика: .cf."
+ },
+ "country_code": "CD",
+ "answer_format": "single_choice",
+ "image_license": null,
+ "correct_answer": {
+  "tld": ".cd"
+ },
+ "schema_version": "1.0",
+ "skill_category": "country_comparison",
+ "correct_option_id": "b",
+ "distractor_option_ids": [
+  "a"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:21:52.556381+00:00"
+}

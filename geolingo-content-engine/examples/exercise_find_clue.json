@@ -1,0 +1,101 @@
+{
+ "id": "ex_0022a4b4c2fa8e5d",
+ "tags": [
+  "BR",
+  "clue"
+ ],
+ "type": "find_clue",
+ "level": "advanced",
+ "media": {
+  "kind": "photo",
+  "source": "mapillary",
+  "is_pano": null,
+  "license": "CC-BY-SA-4.0",
+  "image_url": "/media/mapillary/BR/850538899139898.jpg",
+  "source_url": "https://www.mapillary.com/app/?pKey=850538899139898",
+  "attribution": "marciosampaio / Mapillary, CC BY-SA 4.0",
+  "location_id": "loc_28cf7724cee70598"
+ },
+ "prompt": {
+  "en": "Which clue visible in this photo helps narrow down the country?",
+  "ru": "Какая подсказка на этом фото помогает определить страну?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": "Text written in Latin",
+    "ru": "Надписи: латиница"
+   },
+   "value": "visible_text"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": "Rows of coconut palms on a beach",
+    "ru": "Ряды кокосовых пальм на пляже"
+   },
+   "value": "palms"
+  },
+  {
+   "id": "c",
+   "label": {
+    "en": "Snow on the ground",
+    "ru": "Снег на земле"
+   },
+   "value": "snow"
+  },
+  {
+   "id": "d",
+   "label": {
+    "en": "Desert sand dunes",
+    "ru": "Песчаные дюны"
+   },
+   "value": "desert"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.mapillary.com/app/?pKey=850538899139898",
+   "type": "image_source",
+   "title": "Image",
+   "license": "CC-BY-SA-4.0"
+  }
+ ],
+ "evidence": {
+  "note": "distractor clues must be checked against the photo",
+  "feature_id": 913,
+  "verification": "unverified"
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [
+   "uses_unverified_or_editorial_content"
+  ],
+  "checks_version": 1
+ },
+ "qa_status": "needs_review",
+ "difficulty": 4,
+ "explanation": {
+  "en": "The signs use Latin, which fits Brazil.",
+  "ru": "Надписи сделаны письменностью «латиница», что соответствует стране Бразилия."
+ },
+ "location_id": "loc_28cf7724cee70598",
+ "country_code": "BR",
+ "answer_format": "single_choice",
+ "image_license": "CC-BY-SA-4.0",
+ "correct_answer": {
+  "clue": "visible_text",
+  "script": "Latn"
+ },
+ "schema_version": "1.0",
+ "skill_category": "clue_spotting",
+ "correct_option_id": "a",
+ "distractor_option_ids": [
+  "b",
+  "c",
+  "d"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:21:51.532267+00:00"
+}

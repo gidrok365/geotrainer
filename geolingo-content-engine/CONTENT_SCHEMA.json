@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://geolingo.app/schemas/content/1.0",
+  "title": "GeoLingo Content Engine - content schema 1.0",
+  "description": "Standard JSON exchanged between the content engine and the main GeoLingo app. Exports wrap items in an Envelope.",
+  "$defs": {
+    "I18n": {"type": "object", "required": ["en", "ru"], "properties": {"en": {"type": "string"}, "ru": {"type": "string"}}},
+    "SourceRef": {
+      "type": "object", "required": ["title", "type"],
+      "properties": {
+        "title": {"type": "string"}, "url": {"type": ["string", "null"]},
+        "type": {"enum": ["dataset", "research", "image_source"]}, "license": {"type": ["string", "null"]}
+      }
+    },
+    "Media": {
+      "type": "object", "required": ["kind", "location_id", "image_url", "license", "attribution"],
+      "properties": {
+        "kind": {"const": "photo"}, "location_id": {"type": "string"},
+        "image_url": {"type": "string", "description": "Loadable URL (engine /media/...)"},
+        "source_url": {"type": ["string", "null"], "description": "Stable page at the source (Mapillary/KartaView/...)"},
+        "source": {"type": ["string", "null"]},
+        "license": {"type": "string", "examples": ["CC-BY-SA-4.0"]},
+        "attribution": {"type": "string", "description": "MUST be shown next to the image"},
+        "is_pano": {"type": ["boolean", "null"]}
+      }
+    },
+    "Option": {"type": "object", "required": ["id", "value", "label"],
+      "properties": {"id": {"type": "string"}, "value": {}, "label": {"$ref": "#/$defs/I18n"}}},
+    "Exercise": {
+      "type": "object",
+      "required": ["id", "schema_version", "type", "skill_category", "difficulty", "level", "prompt", "answer_format",
+                   "correct_answer", "explanation", "sources", "qa_status"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^ex_[a-z0-9_]+$", "description": "Stable unique id (deterministic hash)"},
+        "schema_version": {"type": "string"},
+        "type": {"enum": ["guess_country", "guess_region", "identify_script", "sign_country", "bollard_country", "find_clue",
+                          "compare_countries", "architecture_country", "place_on_map", "choose_explanation"]},
+        "skill_category": {"enum": ["country_recognition", "regional_knowledge", "scripts_languages", "road_signs",
+                                    "road_furniture", "clue_spotting", "country_comparison", "architecture", "map_skills", "reasoning"]},
+        "difficulty": {"type": "integer", "minimum": 1, "maximum": 5},
+        "level": {"enum": ["beginner", "intermediate", "advanced", "expert"]},
+        "country_code": {"type": ["string", "null"], "pattern": "^[A-Z]{2}$"},
+        "location_id": {"type": ["string", "null"]},
+        "prompt": {"$ref": "#/$defs/I18n"},
+        "media": {"oneOf": [{"$ref": "#/$defs/Media"}, {"type": "null"}]},
+        "answer_format": {"enum": ["single_choice", "map_point"]},
+        "options": {"type": "array", "items": {"$ref": "#/$defs/Option"}, "minItems": 2},
+        "correct_option_id": {"type": "string"},
+        "distractor_option_ids": {"type": "array", "items": {"type": "string"}},
+        "correct_answer": {"type": "object", "description": "single_choice: e.g. {country_code}; map_point: {lat, lon, scoring{full_km, zero_km, curve}}"},
+        "explanation": {"$ref": "#/$defs/I18n"},
+        "tips": {"type": "array", "items": {"type": "object", "properties": {"text": {"type": "string"}, "status": {"type": "string"}}},
+                 "description": "Editorial hints (status editorial_draft) - show as 'tips', not as verified facts"},
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/SourceRef"}, "minItems": 1},
+        "image_license": {"type": ["string", "null"]},
+        "qa_status": {"enum": ["draft", "needs_review", "auto_verified", "approved", "rejected"]},
+        "qa_report": {"type": "object"},
+        "evidence": {"type": "object", "properties": {"verification": {"enum": ["verified", "unverified"]}}},
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "version": {"type": "integer"}
+      },
+      "allOf": [
+        {"if": {"properties": {"answer_format": {"const": "single_choice"}}}, "then": {"required": ["options", "correct_option_id"]}},
+        {"if": {"properties": {"answer_format": {"const": "map_point"}}},
+         "then": {"properties": {"correct_answer": {"required": ["lat", "lon"]}}}}
+      ]
+    },
+    "Feature": {
+      "type": "object", "required": ["feature_type", "value", "confidence", "kind", "method", "review_status"],
+      "properties": {
+        "id": {"type": "integer"}, "location_id": {"type": "string"},
+        "feature_type": {"enum": ["script", "expected_script", "driving_side", "vegetation", "climate", "terrain", "settlement",
+                                  "road_surface", "image_quality", "vegetation_type", "architecture", "road_sign", "bollard",
+                                  "utility_pole", "licence_plate", "road_marking"]},
+        "value": {"type": "string"}, "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "kind": {"enum": ["detected", "prior", "manual"], "description": "prior = expected from verified country data, not seen in pixels"},
+        "method": {"type": "string", "examples": ["text_script@1", "scene_heuristics@1", "country_prior@1", "clip_zeroshot@1:ViT-B-32"]},
+        "evidence": {"type": "object"},
+        "review_status": {"enum": ["unverified", "confirmed", "rejected"]}
+      }
+    },
+    "Location": {
+      "type": "object", "required": ["id", "source", "source_image_id", "license", "status"],
+      "properties": {
+        "id": {"type": "string"}, "source": {"enum": ["mapillary", "kartaview", "panoramax", "wikimedia"]},
+        "source_image_id": {"type": "string"}, "source_url": {"type": ["string", "null"]}, "image_url": {"type": ["string", "null"]},
+        "license": {"type": "string"}, "attribution": {"type": ["string", "null"]},
+        "lat": {"type": ["number", "null"]}, "lon": {"type": ["number", "null"]},
+        "coord_source": {"enum": ["source_api", "exif", "import", "none", null]},
+        "captured_at": {"type": ["string", "null"], "format": "date-time"}, "is_pano": {"type": ["boolean", "null"]},
+        "country_code": {"type": ["string", "null"]}, "country_confidence": {"type": ["number", "null"]},
+        "country_method": {"enum": ["point_in_polygon", "sampling_bbox", "manual", null]},
+        "region_code": {"type": ["string", "null"]}, "region_name": {"type": ["string", "null"]},
+        "landscape": {"enum": ["urban", "suburban", "rural", "unknown", null]},
+        "quality_score": {"type": ["number", "null"]}, "difficulty": {"type": ["integer", "null"], "minimum": 1, "maximum": 5},
+        "status": {"enum": ["candidate", "auto_checked", "approved", "rejected"]},
+        "features": {"type": "array", "items": {"$ref": "#/$defs/Feature"}},
+        "metadata": {"type": "object"}
+      }
+    },
+    "CountryEntry": {
+      "type": "object", "required": ["code", "name", "names", "facts", "sources"],
+      "properties": {
+        "code": {"type": "string"}, "name": {"type": "string"}, "names": {"$ref": "#/$defs/I18n"},
+        "continent": {"type": ["string", "null"]}, "subregion": {"type": ["string", "null"]},
+        "facts": {"type": "object", "description": "Verified dataset facts: languages, scripts, tlds, calling_codes, driving_side, vehicle_codes, borders",
+                  "properties": {"status": {"enum": ["verified", "needs_review"]}}},
+        "distinctive_letters": {"type": "array"},
+        "visual_clues": {"type": "object", "description": "plates, road_markings, signs, bollards, poles, architecture, nature: {text, confidence, status}"},
+        "key_clues": {"type": "array", "items": {"type": "string"}},
+        "regions": {"type": "object"}, "regional_differences": {"type": "array"},
+        "confusable_with": {"type": "array", "items": {"type": "object", "properties": {"code": {"type": "string"}, "score": {"type": "number"}, "reasons": {"type": "array"}, "how_to_tell": {"type": "string"}}}},
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/SourceRef"}},
+        "editorial_status": {"enum": ["facts_only", "editorial_draft", "reviewed"]}
+      }
+    },
+    "Lesson": {
+      "type": "object", "required": ["id", "level", "position", "title", "status"],
+      "properties": {"id": {"type": "string"}, "level": {"type": "string"}, "position": {"type": "integer"},
+                     "title": {"$ref": "#/$defs/I18n"}, "skill_category": {"type": "string"}, "objectives": {"$ref": "#/$defs/I18n"},
+                     "selector": {"type": "object"}, "target_exercises": {"type": "integer"},
+                     "exercise_ids": {"type": "array", "items": {"type": "string"}},
+                     "status": {"enum": ["ready", "draft", "planned"]}}
+    },
+    "Envelope": {
+      "type": "object", "required": ["schema_version", "kind", "count", "items"],
+      "properties": {"schema_version": {"type": "string"}, "engine_version": {"type": "string"},
+                     "kind": {"enum": ["countries", "locations", "features", "exercises", "lessons"]},
+                     "generated_at": {"type": "string"}, "count": {"type": "integer"}, "items": {"type": "array"}}
+    }
+  },
+  "oneOf": [{"$ref": "#/$defs/Envelope"}, {"$ref": "#/$defs/Exercise"}]
+}

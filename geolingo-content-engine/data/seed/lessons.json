@@ -1,0 +1,1909 @@
+{
+ "schema_version": "1.0",
+ "engine_version": "0.1.0",
+ "kind": "lessons",
+ "generated_at": "2026-12-13T05:23:15.681408+00:00",
+ "count": 50,
+ "items": [
+  {
+   "id": "lesson_01",
+   "level": "beginner",
+   "title": {
+    "en": "Left or right? Driving sides of the world",
+    "ru": "Лево или право? Сторона движения"
+   },
+   "status": "ready",
+   "position": 1,
+   "selector": {
+    "tags": [
+     "driving_side"
+    ],
+    "types": [
+     "compare_countries"
+    ]
+   },
+   "objectives": {
+    "en": "Know which countries drive on the left",
+    "ru": "Знать страны с левосторонним движением"
+   },
+   "exercise_ids": [
+    "ex_eb4ecf80c49cac73",
+    "ex_6f7a771cbf3fd979",
+    "ex_d66e9081643d1805",
+    "ex_1bb756a7014c8662",
+    "ex_07532af67d56a803",
+    "ex_d7cc5776340410c4",
+    "ex_b8cb1c3679574d54",
+    "ex_8f478437110a0ba8",
+    "ex_6df0b256f7bb3f5c",
+    "ex_cbac3b56eab29da2",
+    "ex_22275baf40b76ca5",
+    "ex_e4477e59c0640997",
+    "ex_78fd0ac39987319d",
+    "ex_10765a6be9e31dca",
+    "ex_f6e0f288a23afd0a"
+   ],
+   "exercise_count": 15,
+   "skill_category": "country_comparison",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_02",
+   "level": "beginner",
+   "title": {
+    "en": "Alphabets at a glance",
+    "ru": "Алфавиты с первого взгляда"
+   },
+   "status": "ready",
+   "position": 2,
+   "selector": {
+    "types": [
+     "identify_script"
+    ],
+    "tags_any": [
+     "Latn",
+     "Cyrl",
+     "Grek",
+     "Arab",
+     "Hebr"
+    ]
+   },
+   "objectives": {
+    "en": "Tell Latin, Cyrillic, Greek, Arabic and Hebrew apart",
+    "ru": "Различать латиницу, кириллицу, греческий, арабский и иврит"
+   },
+   "exercise_ids": [
+    "ex_63bb1ca536192544",
+    "ex_f0ed116d2574e55a",
+    "ex_9792117703244334",
+    "ex_c093a306a76cb1df",
+    "ex_59e1958f17c54068",
+    "ex_69c840ca02985d6a",
+    "ex_2ef2bc0739ac1ff7",
+    "ex_3aaca59b0dc7c1fa",
+    "ex_5c4d457456cce8a2",
+    "ex_df97e92bd48dfd7a",
+    "ex_a5297d136dc0df2b",
+    "ex_a4a8969768ccbc63",
+    "ex_ebb930c81e927c8e",
+    "ex_eba3e02a57285684",
+    "ex_63193623cd1ec849"
+   ],
+   "exercise_count": 15,
+   "skill_category": "scripts_languages",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_03",
+   "level": "beginner",
+   "title": {
+    "en": "Scripts of East Asia",
+    "ru": "Письменности Восточной Азии"
+   },
+   "status": "ready",
+   "position": 3,
+   "selector": {
+    "types": [
+     "identify_script",
+     "compare_countries",
+     "guess_country"
+    ],
+    "countries": [
+     "JP",
+     "KR",
+     "CN",
+     "TW",
+     "HK",
+     "MO",
+     "MN"
+    ]
+   },
+   "objectives": {
+    "en": "Distinguish Japanese, Korean and Chinese writing",
+    "ru": "Отличать японское, корейское и китайское письмо"
+   },
+   "exercise_ids": [
+    "ex_ce34e843c02e36b5",
+    "ex_026cd6c4d4f68412",
+    "ex_66f459a8d2ff11df",
+    "ex_1add29ad05563e4c",
+    "ex_6ffb08c0921c3055",
+    "ex_70da66c9607f1b25",
+    "ex_a0064eab51573c41",
+    "ex_3a63319c32e668af",
+    "ex_eb4aebb251a7fa7d",
+    "ex_28666d9a2e68edc9",
+    "ex_5b20deb6e5bf8b7e",
+    "ex_71c87fedc95e4071",
+    "ex_5bec289a1c22b9ba",
+    "ex_6df0b256f7bb3f5c"
+   ],
+   "exercise_count": 14,
+   "skill_category": "scripts_languages",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_04",
+   "level": "beginner",
+   "title": {
+    "en": "Scripts of South and Southeast Asia",
+    "ru": "Письменности Южной и Юго-Восточной Азии"
+   },
+   "status": "ready",
+   "position": 4,
+   "selector": {
+    "types": [
+     "identify_script",
+     "compare_countries",
+     "guess_country"
+    ],
+    "countries": [
+     "TH",
+     "LA",
+     "KH",
+     "MM",
+     "IN",
+     "NP",
+     "BD",
+     "LK",
+     "MY",
+     "ID",
+     "PH"
+    ]
+   },
+   "objectives": {
+    "en": "Recognise Thai, Lao, Khmer, Devanagari, Bengali",
+    "ru": "Узнавать тайское, лаосское, кхмерское письмо, деванагари, бенгальское"
+   },
+   "exercise_ids": [
+    "ex_4480b2c2ab681571",
+    "ex_341b17960e855899",
+    "ex_5ee304fd510930b3",
+    "ex_2054ca0dc1b3729e",
+    "ex_fe19db2f22957f9e",
+    "ex_83098b70c8f3807d",
+    "ex_4b180fc4a575fbd7",
+    "ex_caed79a184531a96",
+    "ex_94cd276a392c3a81",
+    "ex_11de295d6df7833e",
+    "ex_66fddfc1055ebf79",
+    "ex_fb403b0530f74b75",
+    "ex_639cbe57b2a82128",
+    "ex_08dcf38f6ba033c9",
+    "ex_ad622fb56579f611"
+   ],
+   "exercise_count": 15,
+   "skill_category": "scripts_languages",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_05",
+   "level": "beginner",
+   "title": {
+    "en": "Your first real photos: Europe",
+    "ru": "Первые реальные фото: Европа"
+   },
+   "status": "ready",
+   "position": 5,
+   "selector": {
+    "types": [
+     "guess_country",
+     "guess_region",
+     "choose_explanation"
+    ],
+    "continents": [
+     "Europe"
+    ],
+    "difficulty": [
+     1,
+     4
+    ]
+   },
+   "objectives": {
+    "en": "Guess countries from street photos in Europe",
+    "ru": "Угадывать страны Европы по фото улиц"
+   },
+   "exercise_ids": [
+    "ex_5e9bdefdd7686f16",
+    "ex_1f5873c17e84ebea",
+    "ex_59d67d58b0ebad62",
+    "ex_319755105377514a",
+    "ex_a2e01f4e105c8b80",
+    "ex_a02473f37bac3383",
+    "ex_f51fee16b57a365d",
+    "ex_e30bf629ea61253c",
+    "ex_ac1102e9665fb0a0",
+    "ex_c3551f91d772f504",
+    "ex_5a3e7114be1fafa1",
+    "ex_cf90af871172251f",
+    "ex_62f2589c3388ff71",
+    "ex_7626f645ab0fde35",
+    "ex_bf1b490127bdfdbc"
+   ],
+   "exercise_count": 15,
+   "skill_category": "country_recognition",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_06",
+   "level": "beginner",
+   "title": {
+    "en": "Your first real photos: Asia",
+    "ru": "Первые реальные фото: Азия"
+   },
+   "status": "ready",
+   "position": 6,
+   "selector": {
+    "types": [
+     "guess_country",
+     "guess_region",
+     "choose_explanation"
+    ],
+    "continents": [
+     "Asia"
+    ],
+    "difficulty": [
+     1,
+     4
+    ]
+   },
+   "objectives": {
+    "en": "Guess countries from street photos in Asia",
+    "ru": "Угадывать страны Азии по фото улиц"
+   },
+   "exercise_ids": [
+    "ex_4f4e839816986ff6",
+    "ex_e49b525ca972dedf",
+    "ex_0b51c1fe6d9bead9",
+    "ex_080d15b7009ae66b",
+    "ex_66a3dd1ae4f6748a",
+    "ex_a875bbfd014416f9",
+    "ex_514407ba7f980945",
+    "ex_40e5fa70bf1514f0",
+    "ex_d05bf93352e7b011",
+    "ex_85a37c770426acd0",
+    "ex_738265bc7c104d7a",
+    "ex_f2ae11d84a85c2c6",
+    "ex_4cae9a6696735b2e",
+    "ex_9bbdeb41567f67e6",
+    "ex_113a619aa7fe18ad"
+   ],
+   "exercise_count": 15,
+   "skill_category": "country_recognition",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_07",
+   "level": "beginner",
+   "title": {
+    "en": "Your first real photos: the Americas",
+    "ru": "Первые реальные фото: Америка"
+   },
+   "status": "ready",
+   "position": 7,
+   "selector": {
+    "types": [
+     "guess_country",
+     "guess_region",
+     "choose_explanation"
+    ],
+    "continents": [
+     "North America",
+     "South America"
+    ]
+   },
+   "objectives": {
+    "en": "Guess countries in North and South America",
+    "ru": "Угадывать страны Северной и Южной Америки"
+   },
+   "exercise_ids": [
+    "ex_60488fa78bf1da70",
+    "ex_28798a7f72c05a6e",
+    "ex_a7c3feadaec4e016",
+    "ex_b4ec8b32091e4937",
+    "ex_0c024cdaf531dba1",
+    "ex_c286b74d64e58e4c",
+    "ex_fba1e98116a7da24",
+    "ex_8997620f6e225556",
+    "ex_888900924b25afa2",
+    "ex_c144dc501060bd4b",
+    "ex_fe0a3cd6858dcad4",
+    "ex_174d4b21b1d916d8",
+    "ex_74cd719992c5a6ae",
+    "ex_8f6c3d76a630661c",
+    "ex_bc6a5f0d1e001961"
+   ],
+   "exercise_count": 15,
+   "skill_category": "country_recognition",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_08",
+   "level": "beginner",
+   "title": {
+    "en": "Your first real photos: Africa and Oceania",
+    "ru": "Первые реальные фото: Африка и Океания"
+   },
+   "status": "ready",
+   "position": 8,
+   "selector": {
+    "types": [
+     "guess_country",
+     "guess_region",
+     "choose_explanation",
+     "place_on_map"
+    ],
+    "continents": [
+     "Africa",
+     "Oceania"
+    ]
+   },
+   "objectives": {
+    "en": "Guess countries in Africa and Oceania",
+    "ru": "Угадывать страны Африки и Океании"
+   },
+   "exercise_ids": [
+    "ex_db3f3d6a8887f60f",
+    "ex_f1a83f627244711e",
+    "ex_9e462fe94d6477ae",
+    "ex_c464228f1a8c761a",
+    "ex_33188f896932755d",
+    "ex_8fe2bf33e65501f5",
+    "ex_24b32587305bf88a",
+    "ex_250b2397f1708158",
+    "ex_7e385cc016c2ebd4",
+    "ex_2c3e9a7f17e6afca",
+    "ex_a414e0693d5ed64d",
+    "ex_80d5cfe615a40671",
+    "ex_f59171309545b5ae",
+    "ex_5b9c97105abeef1a",
+    "ex_e9c3d4f6d59b179a"
+   ],
+   "exercise_count": 15,
+   "skill_category": "country_recognition",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_09",
+   "level": "beginner",
+   "title": {
+    "en": "Capitals on the map: Europe",
+    "ru": "Столицы на карте: Европа"
+   },
+   "status": "ready",
+   "position": 9,
+   "selector": {
+    "tags": [
+     "capital"
+    ],
+    "types": [
+     "place_on_map"
+    ],
+    "continents": [
+     "Europe"
+    ]
+   },
+   "objectives": {
+    "en": "Place European capitals",
+    "ru": "Отмечать столицы Европы"
+   },
+   "exercise_ids": [
+    "ex_1bef112cc4b79130",
+    "ex_292bc8e947327398",
+    "ex_4d3dc2dd514314b7",
+    "ex_79e7805f2b0929ff",
+    "ex_bb40ad17d1b5401a",
+    "ex_8bb94be11ed17913",
+    "ex_e5633d227d0b13d2",
+    "ex_5cab6bb53b217456",
+    "ex_18746be231051359",
+    "ex_1a39efcd7ae675b2",
+    "ex_67e4517611d268d8",
+    "ex_8f0392243f8f0522",
+    "ex_ab811a55bb43c070",
+    "ex_0a9ec07d1719a13b",
+    "ex_262ff68463308cb7"
+   ],
+   "exercise_count": 15,
+   "skill_category": "map_skills",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_10",
+   "level": "beginner",
+   "title": {
+    "en": "Capitals on the map: Asia",
+    "ru": "Столицы на карте: Азия"
+   },
+   "status": "ready",
+   "position": 10,
+   "selector": {
+    "tags": [
+     "capital"
+    ],
+    "types": [
+     "place_on_map"
+    ],
+    "continents": [
+     "Asia"
+    ]
+   },
+   "objectives": {
+    "en": "Place Asian capitals",
+    "ru": "Отмечать столицы Азии"
+   },
+   "exercise_ids": [
+    "ex_406266c44c853a1f",
+    "ex_5929b632da253579",
+    "ex_1cd73f5db6976237",
+    "ex_d41d933d6b98108d",
+    "ex_a01daa5387feba4d",
+    "ex_5c644d23c8b24078",
+    "ex_e5c69db74ae3ca89",
+    "ex_b45bd9fb5cf37f39",
+    "ex_4ac059b9c6135f59",
+    "ex_1ed43f819afba0aa",
+    "ex_a72a93febd881567",
+    "ex_2be27651f7267be2",
+    "ex_3452bbc41a38a368",
+    "ex_9bf39fb765360fc9",
+    "ex_7c6e1eec48e738e2"
+   ],
+   "exercise_count": 15,
+   "skill_category": "map_skills",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_11",
+   "level": "beginner",
+   "title": {
+    "en": "Parts of the world",
+    "ru": "Части света"
+   },
+   "status": "ready",
+   "position": 11,
+   "selector": {
+    "tags": [
+     "world_subregion"
+    ],
+    "types": [
+     "guess_region"
+    ]
+   },
+   "objectives": {
+    "en": "Name the world subregion of a photo",
+    "ru": "Определять часть света по фото"
+   },
+   "exercise_ids": [
+    "ex_609fdf14102c8b33",
+    "ex_156f014488237166",
+    "ex_ee1e1b62c5d276bb",
+    "ex_956fee68803a267f",
+    "ex_941d4f2a3b6ab344",
+    "ex_40fc6f09524db126",
+    "ex_51729d9659927477",
+    "ex_145309bfc5a70e8e",
+    "ex_ec7e0f9ffa4303b5",
+    "ex_7192a1b6b383ecf4",
+    "ex_17f11ee00f72cf90",
+    "ex_7ea6f9212b1522ba",
+    "ex_16f36bace5d196f5",
+    "ex_6cef1208c03b4fb0",
+    "ex_b4a968f99df73f2f"
+   ],
+   "exercise_count": 15,
+   "skill_category": "regional_knowledge",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_12",
+   "level": "beginner",
+   "title": {
+    "en": "Cyrillic countries",
+    "ru": "Страны кириллицы"
+   },
+   "status": "ready",
+   "position": 12,
+   "selector": {
+    "types": [
+     "identify_script",
+     "compare_countries"
+    ],
+    "tags_any": [
+     "Cyrl"
+    ]
+   },
+   "objectives": {
+    "en": "Know where Cyrillic is official",
+    "ru": "Знать, где официальна кириллица"
+   },
+   "exercise_ids": [
+    "ex_5d39bb247c85b606",
+    "ex_c1c55c94906ecb21",
+    "ex_1733858375f0a936",
+    "ex_da515acd7383d137",
+    "ex_55ddcae3f47d4268",
+    "ex_b6ed7192d9693f33",
+    "ex_63193623cd1ec849",
+    "ex_f0ed116d2574e55a",
+    "ex_5bec289a1c22b9ba"
+   ],
+   "exercise_count": 9,
+   "skill_category": "scripts_languages",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_13",
+   "level": "intermediate",
+   "title": {
+    "en": "Special letters of Latin alphabets",
+    "ru": "Особые буквы латиницы"
+   },
+   "status": "draft",
+   "position": 13,
+   "selector": {
+    "tags": [
+     "letters"
+    ],
+    "types": [
+     "identify_script"
+    ]
+   },
+   "objectives": {
+    "en": "Use diacritics to identify languages (exercises are editorial: lesson becomes ready after review)",
+    "ru": "Определять язык по диакритике"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "scripts_languages",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_14",
+   "level": "intermediate",
+   "title": {
+    "en": "Telling Cyrillic languages apart",
+    "ru": "Различаем кириллические языки"
+   },
+   "status": "ready",
+   "position": 14,
+   "selector": {
+    "types": [
+     "identify_script",
+     "compare_countries"
+    ],
+    "countries": [
+     "RU",
+     "UA",
+     "BG",
+     "RS",
+     "MK",
+     "BY",
+     "KZ",
+     "MN"
+    ]
+   },
+   "objectives": {
+    "en": "Russian vs Ukrainian vs Bulgarian vs Serbian",
+    "ru": "Русский, украинский, болгарский, сербский"
+   },
+   "exercise_ids": [
+    "ex_7501dd112560eff0",
+    "ex_8b2c26d825bc6428",
+    "ex_e6e1876192443395",
+    "ex_0caa28431d15ae83",
+    "ex_ce3d0678b4114272",
+    "ex_6a71cc2a2a530699",
+    "ex_86e68d899df69b10",
+    "ex_7aa3bacfe95199ee",
+    "ex_be5c7609893c5d43",
+    "ex_63193623cd1ec849",
+    "ex_c1c55c94906ecb21",
+    "ex_da515acd7383d137",
+    "ex_5bec289a1c22b9ba",
+    "ex_b6ed7192d9693f33",
+    "ex_55ddcae3f47d4268"
+   ],
+   "exercise_count": 15,
+   "skill_category": "scripts_languages",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_15",
+   "level": "intermediate",
+   "title": {
+    "en": "Website domains as clues",
+    "ru": "Домены сайтов как подсказка"
+   },
+   "status": "ready",
+   "position": 15,
+   "selector": {
+    "tags": [
+     "tld"
+    ],
+    "types": [
+     "compare_countries"
+    ]
+   },
+   "objectives": {
+    "en": "Match top-level domains to countries",
+    "ru": "Сопоставлять домены и страны"
+   },
+   "exercise_ids": [
+    "ex_c0d79cc97ccb8c02",
+    "ex_31d13cefbbaed36c",
+    "ex_ab37360e1313868f",
+    "ex_5fa19408098aba3b",
+    "ex_94d18fc0941fe1c0",
+    "ex_3726362941b236df",
+    "ex_7019b537d788574b",
+    "ex_984039c8e1f8030d",
+    "ex_d47af6e298b4c71d",
+    "ex_1bd4e95940ecd70e",
+    "ex_bde567ccc2672a68",
+    "ex_3c5e2e4eb84670da",
+    "ex_ed24c205ef7a06ae",
+    "ex_c7f7200eddcd6d91",
+    "ex_d6c20529603bc437"
+   ],
+   "exercise_count": 15,
+   "skill_category": "country_comparison",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_16",
+   "level": "intermediate",
+   "title": {
+    "en": "Iberia and Latin America",
+    "ru": "Пиренеи и Латинская Америка"
+   },
+   "status": "ready",
+   "position": 16,
+   "selector": {
+    "types": [
+     "compare_countries",
+     "guess_country",
+     "choose_explanation"
+    ],
+    "countries": [
+     "ES",
+     "PT",
+     "BR",
+     "AR",
+     "UY",
+     "CL",
+     "MX",
+     "CO",
+     "PE",
+     "EC"
+    ]
+   },
+   "objectives": {
+    "en": "Spain, Portugal and Latin America side by side",
+    "ru": "Испания, Португалия и Латинская Америка"
+   },
+   "exercise_ids": [
+    "ex_b2ee8f2c21a39eeb",
+    "ex_a78e007ac759ee5b",
+    "ex_eff53d1e3252e84f",
+    "ex_8730fa6a249fa7df",
+    "ex_b78aa744f30e2169",
+    "ex_52f49d37df721105",
+    "ex_a2c610741b18bd30",
+    "ex_3d4c3079ddafacd0",
+    "ex_d8ad3375c167dd0e",
+    "ex_e3b1e0e2360f49f5",
+    "ex_6ea3829bfdb66e27",
+    "ex_96e81a5f6fa4970a",
+    "ex_25880f33be84385d",
+    "ex_a76701b07cbcb703",
+    "ex_61d2f07582324db6"
+   ],
+   "exercise_count": 15,
+   "skill_category": "country_comparison",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_17",
+   "level": "intermediate",
+   "title": {
+    "en": "Explain your guess",
+    "ru": "Объясни свой выбор"
+   },
+   "status": "ready",
+   "position": 17,
+   "selector": {
+    "types": [
+     "choose_explanation"
+    ]
+   },
+   "objectives": {
+    "en": "Pick the correct reasoning for a location",
+    "ru": "Выбирать верное объяснение"
+   },
+   "exercise_ids": [
+    "ex_e7d7f3b6e1bf9bc5",
+    "ex_6c71b6d5b3d99516",
+    "ex_358aba7c67538bf0",
+    "ex_845be348c442c7f1",
+    "ex_9418e50ac108e4c3",
+    "ex_ee4383c6b4e46e81",
+    "ex_4e35f66ce74d88b1",
+    "ex_125d70c7fb3a49bd",
+    "ex_ba33742acc5bfc30",
+    "ex_248803b46167e8bb",
+    "ex_f657d739251dc008",
+    "ex_b8e97430a141f012",
+    "ex_74bbc7abb255235a",
+    "ex_94e9d5b9a44238fd",
+    "ex_04c5649e2ac81938"
+   ],
+   "exercise_count": 15,
+   "skill_category": "reasoning",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_18",
+   "level": "intermediate",
+   "title": {
+    "en": "Real text in real photos",
+    "ru": "Настоящие надписи на фото"
+   },
+   "status": "draft",
+   "position": 18,
+   "selector": {
+    "tags": [
+     "ocr"
+    ],
+    "types": [
+     "identify_script"
+    ]
+   },
+   "objectives": {
+    "en": "Read the script on photo signs (OCR detections: lesson becomes ready after reviewers confirm them)",
+    "ru": "Определять письменность по фото"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "scripts_languages",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_19",
+   "level": "intermediate",
+   "title": {
+    "en": "Capitals on the map: Africa and the Americas",
+    "ru": "Столицы на карте: Африка и Америка"
+   },
+   "status": "ready",
+   "position": 19,
+   "selector": {
+    "tags": [
+     "capital"
+    ],
+    "types": [
+     "place_on_map"
+    ],
+    "continents": [
+     "Africa",
+     "North America",
+     "South America"
+    ]
+   },
+   "objectives": {
+    "en": "Place capitals of Africa and the Americas",
+    "ru": "Отмечать столицы Африки и Америки"
+   },
+   "exercise_ids": [
+    "ex_76dddc2e33792802",
+    "ex_10a5b448448a2480",
+    "ex_a97829f97e02d434",
+    "ex_260a62d445c8af3a",
+    "ex_7f82bfefcdcfd8dc",
+    "ex_5605af7bcfeb4e78",
+    "ex_0fbaf921d640ec1a",
+    "ex_45777fd49adcc11b",
+    "ex_45f8a76ffda183dd",
+    "ex_bfa36b56462974e0",
+    "ex_7ddc22cfc99158fb",
+    "ex_62c376d10e8dd4ba",
+    "ex_8f913334a76113ca",
+    "ex_b85716a785cd65f0",
+    "ex_54fc9e4a5ff236f3"
+   ],
+   "exercise_count": 15,
+   "skill_category": "map_skills",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_20",
+   "level": "intermediate",
+   "title": {
+    "en": "Neighbours that look alike",
+    "ru": "Похожие соседи"
+   },
+   "status": "ready",
+   "position": 20,
+   "selector": {
+    "types": [
+     "compare_countries"
+    ]
+   },
+   "objectives": {
+    "en": "Separate commonly confused neighbours",
+    "ru": "Различать часто путаемые страны"
+   },
+   "exercise_ids": [
+    "ex_68cb191f93548d6c",
+    "ex_9de02382afe4affd",
+    "ex_1032e88361ffa256",
+    "ex_e2c6b9e354328e03",
+    "ex_d61f4b98dafa07d9",
+    "ex_cc3605b390d3d844",
+    "ex_e7881e37a3b63b09",
+    "ex_6bfd8f8b3c780b8a",
+    "ex_3d0665f8166d938f",
+    "ex_a14a31225a009ea6",
+    "ex_b6a28efadcec0c4b",
+    "ex_fce959c2fa2a6cb9",
+    "ex_183b12d4b45fb6fb",
+    "ex_e8b783653605b121",
+    "ex_792547ada5966372"
+   ],
+   "exercise_count": 15,
+   "skill_category": "country_comparison",
+   "target_exercises": 15
+  },
+  {
+   "id": "lesson_21",
+   "level": "intermediate",
+   "title": {
+    "en": "Licence plates of Europe",
+    "ru": "Номерные знаки Европы"
+   },
+   "status": "planned",
+   "position": 21,
+   "selector": {
+    "skill_category": "road_furniture"
+   },
+   "objectives": {
+    "en": "Planned lesson: Licence plates of Europe",
+    "ru": "Планируемый урок: Номерные знаки Европы"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "road_furniture",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_22",
+   "level": "intermediate",
+   "title": {
+    "en": "Road markings around the world",
+    "ru": "Дорожная разметка мира"
+   },
+   "status": "planned",
+   "position": 22,
+   "selector": {
+    "skill_category": "road_signs"
+   },
+   "objectives": {
+    "en": "Planned lesson: Road markings around the world",
+    "ru": "Планируемый урок: Дорожная разметка мира"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "road_signs",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_23",
+   "level": "intermediate",
+   "title": {
+    "en": "Regions of large countries",
+    "ru": "Регионы больших стран"
+   },
+   "status": "planned",
+   "position": 23,
+   "selector": {
+    "skill_category": "regional_knowledge"
+   },
+   "objectives": {
+    "en": "Planned lesson: Regions of large countries",
+    "ru": "Планируемый урок: Регионы больших стран"
+   },
+   "exercise_ids": [
+    "ex_3788c335610b995c",
+    "ex_12950a5eedf21ada",
+    "ex_7bbc1bdcb2063b85",
+    "ex_10a163bb061e8e4e",
+    "ex_198dccc3f2a3967c",
+    "ex_adf02623909c97f1",
+    "ex_492d65d14bf43ca0",
+    "ex_f12ce0f5d8b33acc",
+    "ex_e6405648932c09e7",
+    "ex_8a44c18da7b6a265",
+    "ex_d722781674afda74",
+    "ex_3db7b78c17522a3d",
+    "ex_7959da5b4b058b90",
+    "ex_f3753de849632428",
+    "ex_e47beb3c43429f27",
+    "ex_21e1396e1fd08aa4",
+    "ex_27645335a6bb2d3b",
+    "ex_26d7352f26976b6d",
+    "ex_a0c287f01a078768",
+    "ex_d3f333ec57e469a1"
+   ],
+   "exercise_count": 20,
+   "skill_category": "regional_knowledge",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_24",
+   "level": "intermediate",
+   "title": {
+    "en": "Southeast Asia deep dive",
+    "ru": "Юго-Восточная Азия подробно"
+   },
+   "status": "planned",
+   "position": 24,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Southeast Asia deep dive",
+    "ru": "Планируемый урок: Юго-Восточная Азия подробно"
+   },
+   "exercise_ids": [
+    "ex_a6fa743298547ce5",
+    "ex_fdce3ef6a763587a",
+    "ex_b9e98a104a479917",
+    "ex_86a9b068d87b3b04",
+    "ex_2b533eb1013e42a6",
+    "ex_b474bb37dedd4b16",
+    "ex_ff16584296041a08",
+    "ex_e9415cc061b60bce",
+    "ex_16ff2e3742b259a8",
+    "ex_c156ef98f162089e",
+    "ex_b594dd9a998c1a33",
+    "ex_d00dac62d9aabc49",
+    "ex_d6ac585a6db3cff9",
+    "ex_de537fb69a534cae",
+    "ex_cc12acd9f2995fba",
+    "ex_1ddeb5a0fc9ff4cd",
+    "ex_81370ef435011079",
+    "ex_4e945c1fc0d32ab5",
+    "ex_6a865cdbe466b7c2",
+    "ex_4e45e178b226b851"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_25",
+   "level": "intermediate",
+   "title": {
+    "en": "East Africa",
+    "ru": "Восточная Африка"
+   },
+   "status": "planned",
+   "position": 25,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: East Africa",
+    "ru": "Планируемый урок: Восточная Африка"
+   },
+   "exercise_ids": [
+    "ex_74142fde25dc6372",
+    "ex_0fe0da7e5c0d91e4",
+    "ex_7d9d002e3937908f",
+    "ex_27f8a4202f5a628b",
+    "ex_d7922419ac2baec8",
+    "ex_c3652d0f48d4057e",
+    "ex_745e4c46391398b9",
+    "ex_58830767bed2ca79",
+    "ex_671dd56e64813b59",
+    "ex_f5231a45daf23fd8",
+    "ex_2356a9fcd14c70a3",
+    "ex_3542a0add314708b",
+    "ex_8544b358fd53f308",
+    "ex_c47aa276d2fc553d",
+    "ex_e9ace8e886744f70",
+    "ex_ba49bcf060d6d18f",
+    "ex_b3812733455779e7",
+    "ex_21dc61780ed28367",
+    "ex_7047fd8035f4e7df",
+    "ex_3b7ec7e2ef114d02"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_26",
+   "level": "advanced",
+   "title": {
+    "en": "Road signs and their colours",
+    "ru": "Дорожные знаки и их цвета"
+   },
+   "status": "planned",
+   "position": 26,
+   "selector": {
+    "skill_category": "road_signs"
+   },
+   "objectives": {
+    "en": "Planned lesson: Road signs and their colours",
+    "ru": "Планируемый урок: Дорожные знаки и их цвета"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "road_signs",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_27",
+   "level": "advanced",
+   "title": {
+    "en": "Bollards and delineators",
+    "ru": "Столбики и делиниаторы"
+   },
+   "status": "planned",
+   "position": 27,
+   "selector": {
+    "skill_category": "road_furniture"
+   },
+   "objectives": {
+    "en": "Planned lesson: Bollards and delineators",
+    "ru": "Планируемый урок: Столбики и делиниаторы"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "road_furniture",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_28",
+   "level": "advanced",
+   "title": {
+    "en": "Utility poles",
+    "ru": "Электрические столбы"
+   },
+   "status": "planned",
+   "position": 28,
+   "selector": {
+    "skill_category": "road_furniture"
+   },
+   "objectives": {
+    "en": "Planned lesson: Utility poles",
+    "ru": "Планируемый урок: Электрические столбы"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "road_furniture",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_29",
+   "level": "advanced",
+   "title": {
+    "en": "Architecture styles",
+    "ru": "Архитектурные стили"
+   },
+   "status": "planned",
+   "position": 29,
+   "selector": {
+    "skill_category": "architecture"
+   },
+   "objectives": {
+    "en": "Planned lesson: Architecture styles",
+    "ru": "Планируемый урок: Архитектурные стили"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "architecture",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_30",
+   "level": "advanced",
+   "title": {
+    "en": "Vegetation and climate zones",
+    "ru": "Растительность и климат"
+   },
+   "status": "planned",
+   "position": 30,
+   "selector": {
+    "skill_category": "clue_spotting"
+   },
+   "objectives": {
+    "en": "Planned lesson: Vegetation and climate zones",
+    "ru": "Планируемый урок: Растительность и климат"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "clue_spotting",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_31",
+   "level": "advanced",
+   "title": {
+    "en": "Soil, terrain and relief",
+    "ru": "Почва и рельеф"
+   },
+   "status": "planned",
+   "position": 31,
+   "selector": {
+    "skill_category": "clue_spotting"
+   },
+   "objectives": {
+    "en": "Planned lesson: Soil, terrain and relief",
+    "ru": "Планируемый урок: Почва и рельеф"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "clue_spotting",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_32",
+   "level": "advanced",
+   "title": {
+    "en": "Rural roads",
+    "ru": "Сельские дороги"
+   },
+   "status": "planned",
+   "position": 32,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Rural roads",
+    "ru": "Планируемый урок: Сельские дороги"
+   },
+   "exercise_ids": [
+    "ex_da9eadf88be5e183",
+    "ex_95452c8bc3836b25",
+    "ex_b10ae23f0d2f2cc3",
+    "ex_a097bcc1060cb530",
+    "ex_9959c97ca5f1918e",
+    "ex_fa0128852967c6c4",
+    "ex_381a32ca8bb629b1",
+    "ex_cc8e80c6de682925",
+    "ex_d10e46c594205ef8",
+    "ex_ce2b0a559ecd5f31",
+    "ex_e0c009e9f76da9f2",
+    "ex_e05d585b12f4d040",
+    "ex_c964886c4c081846",
+    "ex_49c8617ae6eb6e6b",
+    "ex_251ff737292c34e4",
+    "ex_4be4a39a09730d49",
+    "ex_d8c559c65fdcd402",
+    "ex_2302678155a01ffc",
+    "ex_17ff60ec11a956e2",
+    "ex_714fe346fb65ac25"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_33",
+   "level": "advanced",
+   "title": {
+    "en": "Balkans",
+    "ru": "Балканы"
+   },
+   "status": "planned",
+   "position": 33,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Balkans",
+    "ru": "Планируемый урок: Балканы"
+   },
+   "exercise_ids": [
+    "ex_5fddae541e64df4c",
+    "ex_af7a3db69bb47285",
+    "ex_b44e1148743a7ee3",
+    "ex_76d91681e2a95134",
+    "ex_37fb1805c8884c64",
+    "ex_8f2c80244bcf1d55",
+    "ex_b74ece2269107d62",
+    "ex_f23fc2e66f52e88a",
+    "ex_6598168303f5cc8a",
+    "ex_20165756d7447fe9",
+    "ex_0c2b1a90d2e20b4a",
+    "ex_344a8f3a10c0bfce",
+    "ex_11df11782da97660",
+    "ex_2b17cfbc73598808",
+    "ex_1cd7f082eeccbfeb",
+    "ex_0ba3a7108215f6cf",
+    "ex_729ca09f7946b8c3",
+    "ex_bb33c9b93e45b046",
+    "ex_69722dfe04f0bc53",
+    "ex_69457ffd77cf502b"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_34",
+   "level": "advanced",
+   "title": {
+    "en": "Baltics and Nordics",
+    "ru": "Прибалтика и Скандинавия"
+   },
+   "status": "planned",
+   "position": 34,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Baltics and Nordics",
+    "ru": "Планируемый урок: Прибалтика и Скандинавия"
+   },
+   "exercise_ids": [
+    "ex_c03a6b37f7333726",
+    "ex_32d37878c45f6637",
+    "ex_c68978d94b3baa47",
+    "ex_377ed48980a00f01",
+    "ex_c7b912395b0b1121",
+    "ex_44edeffca41cbad1",
+    "ex_2bcb85513283f995",
+    "ex_0a4c75dff85b6293",
+    "ex_cb57da12d6864d5c",
+    "ex_ad2bc6485f309256",
+    "ex_c2b9f03dbba41b53",
+    "ex_2e92a6481c2db53c",
+    "ex_5e776e526527917d",
+    "ex_77711318fa022039",
+    "ex_41d7164f4fe8ffb1",
+    "ex_b8968c83669f9db9",
+    "ex_1bf118eeca9075cd",
+    "ex_3605e8b1a75b87fb",
+    "ex_73b211b15615f8e3",
+    "ex_5dbf809061e4d576"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_35",
+   "level": "advanced",
+   "title": {
+    "en": "Andean countries",
+    "ru": "Андские страны"
+   },
+   "status": "planned",
+   "position": 35,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Andean countries",
+    "ru": "Планируемый урок: Андские страны"
+   },
+   "exercise_ids": [
+    "ex_db2cbb01380c1d7d",
+    "ex_675222c0703ac7fb",
+    "ex_7e03a2867bed29b0",
+    "ex_1a40422957ae49fd",
+    "ex_d5f133f875ec7443",
+    "ex_7c997980c6e3620e",
+    "ex_7cf06da70d6af57f",
+    "ex_c77fb8c210f3035f",
+    "ex_01d5bef75c269307",
+    "ex_d7d1f08ac345cb85",
+    "ex_3becfcc554b90e30",
+    "ex_42a0afb928bc0d3a",
+    "ex_29f498dd6d954e52",
+    "ex_8fd8f98f5f2e32b2",
+    "ex_b1519f9865bcbe28",
+    "ex_199a4cddcd3cc863",
+    "ex_40ed58411a80efd0",
+    "ex_cba88a3cff1c7308",
+    "ex_89ff62cf13b03b7e",
+    "ex_7aac8059f79f9a28"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_36",
+   "level": "advanced",
+   "title": {
+    "en": "Place real photos on the map",
+    "ru": "Реальные фото на карте"
+   },
+   "status": "planned",
+   "position": 36,
+   "selector": {
+    "skill_category": "map_skills"
+   },
+   "objectives": {
+    "en": "Planned lesson: Place real photos on the map",
+    "ru": "Планируемый урок: Реальные фото на карте"
+   },
+   "exercise_ids": [
+    "ex_d0a4c5251d966228",
+    "ex_b177e7c22e2a01f4",
+    "ex_d4e36c1d0e9e3291",
+    "ex_64a3f1a9aba25816",
+    "ex_137768f0f3f874a4",
+    "ex_ec6a8759e677931c",
+    "ex_ecc0be69d3cb2796",
+    "ex_bac7b993f9a62db1",
+    "ex_34b345797be954ba",
+    "ex_14b52c1e76ab8bc7",
+    "ex_80ca44bf58aa6211",
+    "ex_2d24a5d3d146ff51",
+    "ex_8d3f681d80b95e3c",
+    "ex_e1aed7b7e21412ff",
+    "ex_d5147fc3cb81000e",
+    "ex_0c2976ce4db606d8",
+    "ex_397530337f9716a5",
+    "ex_e7624754372815dc",
+    "ex_099d70c8f667ed8d",
+    "ex_b8e1c1246f273e40"
+   ],
+   "exercise_count": 20,
+   "skill_category": "map_skills",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_37",
+   "level": "advanced",
+   "title": {
+    "en": "Find the clue",
+    "ru": "Найди подсказку"
+   },
+   "status": "planned",
+   "position": 37,
+   "selector": {
+    "skill_category": "clue_spotting"
+   },
+   "objectives": {
+    "en": "Planned lesson: Find the clue",
+    "ru": "Планируемый урок: Найди подсказку"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "clue_spotting",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_38",
+   "level": "expert",
+   "title": {
+    "en": "Central Asia",
+    "ru": "Центральная Азия"
+   },
+   "status": "planned",
+   "position": 38,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Central Asia",
+    "ru": "Планируемый урок: Центральная Азия"
+   },
+   "exercise_ids": [
+    "ex_2031e05ab00250ef",
+    "ex_220be2cc7a5e1786",
+    "ex_f0f8caf3a14be524",
+    "ex_32e5e6b58535b819",
+    "ex_6efda1289db4f0a6",
+    "ex_bbef2b944aed838b",
+    "ex_588dcea4d7443184",
+    "ex_61fa77f0d0ce0925",
+    "ex_ba5183c6a9cb3b65",
+    "ex_1bcf3e999e2a0031",
+    "ex_201dc434735e77f5",
+    "ex_ce4b108cac5ac842",
+    "ex_4bcf9628f212b562",
+    "ex_c8b6476aff36dc6d",
+    "ex_15784d104035e369",
+    "ex_044fa1c666d97505",
+    "ex_dd82287abe968c6e",
+    "ex_79c866ef0c16ef3a",
+    "ex_1ed4f46102b32252",
+    "ex_25349f5f32450716"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_39",
+   "level": "expert",
+   "title": {
+    "en": "West Africa",
+    "ru": "Западная Африка"
+   },
+   "status": "planned",
+   "position": 39,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: West Africa",
+    "ru": "Планируемый урок: Западная Африка"
+   },
+   "exercise_ids": [
+    "ex_37e7e7ed7aa2a770",
+    "ex_89e3ee558c419ad0",
+    "ex_8deb07fbd33ae71e",
+    "ex_d0ce6464f69b93b4",
+    "ex_4faa1f0f3f840be7",
+    "ex_8ebb45f32cf2ffc3",
+    "ex_eb7404fac52d79bc",
+    "ex_a138f57835242b1c",
+    "ex_4403b5161fd3a8db",
+    "ex_90ac5a616e7eac47",
+    "ex_fb45c376e0d1f4ef",
+    "ex_ba658bbf4d52df68",
+    "ex_ca48a3cbc66f2357",
+    "ex_3b46c00c6f1bac6e",
+    "ex_3cc24407758ef382",
+    "ex_e5354e8dfe9a4352",
+    "ex_4ee3003b9c93c85d",
+    "ex_fe868b415f678381",
+    "ex_013d16d458d7d206",
+    "ex_c15118ceb44b32f6"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_40",
+   "level": "expert",
+   "title": {
+    "en": "Caribbean islands",
+    "ru": "Острова Карибского моря"
+   },
+   "status": "planned",
+   "position": 40,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Caribbean islands",
+    "ru": "Планируемый урок: Острова Карибского моря"
+   },
+   "exercise_ids": [
+    "ex_152ebb6ea9bc63ee",
+    "ex_5e0992063e2d1ac0",
+    "ex_0c511d4b0137c6d0",
+    "ex_0d7c7d9c8622cdc5",
+    "ex_f4312bef9d49b1e9",
+    "ex_3ce5c926169aa69a",
+    "ex_c85864a44cb2e100",
+    "ex_4480b2c2ab681571",
+    "ex_66f459a8d2ff11df",
+    "ex_341b17960e855899",
+    "ex_c156ef98f162089e",
+    "ex_71c87fedc95e4071",
+    "ex_5ee304fd510930b3",
+    "ex_94cd276a392c3a81",
+    "ex_b9e98a104a479917",
+    "ex_ff16584296041a08",
+    "ex_3a63319c32e668af",
+    "ex_eb4aebb251a7fa7d",
+    "ex_e9415cc061b60bce",
+    "ex_a6fa743298547ce5"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_41",
+   "level": "expert",
+   "title": {
+    "en": "Pacific islands",
+    "ru": "Острова Тихого океана"
+   },
+   "status": "planned",
+   "position": 41,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Pacific islands",
+    "ru": "Планируемый урок: Острова Тихого океана"
+   },
+   "exercise_ids": [
+    "ex_341b17960e855899",
+    "ex_66f459a8d2ff11df",
+    "ex_4480b2c2ab681571",
+    "ex_3a63319c32e668af",
+    "ex_5ee304fd510930b3",
+    "ex_eb4aebb251a7fa7d",
+    "ex_74142fde25dc6372",
+    "ex_94cd276a392c3a81",
+    "ex_b474bb37dedd4b16",
+    "ex_28666d9a2e68edc9",
+    "ex_b9e98a104a479917",
+    "ex_c156ef98f162089e",
+    "ex_5b20deb6e5bf8b7e",
+    "ex_a6fa743298547ce5",
+    "ex_86a9b068d87b3b04",
+    "ex_de537fb69a534cae",
+    "ex_7d9d002e3937908f",
+    "ex_d6ac585a6db3cff9",
+    "ex_cc12acd9f2995fba",
+    "ex_27f8a4202f5a628b"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_42",
+   "level": "expert",
+   "title": {
+    "en": "Middle East",
+    "ru": "Ближний Восток"
+   },
+   "status": "planned",
+   "position": 42,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Middle East",
+    "ru": "Планируемый урок: Ближний Восток"
+   },
+   "exercise_ids": [
+    "ex_341b17960e855899",
+    "ex_4480b2c2ab681571",
+    "ex_66f459a8d2ff11df",
+    "ex_ff16584296041a08",
+    "ex_86a9b068d87b3b04",
+    "ex_5ee304fd510930b3",
+    "ex_11de295d6df7833e",
+    "ex_b474bb37dedd4b16",
+    "ex_eb4aebb251a7fa7d",
+    "ex_3a63319c32e668af",
+    "ex_16ff2e3742b259a8",
+    "ex_c156ef98f162089e",
+    "ex_e9415cc061b60bce",
+    "ex_a6fa743298547ce5",
+    "ex_5b20deb6e5bf8b7e",
+    "ex_27f8a4202f5a628b",
+    "ex_cc12acd9f2995fba",
+    "ex_d7922419ac2baec8",
+    "ex_d00dac62d9aabc49",
+    "ex_1f5873c17e84ebea"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_43",
+   "level": "expert",
+   "title": {
+    "en": "Hard regional guessing",
+    "ru": "Сложные регионы"
+   },
+   "status": "planned",
+   "position": 43,
+   "selector": {
+    "skill_category": "regional_knowledge"
+   },
+   "objectives": {
+    "en": "Planned lesson: Hard regional guessing",
+    "ru": "Планируемый урок: Сложные регионы"
+   },
+   "exercise_ids": [
+    "ex_e98909c10cd80f44",
+    "ex_71c525b0ef130fb9",
+    "ex_5445dc2fd99c2e8b",
+    "ex_97d24d60ba07acb5",
+    "ex_95be63d51a1911c7",
+    "ex_9dffd9cd00b42147",
+    "ex_6b3c81c5d12a23c5",
+    "ex_d34ece2c76fbc0a2",
+    "ex_e7ed7c15ed5beace",
+    "ex_6cf897764d11027e",
+    "ex_b8cc0ead8fcb2b42",
+    "ex_a4027a0efbcf0e4c",
+    "ex_cc1f79f747862c53",
+    "ex_5cd882bc15a25ea0",
+    "ex_c043bc419e76683e",
+    "ex_a9a4f182700d4cd5",
+    "ex_d8e09916f56b2b83",
+    "ex_1ead10acdd7cd893",
+    "ex_c161d59028c0fa38",
+    "ex_1de08a7e900d0cc5"
+   ],
+   "exercise_count": 20,
+   "skill_category": "regional_knowledge",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_44",
+   "level": "expert",
+   "title": {
+    "en": "Mixed expert challenge I",
+    "ru": "Экспертный микс I"
+   },
+   "status": "planned",
+   "position": 44,
+   "selector": {
+    "skill_category": "reasoning"
+   },
+   "objectives": {
+    "en": "Planned lesson: Mixed expert challenge I",
+    "ru": "Планируемый урок: Экспертный микс I"
+   },
+   "exercise_ids": [
+    "ex_8f8eb6a72f2fc01f",
+    "ex_b12b376bc8e3fc18",
+    "ex_f183965898a941db",
+    "ex_1da57556fbf4addc",
+    "ex_90755888f84c9279",
+    "ex_9418e50ac108e4c3",
+    "ex_358aba7c67538bf0",
+    "ex_f657d739251dc008",
+    "ex_4e35f66ce74d88b1",
+    "ex_b8e97430a141f012",
+    "ex_6c71b6d5b3d99516",
+    "ex_ba33742acc5bfc30",
+    "ex_248803b46167e8bb",
+    "ex_74bbc7abb255235a",
+    "ex_94e9d5b9a44238fd"
+   ],
+   "exercise_count": 15,
+   "skill_category": "reasoning",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_45",
+   "level": "expert",
+   "title": {
+    "en": "Mixed expert challenge II",
+    "ru": "Экспертный микс II"
+   },
+   "status": "planned",
+   "position": 45,
+   "selector": {
+    "skill_category": "reasoning"
+   },
+   "objectives": {
+    "en": "Planned lesson: Mixed expert challenge II",
+    "ru": "Планируемый урок: Экспертный микс II"
+   },
+   "exercise_ids": [
+    "ex_ee4383c6b4e46e81",
+    "ex_4e35f66ce74d88b1",
+    "ex_f657d739251dc008",
+    "ex_b8e97430a141f012",
+    "ex_ba33742acc5bfc30",
+    "ex_248803b46167e8bb",
+    "ex_e7d7f3b6e1bf9bc5",
+    "ex_9418e50ac108e4c3",
+    "ex_8f8eb6a72f2fc01f",
+    "ex_1da57556fbf4addc",
+    "ex_b12b376bc8e3fc18",
+    "ex_125d70c7fb3a49bd",
+    "ex_94e9d5b9a44238fd",
+    "ex_74bbc7abb255235a",
+    "ex_04c5649e2ac81938"
+   ],
+   "exercise_count": 15,
+   "skill_category": "reasoning",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_46",
+   "level": "expert",
+   "title": {
+    "en": "Precision pinpointing",
+    "ru": "Точная геолокация"
+   },
+   "status": "planned",
+   "position": 46,
+   "selector": {
+    "skill_category": "map_skills"
+   },
+   "objectives": {
+    "en": "Planned lesson: Precision pinpointing",
+    "ru": "Планируемый урок: Точная геолокация"
+   },
+   "exercise_ids": [
+    "ex_ee0b21e4c1aa7ecc",
+    "ex_3e11a50cbc874227",
+    "ex_cfcdfb3bf884eaec",
+    "ex_d5eda19fd6de4e7e",
+    "ex_bec2a8b0c50f366c",
+    "ex_6a314da01b80ed56",
+    "ex_ca33d6a60edcde82",
+    "ex_4725decfc2f443c2",
+    "ex_b9629a58007db642",
+    "ex_d0c94604970dfeb3",
+    "ex_e6385390aee2a5f5",
+    "ex_5b44f3958a6fad8c",
+    "ex_e6273c42ac3becdd",
+    "ex_b608cdb307f0197b",
+    "ex_7df39ee4f4f82e79",
+    "ex_1bb9414117e5b99a",
+    "ex_3fd231f2ad16a5ce",
+    "ex_8f1f3311fd639145",
+    "ex_eecf022be6e3d712",
+    "ex_c53507bd39f52350"
+   ],
+   "exercise_count": 20,
+   "skill_category": "map_skills",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_47",
+   "level": "expert",
+   "title": {
+    "en": "Speed rounds",
+    "ru": "Скоростные раунды"
+   },
+   "status": "planned",
+   "position": 47,
+   "selector": {
+    "skill_category": "country_recognition"
+   },
+   "objectives": {
+    "en": "Planned lesson: Speed rounds",
+    "ru": "Планируемый урок: Скоростные раунды"
+   },
+   "exercise_ids": [
+    "ex_341b17960e855899",
+    "ex_66f459a8d2ff11df",
+    "ex_4480b2c2ab681571",
+    "ex_2b533eb1013e42a6",
+    "ex_86a9b068d87b3b04",
+    "ex_b474bb37dedd4b16",
+    "ex_94cd276a392c3a81",
+    "ex_11de295d6df7833e",
+    "ex_3a63319c32e668af",
+    "ex_5b20deb6e5bf8b7e",
+    "ex_c156ef98f162089e",
+    "ex_a6fa743298547ce5",
+    "ex_28666d9a2e68edc9",
+    "ex_16ff2e3742b259a8",
+    "ex_eb4aebb251a7fa7d",
+    "ex_cc12acd9f2995fba",
+    "ex_27f8a4202f5a628b",
+    "ex_1f5873c17e84ebea",
+    "ex_d00dac62d9aabc49",
+    "ex_d6ac585a6db3cff9"
+   ],
+   "exercise_count": 20,
+   "skill_category": "country_recognition",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_48",
+   "level": "expert",
+   "title": {
+    "en": "Teaching others: explain clues",
+    "ru": "Объясни подсказки другим"
+   },
+   "status": "planned",
+   "position": 48,
+   "selector": {
+    "skill_category": "reasoning"
+   },
+   "objectives": {
+    "en": "Planned lesson: Teaching others: explain clues",
+    "ru": "Планируемый урок: Объясни подсказки другим"
+   },
+   "exercise_ids": [
+    "ex_125d70c7fb3a49bd",
+    "ex_ba33742acc5bfc30",
+    "ex_248803b46167e8bb",
+    "ex_ee4383c6b4e46e81",
+    "ex_b8e97430a141f012",
+    "ex_e7d7f3b6e1bf9bc5",
+    "ex_845be348c442c7f1",
+    "ex_f183965898a941db",
+    "ex_f657d739251dc008",
+    "ex_4e35f66ce74d88b1",
+    "ex_b12b376bc8e3fc18",
+    "ex_1da57556fbf4addc",
+    "ex_94e9d5b9a44238fd",
+    "ex_90755888f84c9279",
+    "ex_74bbc7abb255235a"
+   ],
+   "exercise_count": 15,
+   "skill_category": "reasoning",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_49",
+   "level": "expert",
+   "title": {
+    "en": "Final exam",
+    "ru": "Итоговый экзамен"
+   },
+   "status": "planned",
+   "position": 49,
+   "selector": {
+    "skill_category": "reasoning"
+   },
+   "objectives": {
+    "en": "Planned lesson: Final exam",
+    "ru": "Планируемый урок: Итоговый экзамен"
+   },
+   "exercise_ids": [
+    "ex_125d70c7fb3a49bd",
+    "ex_1da57556fbf4addc",
+    "ex_ee4383c6b4e46e81",
+    "ex_f657d739251dc008",
+    "ex_8f8eb6a72f2fc01f",
+    "ex_248803b46167e8bb",
+    "ex_845be348c442c7f1",
+    "ex_f183965898a941db",
+    "ex_358aba7c67538bf0",
+    "ex_b12b376bc8e3fc18",
+    "ex_4e35f66ce74d88b1",
+    "ex_e7d7f3b6e1bf9bc5",
+    "ex_04c5649e2ac81938",
+    "ex_90755888f84c9279",
+    "ex_94e9d5b9a44238fd"
+   ],
+   "exercise_count": 15,
+   "skill_category": "reasoning",
+   "target_exercises": 20
+  },
+  {
+   "id": "lesson_50",
+   "level": "expert",
+   "title": {
+    "en": "360° panoramas: look around",
+    "ru": "Панорамы 360°: осмотрись"
+   },
+   "status": "planned",
+   "position": 50,
+   "selector": {
+    "pano_only": true,
+    "skill_category": "clue_spotting"
+   },
+   "objectives": {
+    "en": "Planned lesson: use full panoramas to collect several clues",
+    "ru": "Планируемый урок: собирать подсказки по панорамам 360°"
+   },
+   "exercise_ids": [],
+   "exercise_count": 0,
+   "skill_category": "clue_spotting",
+   "target_exercises": 20
+  }
+ ]
+}

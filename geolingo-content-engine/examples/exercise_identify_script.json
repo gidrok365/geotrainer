@@ -1,0 +1,89 @@
+{
+ "id": "ex_026cd6c4d4f68412",
+ "tags": [
+  "JP",
+  "Jpan"
+ ],
+ "type": "identify_script",
+ "level": "beginner",
+ "media": null,
+ "prompt": {
+  "en": "Which writing system will you see on road signs in Japan?",
+  "ru": "Какую письменность вы увидите на дорожных знаках в стране Япония?"
+ },
+ "options": [
+  {
+   "id": "a",
+   "label": {
+    "en": "Thai",
+    "ru": "тайское письмо"
+   },
+   "value": "Thai"
+  },
+  {
+   "id": "b",
+   "label": {
+    "en": "Japanese (Kanji + Kana)",
+    "ru": "японское письмо (кандзи + кана)"
+   },
+   "value": "Jpan"
+  },
+  {
+   "id": "c",
+   "label": {
+    "en": "Chinese (Simplified)",
+    "ru": "китайские иероглифы (упрощённые)"
+   },
+   "value": "Hans"
+  },
+  {
+   "id": "d",
+   "label": {
+    "en": "Latin",
+    "ru": "латиница"
+   },
+   "value": "Latn"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://github.com/unicode-org/cldr-json",
+   "type": "dataset",
+   "title": "Unicode CLDR territoryInfo",
+   "license": "Unicode-3.0"
+  }
+ ],
+ "evidence": {
+  "facts_used": [
+   "scripts"
+  ],
+  "verification": "verified"
+ },
+ "qa_report": {
+  "errors": [],
+  "warnings": [],
+  "checks_version": 1
+ },
+ "qa_status": "auto_verified",
+ "difficulty": 1,
+ "explanation": {
+  "en": "The official language(s) of Japan (ja) are written in Japanese (Kanji + Kana).",
+  "ru": "Официальный язык страны Япония (ja) записывается письменностью: японское письмо (кандзи + кана)."
+ },
+ "country_code": "JP",
+ "answer_format": "single_choice",
+ "image_license": null,
+ "correct_answer": {
+  "script": "Jpan"
+ },
+ "schema_version": "1.0",
+ "skill_category": "scripts_languages",
+ "correct_option_id": "b",
+ "distractor_option_ids": [
+  "a",
+  "c",
+  "d"
+ ],
+ "version": 1,
+ "updated_at": "2026-12-13T05:21:52.267279+00:00"
+}

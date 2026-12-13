@@ -1,0 +1,104 @@
+{
+ "request": {
+  "method": "GET",
+  "url": "/v1/locations?country=KE&limit=2"
+ },
+ "status": 200,
+ "response": {
+  "total": 30,
+  "limit": 2,
+  "offset": 0,
+  "items": [
+   {
+    "id": "loc_132e2deff5d0aae0",
+    "source": "mapillary",
+    "source_image_id": "958474391579780",
+    "source_url": "https://www.mapillary.com/app/?pKey=958474391579780",
+    "image_url": "/media/mapillary/KE/958474391579780.jpg",
+    "license": "CC-BY-SA-4.0",
+    "attribution": "roadroid / Mapillary, CC BY-SA 4.0",
+    "lat": null,
+    "lon": null,
+    "coord_source": "none",
+    "heading": null,
+    "captured_at": null,
+    "is_pano": null,
+    "country_code": "KE",
+    "country_confidence": 0.5,
+    "country_method": "sampling_bbox",
+    "region_code": null,
+    "region_name": null,
+    "landscape": "rural",
+    "quality_score": 1.0,
+    "difficulty": 5,
+    "status": "auto_checked",
+    "duplicate_of": null,
+    "metadata": {
+     "width": 1023,
+     "height": 576,
+     "import": "geotrainer_bundle",
+     "bundle_file": "photos/KE/958474391579780.jpg",
+     "quality_reasons": [],
+     "country_evidence": {
+      "point": [
+       -4.0435,
+       39.6682
+      ],
+      "reason": "sampling_point_outside_country"
+     },
+     "difficulty_factors": {
+      "settlement": "rural",
+      "confusables": 5,
+      "visible_text": false,
+      "script_shared_by": 141
+     }
+    }
+   },
+   {
+    "id": "loc_137f9493b6d6f97e",
+    "source": "mapillary",
+    "source_image_id": "7650825354975632",
+    "source_url": "https://www.mapillary.com/app/?pKey=7650825354975632",
+    "image_url": "/media/mapillary/KE/7650825354975632.jpg",
+    "license": "CC-BY-SA-4.0",
+    "attribution": "cmwainaina / Mapillary, CC BY-SA 4.0",
+    "lat": null,
+    "lon": null,
+    "coord_source": "none",
+    "heading": null,
+    "captured_at": null,
+    "is_pano": null,
+    "country_code": "KE",
+    "country_confidence": 0.5,
+    "country_method": "sampling_bbox",
+    "region_code": null,
+    "region_name": null,
+    "landscape": "suburban",
+    "quality_score": 1.0,
+    "difficulty": 4,
+    "status": "auto_checked",
+    "duplicate_of": null,
+    "metadata": {
+     "width": 1024,
+     "height": 771,
+     "import": "geotrainer_bundle",
+     "bundle_file": "photos/KE/7650825354975632.jpg",
+     "quality_reasons": [],
+     "country_evidence": {
+      "point": [
+       -4.0435,
+       39.6682
+      ],
+      "reason": "sampling_point_outside_country"
+     },
+     "difficulty_factors": {
+      "settlement": "suburban",
+      "confusables": 5,
+      "visible_text": false,
+      "script_shared_by": 141
+     }
+    }
+   }
+  ]
+ }
+}
