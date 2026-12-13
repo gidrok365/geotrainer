@@ -1,6 +1,7 @@
 import type { Visual } from './types'
 import type { Lang } from './store'
 import type { PlateSpec } from './facts'
+import { BollardDrawing, HydrantDrawing, BlurPlate } from './drawings'
 
 const SHOP_THEMES = [
   ['#b71c1c', '#fff8e1'], ['#0d47a1', '#ffffff'], ['#1b5e20', '#fffde7'],
@@ -140,6 +141,9 @@ export function VisualView({ v, lang }: { v: Visual; lang: Lang }) {
     case 'sunTop': return <SunTop v={v} lang={lang} />
     case 'sunView': return <SunViewC v={v} lang={lang} />
     case 'photo': return <PhotoView v={v} />
+    case 'bollard': return <div class="scene scene-draw"><BollardDrawing s={v.spec} /></div>
+    case 'hydrant': return <div class="scene scene-draw"><HydrantDrawing s={v.spec} /></div>
+    case 'plate': return <BlurPlate p={v.spec} hint={lang === 'ru' ? 'Номер размыт, как в Street View: смотри на цвет, полосы и форму' : 'Blurred like on Street View: look at colour, strips and shape'} />
   }
 }
 

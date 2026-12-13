@@ -26,6 +26,7 @@ export const COUNTRIES: Record<string, [string, string]> = {
   TN: ['Тунис', 'Tunisia'], TR: ['Турция', 'Turkey'], TW: ['Тайвань', 'Taiwan'],
   UA: ['Украина', 'Ukraine'], US: ['США', 'United States'], UY: ['Уругвай', 'Uruguay'],
   VN: ['Вьетнам', 'Vietnam'], ZA: ['ЮАР', 'South Africa'],
+  NG: ['Нигерия', 'Nigeria'], GH: ['Гана', 'Ghana'], SN: ['Сенегал', 'Senegal'],
 }
 
 export function flag(code: string): string {

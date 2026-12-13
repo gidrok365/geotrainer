@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'preact/hooks'
 import type { Mode, Question, T } from './types'
 import { tr } from './types'
 import {
-  getState, setState, subscribe, recordAnswer, recordResult, isUnlocked,
+  getState, setState, subscribe, recordAnswer, recordResult, isUnlocked, unlockEverything,
   FREE_LEVELS, PASS_SCORE, QUESTIONS_PER_LEVEL, starsFor,
 } from './store'
 import { countryName, flag } from './countries'
@@ -10,16 +10,18 @@ import { scriptsMode } from './modes/scripts'
 import { endingsMode } from './modes/endings'
 import { sunMode } from './modes/sun'
 import { photosMode, loadPhotoDb, levelAvailable, preload } from './modes/photos'
-import { VisualView, Plate } from './visuals'
-import { PLATE_FACTS, DRIVE_LEFT } from './facts'
+import { VisualView } from './visuals'
+import { bollardsMode, platesMode, hydrantsMode } from './modes/objectModes'
+import { Encyclopedia, EncSection, EncCountry } from './encyclopediaView'
+import type { EncRoute } from './encyclopediaView'
 
-const MODES: Mode[] = [scriptsMode, endingsMode, sunMode, photosMode]
+const MODES: Mode[] = [bollardsMode, platesMode, scriptsMode, endingsMode, hydrantsMode, sunMode, photosMode]
 
 type Route =
   | { name: 'home' }
   | { name: 'mode'; mode: string }
   | { name: 'quiz'; mode: string; level: number; review?: boolean; n?: number }
-  | { name: 'facts' }
+  | EncRoute
   | { name: 'settings' }
 
 const S = {
@@ -37,14 +39,17 @@ const S = {
   nextLevel: { ru: 'Следующий уровень', en: 'Next level' },
   toLevels: { ru: 'К уровням', en: 'Back to levels' },
   review: { ru: 'Работа над ошибками', en: 'Review mistakes' },
-  facts: { ru: 'Факты: номера и движение', en: 'Facts: plates & traffic' },
+  enc: { ru: 'Энциклопедия', en: 'Encyclopedia' },
+  encDesc: { ru: 'Номера, столбики, машина Google, разметка, знаки, языки — по разделам и странам', en: 'Plates, bollards, the Google car, markings, signs, scripts — by topic and country' },
+  unlockAll: { ru: 'Открыть всё сейчас', en: 'Unlock everything now' },
+  unlockNote: { ru: 'Премиум и все уровни. В тестовой версии бесплатно — позже станет платным.', en: 'Premium and every level. Free in the test build — will be paid later.' },
+  unlockedNote: { ru: 'Всё открыто (тест)', en: 'Everything unlocked (test)' },
   settings: { ru: 'Настройки', en: 'Settings' },
   loading: { ru: 'Загрузка…', en: 'Loading…' },
   noPhotos: {
     ru: 'Фото для этого уровня ещё не загружены на сервер. Владельцу: запусти tools/fetch_mapillary.py на VPS.',
     en: 'Photos for this level are not on the server yet. Owner: run tools/fetch_mapillary.py on the VPS.',
   },
-  unlockTest: { ru: 'Открыть премиум (тест, бесплатно)', en: 'Unlock premium (test, free)' },
   close: { ru: 'Закрыть', en: 'Close' },
 }
 
@@ -53,6 +58,7 @@ const PREMIUM_FEATURES: T[] = [
   { ru: 'Работа над ошибками: повтор только того, что ты путаешь', en: 'Mistake review: drill only what you get wrong' },
   { ru: 'Шпаргалки к сложным уровням', en: 'Cheat sheets for hard levels' },
   { ru: 'Новые паки фото и стран', en: 'New photo and country packs' },
+  { ru: 'Все уровни сразу, без прохождения предыдущих', en: 'Every level at once, no need to pass the previous one' },
 ]
 
 function useStore() {
@@ -90,7 +96,9 @@ export function App() {
   if (route.name === 'home') body = <Home go={go} />
   else if (route.name === 'mode') body = <ModeScreen mode={MODES.find(m => m.id === route.mode)!} go={go} openPaywall={() => setPaywall(true)} />
   else if (route.name === 'quiz') body = <Quiz key={`${route.mode}:${route.level}:${route.n}`} mode={MODES.find(m => m.id === route.mode)!} level={route.level} review={!!route.review} go={go} />
-  else if (route.name === 'facts') body = <Facts go={go} />
+  else if (route.name === 'enc') body = <Encyclopedia go={go} />
+  else if (route.name === 'encSection') body = <EncSection key={route.id} id={route.id} go={go} />
+  else if (route.name === 'encCountry') body = <EncCountry key={route.code} code={route.code} go={go} />
   else body = <Settings go={go} />
 
   return (
@@ -130,6 +138,11 @@ function Home({ go }: { go: (r: Route) => void }) {
           <div><b>{Object.values(st.results).reduce((a, r) => a + r.stars, 0)}</b><span>★</span></div>
         </div>
       </header>
+      <button class="enc-hero" onClick={() => go({ name: 'enc' })}>
+        <span class="enc-hero-icon">📖</span>
+        <span><b>{tr(S.enc, lang)}</b><small>{tr(S.encDesc, lang)}</small></span>
+      </button>
+      <UnlockBanner />
       <section class="modes">
         {MODES.map(m => {
           const done = m.levels.filter((_, i) => (st.results[`${m.id}:${i}`]?.best ?? 0) >= PASS_SCORE).length
@@ -146,7 +159,7 @@ function Home({ go }: { go: (r: Route) => void }) {
         })}
       </section>
       <section class="links">
-        <button class="link-card" onClick={() => go({ name: 'facts' })}>🚗 {tr(S.facts, lang)}</button>
+        <button class="link-card" onClick={() => go({ name: 'enc' })}>📖 {tr(S.enc, lang)}</button>
         <button class="link-card" onClick={() => go({ name: 'settings' })}>⚙ {tr(S.settings, lang)}{st.premium ? ' · ★' : ''}</button>
       </section>
     </main>
@@ -324,30 +337,6 @@ function Quiz({ mode, level, review, go }: { mode: Mode; level: number; review: 
   )
 }
 
-function Facts({ go: _go }: { go: (r: Route) => void }) {
-  const lang = getState().lang
-  return (
-    <main>
-      <Header title={tr(S.facts, lang)} back={() => history.back()} />
-      <p class="lead">{lang === 'ru'
-        ? 'В GeoGuessr номера размыты, но цвет и форма видны. Запомни, без викторины.'
-        : 'Plates are blurred in GeoGuessr, but colour and shape remain visible. Just remember these.'}</p>
-      <div class="facts">
-        {PLATE_FACTS.map((f, i) => (
-          <div class="fact" key={i}>
-            <Plate p={f.plate} />
-            <div class="fact-body">
-              <div class="fact-c">{f.codes.map(c => `${flag(c)} ${countryName(c, lang)}`).join(' · ')}</div>
-              <div class="fact-t">{tr(f.text, lang)}</div>
-            </div>
-          </div>
-        ))}
-        <div class="fact"><div class="fact-body"><div class="fact-c">⇆ {lang === 'ru' ? 'Левостороннее движение' : 'Left-hand traffic'}</div><div class="fact-t">{tr(DRIVE_LEFT, lang)}</div></div></div>
-      </div>
-    </main>
-  )
-}
-
 function Settings({ go: _go }: { go: (r: Route) => void }) {
   const st = useStore()
   const lang = st.lang
@@ -361,10 +350,10 @@ function Settings({ go: _go }: { go: (r: Route) => void }) {
             <button class={lang === 'en' ? 'on' : ''} onClick={() => setState({ lang: 'en' })}>English</button>
           </div>
         </div>
-        <div class="row"><span>{tr(S.premium, lang)}</span>
-          {st.premium
-            ? <button class="btn ghost" onClick={() => setState({ premium: false })}>{lang === 'ru' ? 'Активен · выключить' : 'Active · turn off'}</button>
-            : <button class="btn primary" onClick={() => setState({ premium: true })}>{tr(S.unlockTest, lang)}</button>}
+        <div class="row"><span>{tr(S.premium, lang)}<small class="row-note">{tr(S.unlockNote, lang)}</small></span>
+          {st.premium && st.unlockAll
+            ? <button class="btn ghost" onClick={() => unlockEverything(false)}>{lang === 'ru' ? 'Выключить' : 'Turn off'}</button>
+            : <button class="btn primary" onClick={() => unlockEverything(true)}>{tr(S.unlockAll, lang)}</button>}
         </div>
         <div class="row"><span>{lang === 'ru' ? 'Прогресс' : 'Progress'}</span>
           <button class="btn ghost" onClick={() => {
@@ -388,9 +377,22 @@ function Paywall({ onClose }: { onClose: () => void }) {
         <div class="pw-star">★</div>
         <h2>Bollard {tr(S.premium, lang)}</h2>
         <ul>{PREMIUM_FEATURES.map((f, i) => <li key={i}>{tr(f, lang)}</li>)}</ul>
-        <button class="btn primary wide" onClick={() => { setState({ premium: true }); onClose() }}>{tr(S.unlockTest, lang)}</button>
+        <p class="pw-note">{tr(S.unlockNote, lang)}</p>
+        <button class="btn primary wide" onClick={() => { unlockEverything(true); onClose() }}>{tr(S.unlockAll, lang)}</button>
         <button class="btn ghost wide" onClick={onClose}>{tr(S.close, lang)}</button>
       </div>
+    </div>
+  )
+}
+
+function UnlockBanner() {
+  const st = useStore()
+  const lang = st.lang
+  if (st.premium && st.unlockAll) return <div class="unlock-banner on">★ {tr(S.unlockedNote, lang)}</div>
+  return (
+    <div class="unlock-banner">
+      <div><b>★ {tr(S.premium, lang)}</b><small>{tr(S.unlockNote, lang)}</small></div>
+      <button class="btn primary" onClick={() => unlockEverything(true)}>{tr(S.unlockAll, lang)}</button>
     </div>
   )
 }

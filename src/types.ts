@@ -1,4 +1,6 @@
 import type { Lang } from './store'
+import type { BollardSpec, HydrantSpec } from './objects'
+import type { PlateSpec } from './facts'
 
 export type T = { ru: string; en: string }
 export const tr = (t: T, lang: Lang) => t[lang]
@@ -9,6 +11,9 @@ export type Visual =
   | { type: 'sunTop'; shadowAngle: number; label: T }
   | { type: 'sunView'; heading: number; sunRel: number; time: T; showShadow: boolean }
   | { type: 'photo'; src: string; credit: string; link: string }
+  | { type: 'bollard'; spec: BollardSpec }
+  | { type: 'hydrant'; spec: HydrantSpec }
+  | { type: 'plate'; spec: PlateSpec }
 
 export interface Question {
   key: string

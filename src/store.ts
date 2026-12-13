@@ -5,6 +5,7 @@ export interface LevelResult { best: number; stars: number }
 export interface State {
   lang: Lang
   premium: boolean
+  unlockAll: boolean                   // test switch: every level open, no progression
   results: Record<string, LevelResult> // key: `${mode}:${level}`
   mistakes: Record<string, string[]>   // mode -> question keys
   answered: number
@@ -17,7 +18,7 @@ function defaults(): State {
   const nav = typeof navigator !== 'undefined' ? navigator.language || '' : ''
   return {
     lang: /^(ru|uk|be|kk)/i.test(nav) ? 'ru' : 'en',
-    premium: false, results: {}, mistakes: {}, answered: 0, correct: 0,
+    premium: false, unlockAll: false, results: {}, mistakes: {}, answered: 0, correct: 0,
   }
 }
 
@@ -73,9 +74,15 @@ export function recordAnswer(mode: string, key: string, ok: boolean) {
 }
 
 export function isUnlocked(mode: string, level: number): { open: boolean; reason?: 'premium' | 'prev' } {
+  if (state.unlockAll) return { open: true }
   if (level >= FREE_LEVELS && !state.premium) return { open: false, reason: 'premium' }
   if (level === 0) return { open: true }
   const prev = state.results[`${mode}:${level - 1}`]
   if (!prev || prev.best < PASS_SCORE) return { open: false, reason: 'prev' }
   return { open: true }
+}
+
+/** Test build: premium is planned as paid, but for now everything can be opened for free. */
+export function unlockEverything(on: boolean) {
+  setState({ premium: on, unlockAll: on })
 }
