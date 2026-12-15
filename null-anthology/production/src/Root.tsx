@@ -7,6 +7,7 @@ import {VClip, Hook, hookFrames, Trailer, trailerFrames} from './launch/Clip';
 import {VCLIPS, HOOKS} from './launch/plan';
 import {MaskClip, MASK_DUR} from './micro/Mask';
 import {PriceClip, PRICE_DUR, PRICE_FPS} from './micro/Price';
+import {ViralShort, VIDS, vFrames, VFPS} from './viral/Viral';
 import {KitView} from './brandkit/View';
 import {ASSETS} from './brandkit/Kit';
 import {Thumb, Poster, Quote, Avatar, Banner, CharIntro} from './launch/Brand';
@@ -28,5 +29,7 @@ export const Root: React.FC = () => (<>
   <Composition id="MicroMaskCover" component={MaskClip as any} defaultProps={{cover: true, at: 70}} durationInFrames={1} fps={24} width={1080} height={1920} />
   <Composition id="MicroPrice" component={PriceClip as any} durationInFrames={PRICE_DUR} fps={PRICE_FPS} width={1080} height={1920} />
   <Composition id="MicroPriceCover" component={PriceClip as any} defaultProps={{cover: true, at: 470}} durationInFrames={1} fps={PRICE_FPS} width={1080} height={1920} />
+  {Object.keys(VIDS).map((k) => <Composition key={'vs' + k} id={'Viral-' + k} component={ViralShort as any} defaultProps={{id: k}} durationInFrames={vFrames(k)} fps={VFPS} width={1080} height={1920} />)}
+  {Object.keys(VIDS).map((k) => <Composition key={'vc' + k} id={'ViralCover-' + k} component={ViralShort as any} defaultProps={{id: k, cover: true, at: VIDS[k].at}} durationInFrames={1} fps={VFPS} width={1080} height={1920} />)}
   <Composition id="MicroMask" component={MaskClip} durationInFrames={MASK_DUR} fps={24} width={1080} height={1920} />
 </>);

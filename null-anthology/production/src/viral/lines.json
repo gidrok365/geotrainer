@@ -1,0 +1,398 @@
+{
+ "A1": [
+  {
+   "t": 1.0,
+   "e": 6.1,
+   "text": "You miss a life\nyou never lived.",
+   "card": true,
+   "who": "NULL"
+  }
+ ],
+ "A2": [
+  {
+   "t": 1.0,
+   "e": 6.2,
+   "text": "One day, ordinary\nbecame a memory.",
+   "card": true,
+   "who": "NULL"
+  }
+ ],
+ "A3": [
+  {
+   "t": 1.0,
+   "e": 7.4,
+   "text": "What if silence\nis the answer?",
+   "card": true,
+   "who": "NULL"
+  }
+ ],
+ "B1": [
+  {
+   "t": 0.1,
+   "e": 1.6,
+   "text": "THE PERSON YOU NEVER BECAME",
+   "card": true,
+   "hook": true,
+   "who": "NULL"
+  },
+  {
+   "t": 1.4,
+   "e": 3.61,
+   "text": "There's a version of you who said yes.",
+   "who": "NULL"
+  },
+  {
+   "t": 4.31,
+   "e": 9.55,
+   "text": "Moved cities. Stayed. Left. Called back.",
+   "who": "NULL"
+  },
+  {
+   "t": 10.35,
+   "e": 12.5,
+   "text": "You think about them on quiet nights.",
+   "who": "NULL"
+  },
+  {
+   "t": 13.3,
+   "e": 16.8,
+   "text": "They aren't ghosts. They're maps of what you wanted.",
+   "who": "NULL"
+  },
+  {
+   "t": 17.4,
+   "e": 19.96,
+   "text": "And every one of them points the same way.",
+   "who": "NULL"
+  },
+  {
+   "t": 20.66,
+   "e": 21.11,
+   "text": "Forward.",
+   "who": "NULL"
+  },
+  {
+   "t": 21.61,
+   "e": 24.42,
+   "text": "Toward whoever you're still allowed to become.",
+   "who": "NULL"
+  }
+ ],
+ "B2": [
+  {
+   "t": 0.1,
+   "e": 1.6,
+   "text": "THE LAST TIME",
+   "card": true,
+   "hook": true,
+   "who": "NULL"
+  },
+  {
+   "t": 1.1,
+   "e": 3.67,
+   "text": "Nobody tells you when it's the last time.",
+   "who": "NULL"
+  },
+  {
+   "t": 4.47,
+   "e": 6.43,
+   "text": "The last time you were carried.",
+   "who": "NULL"
+  },
+  {
+   "t": 7.13,
+   "e": 9.75,
+   "text": "The last time you ran to the door.",
+   "who": "NULL"
+  },
+  {
+   "t": 10.45,
+   "e": 13.62,
+   "text": "The last time someone called you by that name.",
+   "who": "NULL"
+  },
+  {
+   "t": 14.52,
+   "e": 18.34,
+   "text": "It was an ordinary Tuesday. It always is.",
+   "who": "NULL"
+  },
+  {
+   "t": 19.14,
+   "e": 21.27,
+   "text": "So if tonight someone is still here,",
+   "who": "NULL"
+  },
+  {
+   "t": 21.87,
+   "e": 26.97,
+   "text": "Be there. It might be the last time.",
+   "who": "NULL"
+  }
+ ],
+ "B3": [
+  {
+   "t": 0.1,
+   "e": 1.6,
+   "text": "YOU ARE NOT YOUR THOUGHTS",
+   "card": true,
+   "hook": true,
+   "who": "NULL"
+  },
+  {
+   "t": 1.1,
+   "e": 3.63,
+   "text": "You've had thousands of thoughts today.",
+   "who": "NULL"
+  },
+  {
+   "t": 4.43,
+   "e": 9.58,
+   "text": "Some cruel. Some loud. Some about things that never happened.",
+   "who": "NULL"
+  },
+  {
+   "t": 10.38,
+   "e": 11.9,
+   "text": "But notice: you heard them.",
+   "who": "NULL"
+  },
+  {
+   "t": 12.6,
+   "e": 14.41,
+   "text": "Something in you was listening.",
+   "who": "NULL"
+  },
+  {
+   "t": 15.01,
+   "e": 18.46,
+   "text": "Something quiet. Something that didn't flinch.",
+   "who": "NULL"
+  },
+  {
+   "t": 19.26,
+   "e": 22.02,
+   "text": "Thoughts are weather. You are the sky.",
+   "who": "NULL"
+  }
+ ],
+ "C1": [
+  {
+   "t": 0.1,
+   "e": 1.6,
+   "text": "THE MEMORY PARADOX",
+   "card": true,
+   "hook": true,
+   "who": "NULL"
+  },
+  {
+   "t": 0.8,
+   "e": 2.18,
+   "text": "Here's a paradox.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 3.0,
+   "e": 4.87,
+   "text": "I remember her perfectly.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 6.0,
+   "e": 8.5,
+   "text": "Every time you remember, you rewrite.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 10.4,
+   "e": 11.72,
+   "text": "Then it's getting clearer.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 13.2,
+   "e": 14.82,
+   "text": "Clearer. Not truer.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 24.0,
+   "e": 25.54,
+   "text": "I never wore a scarf.",
+   "who": "EVA",
+   "spk": "EVA"
+  },
+  {
+   "t": 27.0,
+   "e": 28.05,
+   "text": "But I can see it.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 29.4,
+   "e": 30.7,
+   "text": "That's how you know.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 33.2,
+   "e": 37.4,
+   "text": "Clear is not\nthe same as true.",
+   "card": true,
+   "who": "NULL"
+  }
+ ],
+ "C2": [
+  {
+   "t": 0.1,
+   "e": 1.6,
+   "text": "THE PARADOX OF HAPPINESS",
+   "card": true,
+   "hook": true,
+   "who": "NULL"
+  },
+  {
+   "t": 0.7,
+   "e": 2.59,
+   "text": "I'll be happy when I catch it.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 5.2,
+   "e": 7.02,
+   "text": "How long have you been running?",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 8.6,
+   "e": 9.98,
+   "text": "Since I can remember.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 11.0,
+   "e": 12.25,
+   "text": "And does it get closer?",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 13.8,
+   "e": 16.03,
+   "text": "No. It never does.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 16.6,
+   "e": 19.94,
+   "text": "Then try something stupid. Stop.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 27.2,
+   "e": 28.69,
+   "text": "It was never ahead of me.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 30.0,
+   "e": 33.7,
+   "text": "It was behind you, waiting for you to slow down.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 34.0,
+   "e": 37.8,
+   "text": "Happiness isn't something\nyou catch. It's something\nthat catches up.",
+   "card": true,
+   "who": "NULL"
+  }
+ ],
+ "C3": [
+  {
+   "t": 0.1,
+   "e": 1.6,
+   "text": "THE DOOR TO YOUR UNLIVED LIFE",
+   "card": true,
+   "hook": true,
+   "who": "NULL"
+  },
+  {
+   "t": 0.8,
+   "e": 3.77,
+   "text": "A door. In the middle of nowhere.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 4.0,
+   "e": 5.9,
+   "text": "It leads to the life you didn't choose.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 8.0,
+   "e": 9.0,
+   "text": "Can I go in?",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 10.0,
+   "e": 12.1,
+   "text": "You can look. Looking is free.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 16.0,
+   "e": 19.1,
+   "text": "I watch your life through a door, too.",
+   "who": "NULL",
+   "spk": "OTHER"
+  },
+  {
+   "t": 19.6,
+   "e": 20.33,
+   "text": "You do?",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 21.6,
+   "e": 23.13,
+   "text": "Yours looks quieter.",
+   "who": "NULL",
+   "spk": "OTHER"
+  },
+  {
+   "t": 26.0,
+   "e": 31.55,
+   "text": "Funny. Everyone's door is someone else's window.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 35.2,
+   "e": 39.2,
+   "text": "Somewhere, you are the life\nsomeone else didn't choose.",
+   "card": true,
+   "who": "NULL"
+  }
+ ]
+}
