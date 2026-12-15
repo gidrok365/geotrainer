@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title>NULL — Character Model Sheet v1 (for approval)</title>
+  <defs>
+    <g id="nullHead">
+      <circle cx="0" cy="0" r="46" fill="none" stroke="#ECEFF4" stroke-width="6"/>
+      <circle cx="-15" cy="-6" r="4.5" fill="#ECEFF4"/>
+      <circle cx="15" cy="-6" r="4.5" fill="#ECEFF4"/>
+    </g>
+    <path id="voidBlob" d="M -70 40 C -95 -10 -70 -80 -10 -88 C 50 -95 95 -50 88 5 C 84 60 40 92 -10 90 C -50 88 -60 70 -70 40 Z"/>
+    <filter id="edge" x="-20%" y="-20%" width="140%" height="140%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="3" result="d"/>
+      <feFlood flood-color="#3B4252" flood-opacity="0.6"/>
+      <feComposite in2="d" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1920" height="1080" fill="#1F2430"/>
+  <rect x="0" y="0" width="1920" height="86" fill="#171B24"/>
+  <text x="48" y="56" fill="#ECEFF4" font-size="30" font-weight="700" letter-spacing="4">NULL — CHARACTER MODEL SHEET</text>
+  <text x="1872" y="56" fill="#88C0D0" font-size="18" text-anchor="end" letter-spacing="2">v1 · FOR APPROVAL (GATE 2) · DO NOT RENDER</text>
+
+  <!-- panel frames -->
+  <g fill="none" stroke="#3B4252" stroke-width="2">
+    <rect x="32" y="110" width="600" height="600" rx="6"/>
+    <rect x="660" y="110" width="600" height="600" rx="6"/>
+    <rect x="1288" y="110" width="600" height="600" rx="6"/>
+    <rect x="32" y="734" width="1856" height="314" rx="6"/>
+  </g>
+  <g fill="#D8DEE9" font-size="22" font-weight="700" letter-spacing="3">
+    <text x="56" y="148">NULL</text>
+    <text x="684" y="148">VOID</text>
+    <text x="1312" y="148">EVA</text>
+    <text x="56" y="772">SYSTEM · PROPS · PALETTE</text>
+  </g>
+
+  <!-- ============ NULL ============ -->
+  <g transform="translate(200,240)">
+    <!-- head with slash at neutral -30deg -->
+    <use href="#nullHead"/>
+    <line x1="-58" y1="0" x2="58" y2="0" stroke="#ECEFF4" stroke-width="6" stroke-linecap="round" transform="rotate(-60)"/>
+    <!-- coat -->
+    <path d="M -38 58 Q 0 48 38 58 L 52 330 Q 0 342 -52 330 Z" fill="#2E3440" stroke="#4C566A" stroke-width="2"/>
+    <line x1="0" y1="62" x2="0" y2="330" stroke="#3B4252" stroke-width="2"/>
+    <!-- arms -->
+    <path d="M -40 80 Q -62 180 -56 250" stroke="#2E3440" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M 40 80 Q 62 180 56 250" stroke="#2E3440" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <path d="M -56 250 q -6 16 2 22 q 8 -4 6 -22 z" fill="#ECEFF4"/>
+    <path d="M 56 250 q 6 16 -2 22 q -8 -4 -6 -22 z" fill="#ECEFF4"/>
+    <!-- legs -->
+    <line x1="-18" y1="334" x2="-20" y2="410" stroke="#ECEFF4" stroke-width="5" stroke-linecap="round"/>
+    <line x1="18" y1="334" x2="20" y2="410" stroke="#ECEFF4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g fill="#D8DEE9" font-size="15">
+    <text x="56" y="690">Head = ∅ (no mouth). The slash IS the face.</text>
+    <text x="56" y="668">9-part rig · coat #2E3440 · head #ECEFF4</text>
+  </g>
+  <!-- slash expression chart -->
+  <g transform="translate(360,180)" font-size="13" fill="#D8DEE9" text-anchor="middle">
+    <g transform="translate(60,10) scale(0.55)"><use href="#nullHead"/><line x1="-58" y1="0" x2="58" y2="0" stroke="#ECEFF4" stroke-width="6" stroke-linecap="round" transform="rotate(-60)"/></g>
+    <text x="60" y="56">neutral −30°</text>
+    <g transform="translate(190,10) scale(0.55)"><use href="#nullHead"/><line x1="-58" y1="0" x2="58" y2="0" stroke="#ECEFF4" stroke-width="6" stroke-linecap="round" transform="rotate(-52)"/></g>
+    <text x="190" y="56">amused</text>
+    <g transform="translate(60,110) scale(0.55)"><use href="#nullHead"/><line x1="-58" y1="0" x2="58" y2="0" stroke="#ECEFF4" stroke-width="6" stroke-linecap="round" transform="rotate(-70)"/></g>
+    <text x="60" y="156">defensive</text>
+    <g transform="translate(190,110) scale(0.55)"><circle r="46" fill="none" stroke="#ECEFF4" stroke-width="6"/><circle cx="-15" cy="-6" r="7" fill="#ECEFF4"/><circle cx="15" cy="-6" r="7" fill="#ECEFF4"/><line x1="0" y1="-58" x2="0" y2="58" stroke="#ECEFF4" stroke-width="6" stroke-linecap="round"/></g>
+    <text x="190" y="156">stunned (×3 only)</text>
+    <g transform="translate(60,210) scale(0.55)"><use href="#nullHead"/><line x1="-58" y1="0" x2="58" y2="0" stroke="#ECEFF4" stroke-width="6" stroke-linecap="round" transform="rotate(-56)"/></g>
+    <text x="60" y="256">tender (sway)</text>
+    <g transform="translate(190,210) scale(0.55)"><use href="#nullHead"/><g stroke="#ECEFF4" stroke-width="6" stroke-linecap="round"><line x1="-58" y1="0" x2="58" y2="0" transform="rotate(-60)"/><line x1="-58" y1="0" x2="58" y2="0" transform="rotate(-64)" opacity="0.35"/></g></g>
+    <text x="190" y="256">speaking (10 Hz ±2°)</text>
+    <!-- silhouette test -->
+    <rect x="20" y="300" width="210" height="110" fill="#171B24" rx="4"/>
+    <g transform="translate(125,340) scale(0.16)"><circle r="46" fill="#ECEFF4"/><path d="M -38 58 L 38 58 L 52 330 L -52 330 Z" fill="#ECEFF4"/></g>
+    <text x="125" y="428">silhouette test @ 32 px</text>
+  </g>
+
+  <!-- ============ VOID ============ -->
+  <g transform="translate(830,300)" filter="url(#edge)">
+    <use href="#voidBlob" fill="#0B0D12"/>
+    <ellipse cx="-22" cy="-22" rx="11" ry="15" fill="#F5F5F0"/>
+    <ellipse cx="24" cy="-22" rx="11" ry="15" fill="#F5F5F0"/>
+    <path d="M -28 22 Q 2 48 32 22 Q 2 34 -28 22 Z" fill="#F5F5F0"/>
+  </g>
+  <text x="830" y="430" fill="#D8DEE9" font-size="14" text-anchor="middle">base form · outline re-noised every 3 frames</text>
+  <!-- forms row -->
+  <g font-size="13" fill="#D8DEE9" text-anchor="middle">
+    <!-- attendant -->
+    <g transform="translate(1100,230) scale(0.5)" filter="url(#edge)">
+      <use href="#voidBlob" fill="#0B0D12"/>
+      <ellipse cx="-22" cy="-22" rx="11" ry="15" fill="#F5F5F0"/><ellipse cx="24" cy="-22" rx="11" ry="15" fill="#F5F5F0"/>
+      <path d="M -26 60 L 0 72 L -26 84 Z M 26 60 L 0 72 L 26 84 Z" fill="#BF616A" transform="rotate(14)"/>
+    </g>
+    <text x="1100" y="290">attendant (bow tie slides)</text>
+    <!-- astronaut -->
+    <g transform="translate(1100,370) scale(0.5)" filter="url(#edge)">
+      <use href="#voidBlob" fill="#0B0D12"/>
+      <circle cx="0" cy="-10" r="96" fill="#CFE3F2" fill-opacity="0.18" stroke="#CFE3F2" stroke-width="5"/>
+      <ellipse cx="-22" cy="-22" rx="11" ry="15" fill="#F5F5F0"/><ellipse cx="24" cy="-22" rx="11" ry="15" fill="#F5F5F0"/>
+    </g>
+    <text x="1100" y="440">astronaut helmet</text>
+    <!-- pebble -->
+    <g transform="translate(1210,600) scale(0.16)">
+      <use href="#voidBlob" fill="#0B0D12" stroke="#4C566A" stroke-width="10"/>
+      <ellipse cx="-22" cy="-22" rx="16" ry="20" fill="#F5F5F0"/><ellipse cx="24" cy="-22" rx="16" ry="20" fill="#F5F5F0"/>
+    </g>
+    <text x="1210" y="640">pebble</text>
+    <!-- mirror null -->
+    <g transform="translate(820,560) scale(0.34)">
+      <circle r="46" fill="#0B0D12" stroke="#3B4252" stroke-width="6"/>
+      <ellipse cx="-15" cy="-6" rx="6" ry="8" fill="#F5F5F0"/><ellipse cx="15" cy="-6" rx="6" ry="8" fill="#F5F5F0"/>
+      <path d="M -38 58 Q 0 48 38 58 L 52 330 Q 0 342 -52 330 Z" fill="#0B0D12" stroke="#3B4252" stroke-width="6"/>
+    </g>
+    <text x="820" y="690">mirror-NULL (once; 48f morph)</text>
+    <!-- crowd -->
+    <g transform="translate(990,600)">
+      <g transform="translate(-40,0) scale(0.14)"><use href="#voidBlob" fill="#0B0D12" stroke="#4C566A" stroke-width="10"/></g>
+      <g transform="translate(0,-10) scale(0.16)"><use href="#voidBlob" fill="#0B0D12" stroke="#4C566A" stroke-width="10"/></g>
+      <g transform="translate(40,4) scale(0.13)"><use href="#voidBlob" fill="#0B0D12" stroke="#4C566A" stroke-width="10"/></g>
+    </g>
+    <text x="990" y="640">crowd (split)</text>
+  </g>
+  <text x="684" y="690" fill="#D8DEE9" font-size="15"></text>
+
+  <!-- ============ EVA ============ -->
+  <g transform="translate(1480,250)">
+    <!-- hair back wedge -->
+    <path d="M -50 -10 C -56 -70 50 -78 54 -8 L 58 40 L 20 30 C 10 -10 -20 -30 -40 30 Z" fill="#3A2A1E"/>
+    <!-- face -->
+    <circle cx="0" cy="0" r="40" fill="#E9C9A6"/>
+    <!-- fringe asymmetric -->
+    <path d="M -44 -6 C -40 -52 40 -58 50 -4 C 20 -30 -10 -30 -44 -6 Z" fill="#3A2A1E"/>
+    <!-- glasses -->
+    <g fill="none" stroke="#2E3440" stroke-width="2.5">
+      <circle cx="-15" cy="4" r="11"/><circle cx="16" cy="4" r="11"/><line x1="-4" y1="4" x2="5" y2="4"/>
+    </g>
+    <circle cx="-15" cy="4" r="2.5" fill="#2E3440"/><circle cx="16" cy="4" r="2.5" fill="#2E3440"/>
+    <line x1="-8" y1="24" x2="10" y2="23" stroke="#7A4B3A" stroke-width="3" stroke-linecap="round"/>
+    <!-- coat triangle -->
+    <path d="M 0 44 L 80 330 Q 0 345 -80 330 Z" fill="#C8913A" stroke="#A8762C" stroke-width="2"/>
+    <line x1="0" y1="50" x2="0" y2="330" stroke="#A8762C" stroke-width="2"/>
+    <!-- arm + red pen -->
+    <path d="M 24 90 Q 70 160 60 220" stroke="#C8913A" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <rect x="54" y="214" width="6" height="40" rx="2" fill="#BF616A" transform="rotate(-20 57 234)"/>
+    <line x1="-22" y1="334" x2="-22" y2="410" stroke="#2E3440" stroke-width="5" stroke-linecap="round"/>
+    <line x1="22" y1="334" x2="22" y2="410" stroke="#2E3440" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- mouth shapes -->
+  <g transform="translate(1740,200)" font-size="13" fill="#D8DEE9" text-anchor="middle">
+    <g><circle r="26" fill="#E9C9A6"/><line x1="-8" y1="10" x2="8" y2="10" stroke="#7A4B3A" stroke-width="3" stroke-linecap="round"/></g>
+    <text y="46">rest</text>
+    <g transform="translate(0,100)"><circle r="26" fill="#E9C9A6"/><ellipse cx="0" cy="10" rx="8" ry="4" fill="#7A4B3A"/></g>
+    <text y="146">open</text>
+    <g transform="translate(0,200)"><circle r="26" fill="#E9C9A6"/><circle cx="0" cy="10" r="5" fill="#7A4B3A"/></g>
+    <text y="246">"O"</text>
+  </g>
+  <g fill="#D8DEE9" font-size="15">
+    <text x="1312" y="668">Only warm figure in the museum · coat #C8913A</text>
+    <text x="1312" y="690">Mouth auto-driven by audio amplitude (3 shapes)</text>
+  </g>
+
+  <!-- ============ SYSTEM / PROPS / PALETTE ============ -->
+  <!-- placard -->
+  <g transform="translate(70,800)">
+    <rect width="410" height="150" fill="#E5E9F0" stroke="#4C566A" stroke-width="1"/>
+    <text x="20" y="40" font-size="22" font-weight="700" fill="#1F2430" letter-spacing="2">THE ASTRONAUT</text>
+    <text x="20" y="72" font-size="14" fill="#3B4252" letter-spacing="1.5">CHOSE: TO SIGN THE APPLICATION. AGE 19.</text>
+    <rect x="20" y="92" width="200" height="38" fill="#5E2B3A"/>
+    <text x="120" y="116" font-size="12" fill="#E5E9F0" text-anchor="middle" letter-spacing="2">LIFT TO VIEW COST</text>
+  </g>
+  <text x="70" y="980" fill="#D8DEE9" font-size="14">Placard · Inter caps +6% · velvet cost flap</text>
+  <!-- correction caption -->
+  <g transform="translate(500,840)">
+    <rect width="560" height="64" fill="#171B24" opacity="0.92" rx="4"/>
+    <text x="24" y="41" font-size="22" font-weight="700" letter-spacing="2"><tspan fill="#88C0D0">CORRECTION:</tspan><tspan fill="#ECEFF4"> AGES 9 TO 14.</tspan></text>
+  </g>
+  <text x="500" y="940" fill="#D8DEE9" font-size="14">SYSTEM caption · text only · 880 Hz chime · 8f fade</text>
+  <text x="500" y="962" fill="#D8DEE9" font-size="14">SYSTEM never has a face, eye, light or body.</text>
+  <!-- ticket -->
+  <g transform="translate(1110,800)">
+    <path d="M 0 0 H 150 V 40 a 14 14 0 0 0 0 28 V 150 H 0 V 68 a 14 14 0 0 0 0 -28 Z" fill="#D8DEE9" stroke="#4C566A"/>
+    <text x="75" y="105" font-size="72" font-family="IBM Plex Mono, Menlo, monospace" font-weight="700" fill="#1F2430" text-anchor="middle">0</text>
+    <text x="75" y="30" font-size="11" fill="#3B4252" text-anchor="middle" letter-spacing="2">COAT CHECK</text>
+  </g>
+  <text x="1110" y="980" fill="#D8DEE9" font-size="14">Ticket #0 (back: ONE EXCHANGE REMAINING)</text>
+  <!-- label strip -->
+  <g transform="translate(1110,1000)">
+    <rect width="300" height="30" fill="#ECEFF4"/>
+    <text x="12" y="21" font-size="16" font-family="IBM Plex Mono, Menlo, monospace" fill="#1F2430">THE MAN WHO DE—</text>
+  </g>
+  <!-- palette -->
+  <g transform="translate(1460,790)" font-size="11" fill="#D8DEE9">
+    <rect x="0" y="0" width="48" height="48" fill="#1F2430" stroke="#4C566A"/><text x="0" y="64">#1F2430</text>
+    <rect x="70" y="0" width="48" height="48" fill="#3B4252"/><text x="70" y="64">#3B4252</text>
+    <rect x="140" y="0" width="48" height="48" fill="#D8DEE9"/><text x="140" y="64">#D8DEE9</text>
+    <rect x="210" y="0" width="48" height="48" fill="#2E3440" stroke="#4C566A"/><text x="210" y="64">#2E3440</text>
+    <rect x="280" y="0" width="48" height="48" fill="#0B0D12" stroke="#4C566A"/><text x="280" y="64">#0B0D12</text>
+    <rect x="0" y="90" width="48" height="48" fill="#C8913A"/><text x="0" y="154">#C8913A</text>
+    <rect x="70" y="90" width="48" height="48" fill="#BF616A"/><text x="70" y="154">#BF616A</text>
+    <rect x="140" y="90" width="48" height="48" fill="#88C0D0"/><text x="140" y="154">#88C0D0</text>
+    <rect x="210" y="90" width="48" height="48" fill="#F2A93B"/><text x="210" y="154">#F2A93B</text>
+    <rect x="280" y="90" width="48" height="48" fill="#CFE3F2"/><text x="280" y="154">#CFE3F2</text>
+    <text x="0" y="190" font-size="13">AMBER #F2A93B = REALITY ONLY</text>
+  </g>
+</svg>

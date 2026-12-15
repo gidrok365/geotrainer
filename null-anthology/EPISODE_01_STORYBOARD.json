@@ -1,0 +1,2198 @@
+{
+  "episode": "101",
+  "title": "The Museum of Unlived Lives",
+  "status": "ANIMATIC PLAN — awaiting screenplay & character design approval. DO NOT RENDER.",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "aspect": "16:9",
+    "total_seconds": 665,
+    "total_frames": 15960,
+    "runtime": "11:05"
+  },
+  "conventions": {
+    "framing_codes": "EWS extreme wide · WS wide · MWS medium wide · MS medium · MCU medium close-up · CU close-up · ECU extreme close-up · INSERT prop detail",
+    "asset_naming": "category/name[.variant] → src/assets/<category>/<Name>.tsx React SVG component",
+    "system_text": "All 'system:' overlays use <SystemCaption> (Inter, #88C0D0 prefix for CORRECTION) + chime",
+    "remotion": "One <Composition> per scene (Scene01..Scene10); shots are <Sequence from={start_frame - scene_start} durationInFrames={duration_frames}>"
+  },
+  "scenes": [
+    {
+      "scene": 1,
+      "heading": "INT. NULL'S APARTMENT — LATE AFTERNOON (COLD OPEN)",
+      "start_s": 0,
+      "duration_s": 55
+    },
+    {
+      "scene": 2,
+      "heading": "INT. MUSEUM — LOBBY",
+      "start_s": 55,
+      "duration_s": 55
+    },
+    {
+      "scene": 3,
+      "heading": "INT. MUSEUM — GALLERY ONE: THE GREAT LIVES",
+      "start_s": 110,
+      "duration_s": 152
+    },
+    {
+      "scene": 4,
+      "heading": "INT. MUSEUM — GALLERY TWO: SMALL LIVES",
+      "start_s": 262,
+      "duration_s": 100
+    },
+    {
+      "scene": 5,
+      "heading": "INT. MUSEUM — STAFF CORRIDOR",
+      "start_s": 362,
+      "duration_s": 20
+    },
+    {
+      "scene": 6,
+      "heading": "INT. MUSEUM — THE WORKSHOP",
+      "start_s": 382,
+      "duration_s": 148
+    },
+    {
+      "scene": 7,
+      "heading": "INT. NULL'S APARTMENT — CONTINUOUS",
+      "start_s": 530,
+      "duration_s": 85
+    },
+    {
+      "scene": 8,
+      "heading": "INT. MUSEUM — GALLERY TWO (DARK)",
+      "start_s": 615,
+      "duration_s": 10
+    },
+    {
+      "scene": 9,
+      "heading": "INT. MUSEUM — THE WORKSHOP (DARK)",
+      "start_s": 625,
+      "duration_s": 25
+    },
+    {
+      "scene": 10,
+      "heading": "INT. MUSEUM — LOBBY (DIM)",
+      "start_s": 650,
+      "duration_s": 15
+    }
+  ],
+  "shots": [
+    {
+      "shot": "01-001",
+      "scene": 1,
+      "start_s": 0,
+      "duration_s": 6,
+      "start_frame": 0,
+      "duration_frames": 144,
+      "timecode": "00:00",
+      "framing": "WS",
+      "camera": "slow push-in 100%→108%",
+      "action": "Apartment, amber light through blinds. Wall of sticky notes over desk. NULL writing.",
+      "svg_assets": [
+        "bg/apartment_day",
+        "fx/blind_light",
+        "prop/sticky_wall",
+        "char/null.sitting"
+      ],
+      "animation": [
+        "blind light bars drift 2px/s",
+        "null.arm write-loop 12f"
+      ],
+      "audio": {
+        "music": "none",
+        "sfx": [
+          "room_tone",
+          "pen_scratch",
+          "distant_bus"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "01-002",
+      "scene": 1,
+      "start_s": 6,
+      "duration_s": 4,
+      "start_frame": 144,
+      "duration_frames": 96,
+      "timecode": "00:06",
+      "framing": "INSERT",
+      "camera": "static",
+      "action": "The note: WE ARE NOT THE CHOICES WE MAKE. WE ARE THE—. Pen stops.",
+      "svg_assets": [
+        "prop/note_closeup",
+        "prop/pen"
+      ],
+      "animation": [
+        "text write-on via strokeDashoffset 60f",
+        "pen stop + 4f settle"
+      ],
+      "audio": {
+        "sfx": [
+          "pen_scratch"
+        ]
+      },
+      "on_screen_text": [
+        "note:WE ARE NOT THE CHOICES WE MAKE. WE ARE THE—"
+      ],
+      "dialogue_refs": [
+        "D001"
+      ]
+    },
+    {
+      "shot": "01-003",
+      "scene": 1,
+      "start_s": 10,
+      "duration_s": 8,
+      "start_frame": 240,
+      "duration_frames": 192,
+      "timecode": "00:10",
+      "framing": "MS",
+      "camera": "static",
+      "action": "Phone lights up amber: MIRA. Clock 4:12. NULL's eyes stay on the note.",
+      "svg_assets": [
+        "char/null.sitting",
+        "prop/phone.ringing",
+        "prop/clock_412"
+      ],
+      "animation": [
+        "phone glow pulse 1Hz",
+        "phone buzz x-jitter 2px"
+      ],
+      "audio": {
+        "sfx": [
+          "phone_buzz"
+        ]
+      },
+      "on_screen_text": [
+        "phone:MIRA",
+        "clock:4:12"
+      ],
+      "dialogue_refs": [
+        "D002"
+      ]
+    },
+    {
+      "shot": "01-004",
+      "scene": 1,
+      "start_s": 18,
+      "duration_s": 5,
+      "start_frame": 432,
+      "duration_frames": 120,
+      "timecode": "00:18",
+      "framing": "ECU",
+      "camera": "slow push",
+      "action": "NULL's thumb drifting toward DECLINE, eyes not following.",
+      "svg_assets": [
+        "prop/phone.closeup",
+        "char/null.hand"
+      ],
+      "animation": [
+        "thumb translate 0→-40px ease-in 100f"
+      ],
+      "audio": {
+        "sfx": [
+          "phone_buzz"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "01-005",
+      "scene": 1,
+      "start_s": 23,
+      "duration_s": 6,
+      "start_frame": 552,
+      "duration_frames": 144,
+      "timecode": "00:23",
+      "framing": "WS",
+      "camera": "static → freeze",
+      "action": "Buzz stretches into organ note; amber drains; dust freezes. NULL looks at his frozen hand.",
+      "svg_assets": [
+        "bg/apartment_day",
+        "fx/dust_particles",
+        "char/null.sitting"
+      ],
+      "animation": [
+        "global color grade amber→bluegrey 48f",
+        "dust particles stop",
+        "null head turn"
+      ],
+      "audio": {
+        "music": "organ_drone_A",
+        "sfx": [
+          "buzz_timestretch"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "01-006",
+      "scene": 1,
+      "start_s": 29,
+      "duration_s": 10,
+      "start_frame": 696,
+      "duration_frames": 240,
+      "timecode": "00:29",
+      "framing": "MWS",
+      "camera": "static",
+      "action": "Sticky notes peel off and rearrange into a doorway; brass plaque slides in.",
+      "svg_assets": [
+        "prop/sticky_wall",
+        "prop/sticky_note.instanced",
+        "prop/museum_plaque"
+      ],
+      "animation": [
+        "60 notes, staggered 2f, bezier paths to door outline",
+        "plaque slide-in 12f"
+      ],
+      "audio": {
+        "music": "organ_drone_A",
+        "sfx": [
+          "paper_flutter_x60",
+          "brass_clunk"
+        ]
+      },
+      "on_screen_text": [
+        "plaque:THE MUSEUM OF UNLIVED LIVES — ADMISSION FREE"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "01-007",
+      "scene": 1,
+      "start_s": 39,
+      "duration_s": 6,
+      "start_frame": 936,
+      "duration_frames": 144,
+      "timecode": "00:39",
+      "framing": "MS",
+      "camera": "static",
+      "action": "NULL: 'I'm in the middle of something.' SYSTEM: YES. YOU ARE.",
+      "svg_assets": [
+        "char/null.standing",
+        "prop/sticky_door"
+      ],
+      "animation": [
+        "slash talk-vibrate",
+        "system caption fade 8f"
+      ],
+      "audio": {
+        "sfx": [
+          "system_chime"
+        ]
+      },
+      "on_screen_text": [
+        "system:YES. YOU ARE."
+      ],
+      "dialogue_refs": [
+        "D003",
+        "S001"
+      ]
+    },
+    {
+      "shot": "01-008",
+      "scene": 1,
+      "start_s": 45,
+      "duration_s": 4,
+      "start_frame": 1080,
+      "duration_frames": 96,
+      "timecode": "00:45",
+      "framing": "WS",
+      "camera": "static",
+      "action": "NULL steps through the door.",
+      "svg_assets": [
+        "char/null.walk",
+        "prop/sticky_door"
+      ],
+      "animation": [
+        "walk cycle 16f, 2 loops",
+        "door glow"
+      ],
+      "audio": {
+        "sfx": [
+          "footstep_soft"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "01-009",
+      "scene": 1,
+      "start_s": 49,
+      "duration_s": 6,
+      "start_frame": 1176,
+      "duration_frames": 144,
+      "timecode": "00:49",
+      "framing": "TITLE",
+      "camera": "static",
+      "action": "TITLE: NULL, slash draws through the O.",
+      "svg_assets": [
+        "title/null_logo"
+      ],
+      "animation": [
+        "stroke draw-on 30f"
+      ],
+      "audio": {
+        "music": "title_sting"
+      },
+      "on_screen_text": [
+        "title:NULL"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "02-010",
+      "scene": 2,
+      "start_s": 55,
+      "duration_s": 6,
+      "start_frame": 1320,
+      "duration_frames": 144,
+      "timecode": "00:55",
+      "framing": "EWS",
+      "camera": "slow pan L→R",
+      "action": "Vast blue-grey lobby. Empty frames. Coat check. Clock 4:12. Bench.",
+      "svg_assets": [
+        "bg/lobby",
+        "prop/empty_frames",
+        "prop/clock_412",
+        "prop/coat_counter",
+        "prop/bench"
+      ],
+      "animation": [
+        "parallax 3 layers"
+      ],
+      "audio": {
+        "music": "museum_ambience",
+        "sfx": [
+          "large_room_tone"
+        ]
+      },
+      "on_screen_text": [
+        "clock:4:12"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "02-011",
+      "scene": 2,
+      "start_s": 61,
+      "duration_s": 9,
+      "start_frame": 1464,
+      "duration_frames": 216,
+      "timecode": "01:01",
+      "framing": "MS",
+      "camera": "static",
+      "action": "VOID at coat check, bow tie sliding. 'Coat?' / 'I'm not staying.' / 'Nobody's staying. Coat.' VOID takes coat; NULL still wearing it.",
+      "svg_assets": [
+        "char/void.attendant",
+        "char/null.standing",
+        "prop/coat_counter"
+      ],
+      "animation": [
+        "void outline boil every 3f",
+        "bowtie slide loop",
+        "coat duplicate gag: coat path copy slides to VOID"
+      ],
+      "audio": {
+        "sfx": [
+          "cloth_whump"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D004",
+        "D005",
+        "D006"
+      ]
+    },
+    {
+      "shot": "02-012",
+      "scene": 2,
+      "start_s": 70,
+      "duration_s": 7,
+      "start_frame": 1680,
+      "duration_frames": 168,
+      "timecode": "01:10",
+      "framing": "INSERT→MS",
+      "camera": "static",
+      "action": "Ticket #0 slapped down. 'Zero?' 'Number of visits.' 'Then it should say one.' 'Not till you leave.'",
+      "svg_assets": [
+        "prop/ticket_0",
+        "char/void.attendant",
+        "char/null.standing"
+      ],
+      "animation": [
+        "ticket slap 6f + bounce"
+      ],
+      "audio": {
+        "sfx": [
+          "paper_slap"
+        ]
+      },
+      "on_screen_text": [
+        "ticket:0"
+      ],
+      "dialogue_refs": [
+        "D007",
+        "D008",
+        "D009",
+        "D010"
+      ]
+    },
+    {
+      "shot": "02-013",
+      "scene": 2,
+      "start_s": 77,
+      "duration_s": 8,
+      "start_frame": 1848,
+      "duration_frames": 192,
+      "timecode": "01:17",
+      "framing": "MCU",
+      "camera": "slow push",
+      "action": "Rules plaque. Rule 2: VISIT crossed out in red, LIFETIME written above.",
+      "svg_assets": [
+        "prop/rules_plaque",
+        "fx/red_pen_edit"
+      ],
+      "animation": [
+        "rules reveal 1 line/18f"
+      ],
+      "audio": {
+        "sfx": []
+      },
+      "on_screen_text": [
+        "plaque:RULES 1–4"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "02-014",
+      "scene": 2,
+      "start_s": 85,
+      "duration_s": 12,
+      "start_frame": 2040,
+      "duration_frames": 288,
+      "timecode": "01:25",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "EVA on bench with red pen. 'They keep putting it back.' / 'Do you work here?' / 'God, no...' / 'Is any of this real?' / 'Is that the most interesting question...'",
+      "svg_assets": [
+        "char/eva.sitting",
+        "char/null.standing",
+        "prop/bench"
+      ],
+      "animation": [
+        "eva mouth auto-lipsync (3 shapes)",
+        "pen cap 4f"
+      ],
+      "audio": {
+        "sfx": [
+          "pen_cap_click"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D011",
+        "D012",
+        "D013",
+        "D014",
+        "D015"
+      ]
+    },
+    {
+      "shot": "02-015",
+      "scene": 2,
+      "start_s": 97,
+      "duration_s": 13,
+      "start_frame": 2328,
+      "duration_frames": 312,
+      "timecode": "01:37",
+      "framing": "2-SHOT",
+      "camera": "static → follow",
+      "action": "'What's in the first gallery?' / 'You. Doing better.' She walks, he follows. Bow tie falls off counter.",
+      "svg_assets": [
+        "char/eva.walk",
+        "char/null.walk",
+        "char/void.attendant"
+      ],
+      "animation": [
+        "walk cycles",
+        "bowtie fall 10f"
+      ],
+      "audio": {
+        "sfx": [
+          "footsteps_echo",
+          "tiny_thud"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D016",
+        "D017"
+      ]
+    },
+    {
+      "shot": "03-016",
+      "scene": 3,
+      "start_s": 110,
+      "duration_s": 6,
+      "start_frame": 2640,
+      "duration_frames": 144,
+      "timecode": "01:50",
+      "framing": "EWS",
+      "camera": "dolly along hall",
+      "action": "Long hall of huge glowing dioramas, each with its own color.",
+      "svg_assets": [
+        "bg/gallery_one",
+        "prop/diorama_frame.x3"
+      ],
+      "animation": [
+        "parallax 4 layers",
+        "diorama glow breathing 0.2Hz"
+      ],
+      "audio": {
+        "music": "wonder_theme",
+        "sfx": [
+          "hall_tone"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "03-017",
+      "scene": 3,
+      "start_s": 116,
+      "duration_s": 10,
+      "start_frame": 2784,
+      "duration_frames": 240,
+      "timecode": "01:56",
+      "framing": "MWS",
+      "camera": "slow push",
+      "action": "ASTRONAUT diorama: lunar base window, Earth over grey horizon, astronaut-NULL mid low-gravity hop. Placard.",
+      "svg_assets": [
+        "diorama/astronaut",
+        "char/null.astronaut",
+        "prop/placard"
+      ],
+      "animation": [
+        "astronaut hop arc, slow (low gravity) 96f loop",
+        "earth rotate 0.5deg/s"
+      ],
+      "audio": {
+        "music": "wonder_theme"
+      },
+      "on_screen_text": [
+        "placard:THE ASTRONAUT / CHOSE: TO SIGN THE APPLICATION. AGE 19."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "03-018",
+      "scene": 3,
+      "start_s": 126,
+      "duration_s": 12,
+      "start_frame": 3024,
+      "duration_frames": 288,
+      "timecode": "02:06",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "'I filled that form out...' / 'How'd you sleep?' / 'Well, actually.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/eva.standing",
+        "diorama/astronaut.bg"
+      ],
+      "animation": [
+        "slash vibrate",
+        "eva lipsync"
+      ],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D018",
+        "D019",
+        "D020",
+        "D021",
+        "D022"
+      ]
+    },
+    {
+      "shot": "03-019",
+      "scene": 3,
+      "start_s": 138,
+      "duration_s": 8,
+      "start_frame": 3312,
+      "duration_frames": 192,
+      "timecode": "02:18",
+      "framing": "MS",
+      "camera": "static",
+      "action": "VOID oozes up in helmet shape: 'Imagine the view, though.' NULL reaches; Eva slaps his hand: 'Rule one.'",
+      "svg_assets": [
+        "char/void.astronaut",
+        "char/null.standing",
+        "char/eva.standing"
+      ],
+      "animation": [
+        "void morph blob→helmet 18f",
+        "hand reach 12f",
+        "slap 3f + recoil"
+      ],
+      "audio": {
+        "sfx": [
+          "morph_squelch",
+          "slap_soft"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D023",
+        "D024"
+      ]
+    },
+    {
+      "shot": "03-020",
+      "scene": 3,
+      "start_s": 146,
+      "duration_s": 10,
+      "start_frame": 3504,
+      "duration_frames": 240,
+      "timecode": "02:26",
+      "framing": "INSERT",
+      "camera": "static",
+      "action": "Cost flap lifted: ELEVEN BIRTHDAYS. ONE FUNERAL, ATTENDED AT A DELAY OF 1.3 SECONDS.",
+      "svg_assets": [
+        "prop/cost_flap",
+        "prop/placard_cost"
+      ],
+      "animation": [
+        "flap rotateX 0→-170 10f",
+        "text reveal"
+      ],
+      "audio": {
+        "music": "wonder_theme → minor",
+        "sfx": [
+          "velvet_lift"
+        ]
+      },
+      "on_screen_text": [
+        "cost:ELEVEN BIRTHDAYS. ONE FUNERAL, ATTENDED AT A DELAY OF 1.3 SECONDS."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "03-021",
+      "scene": 3,
+      "start_s": 156,
+      "duration_s": 8,
+      "start_frame": 3744,
+      "duration_frames": 192,
+      "timecode": "02:36",
+      "framing": "ECU",
+      "camera": "slow push",
+      "action": "Inside diorama: tiny tablet shows a funeral; astronaut waves a beat after the coffin passes.",
+      "svg_assets": [
+        "diorama/astronaut.tablet",
+        "char/null.astronaut"
+      ],
+      "animation": [
+        "coffin translate 48f",
+        "wave starts at f+31 (1.3s late)"
+      ],
+      "audio": {
+        "music": "minor"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "03-022",
+      "scene": 3,
+      "start_s": 164,
+      "duration_s": 12,
+      "start_frame": 3936,
+      "duration_frames": 288,
+      "timecode": "02:44",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "NULL lowers flap. 'Reasonable price, for the moon.' / 'You're reading them like receipts.' / 'What are they?' / 'Obituaries.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/eva.standing"
+      ],
+      "animation": [
+        "flap lower 10f"
+      ],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D025",
+        "D026",
+        "D027",
+        "D028"
+      ]
+    },
+    {
+      "shot": "03-023",
+      "scene": 3,
+      "start_s": 176,
+      "duration_s": 8,
+      "start_frame": 4224,
+      "duration_frames": 192,
+      "timecode": "02:56",
+      "framing": "MWS",
+      "camera": "slow push",
+      "action": "PRODIGY diorama: concert hall, NULL at piano, paper audience mid-ovation.",
+      "svg_assets": [
+        "diorama/prodigy",
+        "char/null.prodigy",
+        "prop/placard"
+      ],
+      "animation": [
+        "paper audience frozen",
+        "stage light flicker"
+      ],
+      "audio": {
+        "music": "piano_motif_far"
+      },
+      "on_screen_text": [
+        "placard:THE PRODIGY / CHOSE: TO KEEP PRACTICING. AGE 14."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "03-024",
+      "scene": 3,
+      "start_s": 184,
+      "duration_s": 10,
+      "start_frame": 4416,
+      "duration_frames": 240,
+      "timecode": "03:04",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "'I never really wanted to play.' SYSTEM: CORRECTION: AGES 9 TO 14. 'It fact-checks you?' 'Apparently.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/eva.standing",
+        "ui/system_caption"
+      ],
+      "animation": [
+        "caption fade 8f",
+        "eva turn + delight pose"
+      ],
+      "audio": {
+        "sfx": [
+          "system_chime"
+        ]
+      },
+      "on_screen_text": [
+        "system:CORRECTION: AGES 9 TO 14."
+      ],
+      "dialogue_refs": [
+        "D029",
+        "S002",
+        "D030",
+        "D031"
+      ]
+    },
+    {
+      "shot": "03-025",
+      "scene": 3,
+      "start_s": 194,
+      "duration_s": 8,
+      "start_frame": 4656,
+      "duration_frames": 192,
+      "timecode": "03:14",
+      "framing": "MS",
+      "camera": "static",
+      "action": "VOID as tailcoat plays invisible piano; one note THUNKS dead. 'Ignore that.'",
+      "svg_assets": [
+        "char/void.tailcoat"
+      ],
+      "animation": [
+        "void morph 18f",
+        "hand flourish 24f"
+      ],
+      "audio": {
+        "sfx": [
+          "piano_flourish",
+          "dead_key_thunk"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D032"
+      ]
+    },
+    {
+      "shot": "03-026",
+      "scene": 3,
+      "start_s": 202,
+      "duration_s": 14,
+      "start_frame": 4848,
+      "duration_frames": 336,
+      "timecode": "03:22",
+      "framing": "MCU",
+      "camera": "slow push on NULL",
+      "action": "Cost: EVERY EVENING FOR THIRTY-ONE YEARS... NULL: 'I'd have liked to be good at something that much.' No chime. Eva looks longer.",
+      "svg_assets": [
+        "prop/placard_cost",
+        "char/null.standing",
+        "char/eva.standing"
+      ],
+      "animation": [
+        "flap lift",
+        "eva hold look 36f",
+        "deliberate silence"
+      ],
+      "audio": {
+        "music": "drop out"
+      },
+      "on_screen_text": [
+        "cost:EVERY EVENING FOR THIRTY-ONE YEARS. HE HAS NOT STAYED UNTIL THE END OF A SINGLE DINNER."
+      ],
+      "dialogue_refs": [
+        "D033"
+      ]
+    },
+    {
+      "shot": "03-027",
+      "scene": 3,
+      "start_s": 216,
+      "duration_s": 8,
+      "start_frame": 5184,
+      "duration_frames": 192,
+      "timecode": "03:36",
+      "framing": "MWS",
+      "camera": "static",
+      "action": "BELOVED diorama: stage, confetti, crowd with hearts. VOID splits into crowd.",
+      "svg_assets": [
+        "diorama/beloved",
+        "char/void.crowd",
+        "prop/placard"
+      ],
+      "animation": [
+        "confetti loop",
+        "void split 1→12 blobs 20f"
+      ],
+      "audio": {
+        "music": "pop_muffled"
+      },
+      "on_screen_text": [
+        "placard:THE BELOVED / CHOSE: TO SAY WHAT THEY WANTED TO HEAR. AGE 23."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "03-028",
+      "scene": 3,
+      "start_s": 224,
+      "duration_s": 8,
+      "start_frame": 5376,
+      "duration_frames": 192,
+      "timecode": "03:44",
+      "framing": "MS",
+      "camera": "static",
+      "action": "Crowd: 'We love you!' / whisper 'He's exhausting.' NULL: 'Everyone loves him.' Eva: 'Look at their eyes.'",
+      "svg_assets": [
+        "char/void.crowd",
+        "char/null.standing",
+        "char/eva.standing"
+      ],
+      "animation": [
+        "crowd bounce",
+        "whisper blob lean"
+      ],
+      "audio": {
+        "sfx": [
+          "crowd_cheer_small"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D034",
+        "D035",
+        "D036",
+        "D037"
+      ]
+    },
+    {
+      "shot": "03-029",
+      "scene": 3,
+      "start_s": 232,
+      "duration_s": 6,
+      "start_frame": 5568,
+      "duration_frames": 144,
+      "timecode": "03:52",
+      "framing": "ECU",
+      "camera": "push-in",
+      "action": "Every crowd face smiles at a point past NULL's shoulder.",
+      "svg_assets": [
+        "diorama/beloved.crowd_eyes"
+      ],
+      "animation": [
+        "eye-line shift reveal 12f"
+      ],
+      "audio": {
+        "music": "pop_muffled detune"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "03-030",
+      "scene": 3,
+      "start_s": 238,
+      "duration_s": 8,
+      "start_frame": 5712,
+      "duration_frames": 192,
+      "timecode": "03:58",
+      "framing": "INSERT→MCU",
+      "camera": "static",
+      "action": "Cost: NO ONE HAS TOLD HIM THE TRUTH SINCE 2011. NULL stares longest here.",
+      "svg_assets": [
+        "prop/placard_cost",
+        "char/null.standing"
+      ],
+      "animation": [
+        "flap lift",
+        "hold 72f"
+      ],
+      "audio": {
+        "music": "silence"
+      },
+      "on_screen_text": [
+        "cost:NO ONE HAS TOLD HIM THE TRUTH SINCE 2011."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "03-031",
+      "scene": 3,
+      "start_s": 246,
+      "duration_s": 16,
+      "start_frame": 5904,
+      "duration_frames": 384,
+      "timecode": "04:06",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "'You haven't lifted a single one.' / 'I don't read the price of things I'm not buying.' / 'That sounds wise.' / 'It's cowardice with good posture.' She walks on.",
+      "svg_assets": [
+        "char/null.standing",
+        "char/eva.standing→walk"
+      ],
+      "animation": [
+        "eva lipsync",
+        "null glance back"
+      ],
+      "audio": {
+        "music": "wonder_theme reprise"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D038",
+        "D039",
+        "D040",
+        "D041"
+      ]
+    },
+    {
+      "shot": "04-032",
+      "scene": 4,
+      "start_s": 262,
+      "duration_s": 8,
+      "start_frame": 6288,
+      "duration_frames": 192,
+      "timecode": "04:22",
+      "framing": "WS",
+      "camera": "tracking",
+      "action": "Narrow corridor, low ceiling, shoebox dioramas: SWIM / DOG.",
+      "svg_assets": [
+        "bg/gallery_two",
+        "diorama/swim.small",
+        "diorama/dog.small"
+      ],
+      "animation": [
+        "parallax"
+      ],
+      "audio": {
+        "music": "small_lives_theme"
+      },
+      "on_screen_text": [
+        "placard:THE MAN WHO LEARNED TO SWIM — COST: ONE BAD SUMMER.",
+        "placard:THE MAN WHO KEPT THE DOG — COST: A SOFA. SEVERAL SHOES."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "04-033",
+      "scene": 4,
+      "start_s": 270,
+      "duration_s": 6,
+      "start_frame": 6480,
+      "duration_frames": 144,
+      "timecode": "04:30",
+      "framing": "2-SHOT",
+      "camera": "walking",
+      "action": "'These are cheap.' / 'These are the ones people walk past.'",
+      "svg_assets": [
+        "char/null.walk",
+        "char/eva.walk"
+      ],
+      "animation": [
+        "walk cycles"
+      ],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D042",
+        "D043"
+      ]
+    },
+    {
+      "shot": "04-034",
+      "scene": 4,
+      "start_s": 276,
+      "duration_s": 8,
+      "start_frame": 6624,
+      "duration_frames": 192,
+      "timecode": "04:36",
+      "framing": "MS",
+      "camera": "slow push",
+      "action": "Smallest box, amber light: NULL on his couch, phone to ear, mid-laugh. Placard with ACQUIRED: TODAY, 4:12 PM (ANTICIPATED).",
+      "svg_assets": [
+        "diorama/answered",
+        "char/null.couch_laugh",
+        "prop/placard"
+      ],
+      "animation": [
+        "amber glow on NULL's face (rim light)"
+      ],
+      "audio": {
+        "music": "amber_motif"
+      },
+      "on_screen_text": [
+        "placard:THE MAN WHO ANSWERED / CHOSE: TO ANSWER. / ACQUIRED: TODAY, 4:12 PM (ANTICIPATED)"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "04-035",
+      "scene": 4,
+      "start_s": 284,
+      "duration_s": 8,
+      "start_frame": 6816,
+      "duration_frames": 192,
+      "timecode": "04:44",
+      "framing": "INSERT",
+      "camera": "static",
+      "action": "Flap: COST: NONE RECORDED. Drop. Lift again. Still nothing.",
+      "svg_assets": [
+        "prop/cost_flap",
+        "prop/placard_cost"
+      ],
+      "animation": [
+        "flap lift x2"
+      ],
+      "audio": {
+        "sfx": [
+          "velvet_lift",
+          "velvet_lift"
+        ]
+      },
+      "on_screen_text": [
+        "cost:NONE RECORDED."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "04-036",
+      "scene": 4,
+      "start_s": 292,
+      "duration_s": 6,
+      "start_frame": 7008,
+      "duration_frames": 144,
+      "timecode": "04:52",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "'That's not a life. That's a phone call.' / 'Most lives are.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/eva.standing"
+      ],
+      "animation": [],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D044",
+        "D045"
+      ]
+    },
+    {
+      "shot": "04-037",
+      "scene": 4,
+      "start_s": 298,
+      "duration_s": 8,
+      "start_frame": 7152,
+      "duration_frames": 192,
+      "timecode": "04:58",
+      "framing": "MS → whip",
+      "camera": "whip pan x2",
+      "action": "NULL checks clocks: 4:12, 4:12. 'It's still 4:12.' / 'Nothing moves in here. That's the appeal.'",
+      "svg_assets": [
+        "prop/clock_412",
+        "char/null.standing",
+        "char/eva.standing"
+      ],
+      "animation": [
+        "whip pan 6f motion blur (svg filter)"
+      ],
+      "audio": {
+        "sfx": [
+          "whoosh_small x2"
+        ]
+      },
+      "on_screen_text": [
+        "clock:4:12"
+      ],
+      "dialogue_refs": [
+        "D046",
+        "D047"
+      ]
+    },
+    {
+      "shot": "04-038",
+      "scene": 4,
+      "start_s": 306,
+      "duration_s": 8,
+      "start_frame": 7344,
+      "duration_frames": 192,
+      "timecode": "05:06",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "'Then how is it acquired already?' / 'It isn't. It's anticipated. SYSTEM's watched you hesitate before.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/eva.standing"
+      ],
+      "animation": [],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D048",
+        "D049"
+      ]
+    },
+    {
+      "shot": "04-039",
+      "scene": 4,
+      "start_s": 314,
+      "duration_s": 14,
+      "start_frame": 7536,
+      "duration_frames": 336,
+      "timecode": "05:14",
+      "framing": "MCU",
+      "camera": "static, long hold",
+      "action": "'She never calls about anything important.' SYSTEM: CORRECTION: MARCH 14, 2019. Long silence. 'What happened in March 2019?' 'Nothing I'm going to discuss with a sign.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/eva.standing",
+        "ui/system_caption"
+      ],
+      "animation": [
+        "caption holds 96f",
+        "slash goes vertical"
+      ],
+      "audio": {
+        "sfx": [
+          "system_chime"
+        ],
+        "music": "silence"
+      },
+      "on_screen_text": [
+        "system:CORRECTION: MARCH 14, 2019."
+      ],
+      "dialogue_refs": [
+        "D050",
+        "S003",
+        "D051",
+        "D052"
+      ]
+    },
+    {
+      "shot": "04-040",
+      "scene": 4,
+      "start_s": 328,
+      "duration_s": 14,
+      "start_frame": 7872,
+      "duration_frames": 336,
+      "timecode": "05:28",
+      "framing": "MS",
+      "camera": "static",
+      "action": "VOID swells in salesman cap: 'Lot of feelings... Let's talk options... Why would you settle for a phone call?' / 'Where's mine?' / 'Oh, the real one's in the back.'",
+      "svg_assets": [
+        "char/void.salesman",
+        "char/null.standing"
+      ],
+      "animation": [
+        "void scale 1→1.6 18f",
+        "void point gesture"
+      ],
+      "audio": {
+        "music": "void_sleaze_theme"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D053",
+        "D054",
+        "D055"
+      ]
+    },
+    {
+      "shot": "04-041",
+      "scene": 4,
+      "start_s": 342,
+      "duration_s": 8,
+      "start_frame": 8208,
+      "duration_frames": 192,
+      "timecode": "05:42",
+      "framing": "WS",
+      "camera": "slow push on door",
+      "action": "Grey door at corridor end: STAFF ONLY / FUTURE ACQUISITIONS.",
+      "svg_assets": [
+        "prop/staff_door",
+        "bg/gallery_two"
+      ],
+      "animation": [
+        "door hum glow"
+      ],
+      "audio": {
+        "music": "tension_low"
+      },
+      "on_screen_text": [
+        "sign:STAFF ONLY / FUTURE ACQUISITIONS"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "04-042",
+      "scene": 4,
+      "start_s": 350,
+      "duration_s": 12,
+      "start_frame": 8400,
+      "duration_frames": 288,
+      "timecode": "05:50",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "'I wouldn't.' / 'Have you been in?' / 'Once.' / 'And?' / 'I'm not allowed back.' NULL walks; Eva follows slower.",
+      "svg_assets": [
+        "char/eva.standing",
+        "char/null.walk"
+      ],
+      "animation": [
+        "eva lag walk"
+      ],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D056",
+        "D057",
+        "D058",
+        "D059",
+        "D060"
+      ]
+    },
+    {
+      "shot": "05-043",
+      "scene": 5,
+      "start_s": 362,
+      "duration_s": 20,
+      "start_frame": 8688,
+      "duration_frames": 480,
+      "timecode": "06:02",
+      "framing": "WS",
+      "camera": "tracking with NULL",
+      "action": "Bare corridor. Signs appear: STAFF ONLY. PLEASE TURN BACK. THIS MEANS YOU. FINE. Eva stops at threshold.",
+      "svg_assets": [
+        "bg/staff_corridor",
+        "ui/system_sign.x4",
+        "char/null.walk",
+        "char/eva.standing"
+      ],
+      "animation": [
+        "sign pop-in every 72f",
+        "last sign pops in smaller"
+      ],
+      "audio": {
+        "sfx": [
+          "system_chime x4 (descending pitch)"
+        ]
+      },
+      "on_screen_text": [
+        "system:STAFF ONLY.",
+        "system:PLEASE TURN BACK.",
+        "system:THIS MEANS YOU.",
+        "system:FINE."
+      ],
+      "dialogue_refs": [
+        "S004",
+        "S005",
+        "S006",
+        "S007"
+      ]
+    },
+    {
+      "shot": "06-044",
+      "scene": 6,
+      "start_s": 382,
+      "duration_s": 10,
+      "start_frame": 9168,
+      "duration_frames": 240,
+      "timecode": "06:22",
+      "framing": "EWS",
+      "camera": "crane up (vertical pan)",
+      "action": "Cavernous workshop. Shelves of tiny unfinished dioramas into darkness. Labels readable.",
+      "svg_assets": [
+        "bg/workshop",
+        "prop/shelf_almosts.instanced"
+      ],
+      "animation": [
+        "vertical pan 240px",
+        "dust motes"
+      ],
+      "audio": {
+        "music": "workshop_drone"
+      },
+      "on_screen_text": [
+        "label:THE MAN WHO ALMOST SAID SOMETHING AT THE FUNERAL",
+        "label:THE MAN WHO ALMOST WENT TO THE PARTY",
+        "label:THE MAN WHO ALMOST APOLOGIZED (x14)"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "06-045",
+      "scene": 6,
+      "start_s": 392,
+      "duration_s": 6,
+      "start_frame": 9408,
+      "duration_frames": 144,
+      "timecode": "06:32",
+      "framing": "MS",
+      "camera": "static",
+      "action": "'These aren't lives.' VOID on a shelf: 'They're almosts. Storage is cheap.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/void.blob"
+      ],
+      "animation": [],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D061",
+        "D062"
+      ]
+    },
+    {
+      "shot": "06-046",
+      "scene": 6,
+      "start_s": 398,
+      "duration_s": 10,
+      "start_frame": 9552,
+      "duration_frames": 240,
+      "timecode": "06:38",
+      "framing": "MWS → push",
+      "camera": "slow push",
+      "action": "Center bench under a lamp: his apartment diorama, frozen at 4:12, thumb over DECLINE.",
+      "svg_assets": [
+        "diorama/apartment_frozen",
+        "prop/work_lamp",
+        "char/null.tiny_frozen"
+      ],
+      "animation": [
+        "lamp flicker subtle",
+        "amber glow inside diorama only"
+      ],
+      "audio": {
+        "music": "amber_motif (distant)"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "06-047",
+      "scene": 6,
+      "start_s": 408,
+      "duration_s": 8,
+      "start_frame": 9792,
+      "duration_frames": 192,
+      "timecode": "06:48",
+      "framing": "INSERT",
+      "camera": "static",
+      "action": "Label maker prints THE MAN WHO DE— and stops.",
+      "svg_assets": [
+        "prop/label_maker",
+        "prop/label_strip"
+      ],
+      "animation": [
+        "1 char per 8f, stall after DE—"
+      ],
+      "audio": {
+        "sfx": [
+          "label_click x10",
+          "silence"
+        ]
+      },
+      "on_screen_text": [
+        "label:THE MAN WHO DE—"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "06-048",
+      "scene": 6,
+      "start_s": 416,
+      "duration_s": 8,
+      "start_frame": 9984,
+      "duration_frames": 192,
+      "timecode": "06:56",
+      "framing": "2-SHOT",
+      "camera": "static",
+      "action": "'Declined.' / 'Or deferred. Detached. They've got a lot of D-words.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/void.blob"
+      ],
+      "animation": [],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D063",
+        "D064"
+      ]
+    },
+    {
+      "shot": "06-049",
+      "scene": 6,
+      "start_s": 424,
+      "duration_s": 14,
+      "start_frame": 10176,
+      "duration_frames": 336,
+      "timecode": "07:04",
+      "framing": "MCU",
+      "camera": "slow push on NULL",
+      "action": "Realization: 'This isn't my future. It's now...' Rule three. 'I'm not visiting. I'm stocking it.' Eva from doorway: 'There it is.'",
+      "svg_assets": [
+        "char/null.standing",
+        "bg/workshop",
+        "char/eva.doorway"
+      ],
+      "animation": [
+        "slash rotates to vertical",
+        "rack focus via blur filter to Eva"
+      ],
+      "audio": {
+        "music": "realization_swell (restrained)"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D065",
+        "D066",
+        "D067",
+        "D068"
+      ]
+    },
+    {
+      "shot": "06-050",
+      "scene": 6,
+      "start_s": 438,
+      "duration_s": 8,
+      "start_frame": 10512,
+      "duration_frames": 192,
+      "timecode": "07:18",
+      "framing": "MS",
+      "camera": "static",
+      "action": "VOID morphs slowly into NULL's exact black silhouette.",
+      "svg_assets": [
+        "char/void.mirror_null"
+      ],
+      "animation": [
+        "morph 48f (slowest in episode)"
+      ],
+      "audio": {
+        "music": "drop to single tone"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "06-051",
+      "scene": 6,
+      "start_s": 446,
+      "duration_s": 22,
+      "start_frame": 10704,
+      "duration_frames": 528,
+      "timecode": "07:26",
+      "framing": "2-SHOT (mirror)",
+      "camera": "static, symmetrical",
+      "action": "'You brought me here.' / 'You brought you here...' / 'I'm the part of you that wanted ten more seconds...' / 'She calls once a week.' / 'And you have a good thought about once a week...' No chime.",
+      "svg_assets": [
+        "char/null.standing",
+        "char/void.mirror_null"
+      ],
+      "animation": [
+        "symmetrical blocking",
+        "void mouth plain (no grin)"
+      ],
+      "audio": {
+        "music": "silence → low strings"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D069",
+        "D070",
+        "D071",
+        "D072",
+        "D073",
+        "D074",
+        "D075"
+      ]
+    },
+    {
+      "shot": "06-052",
+      "scene": 6,
+      "start_s": 468,
+      "duration_s": 10,
+      "start_frame": 11232,
+      "duration_frames": 240,
+      "timecode": "07:48",
+      "framing": "MS",
+      "camera": "static",
+      "action": "NULL sits on stool. VOID: 'So use the exchange...' NULL looks at ticket 0.",
+      "svg_assets": [
+        "char/null.sitting_stool",
+        "char/void.mirror_null",
+        "prop/ticket_0"
+      ],
+      "animation": [
+        "sit 12f"
+      ],
+      "audio": {},
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D076"
+      ]
+    },
+    {
+      "shot": "06-053",
+      "scene": 6,
+      "start_s": 478,
+      "duration_s": 16,
+      "start_frame": 11472,
+      "duration_frames": 384,
+      "timecode": "07:58",
+      "framing": "MCU → MS",
+      "camera": "static",
+      "action": "'What happens to you if I go back?' / 'You pretend I'm not there.' / 'What if I didn't?' NULL names his wants; VOID shrinks with each.",
+      "svg_assets": [
+        "char/null.sitting_stool",
+        "char/void.mirror_null→pebble"
+      ],
+      "animation": [
+        "void scale steps 1→0.7→0.4→0.1 on each 'want'"
+      ],
+      "audio": {
+        "music": "amber_motif rising"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D077",
+        "D078",
+        "D079",
+        "D080"
+      ]
+    },
+    {
+      "shot": "06-054",
+      "scene": 6,
+      "start_s": 494,
+      "duration_s": 6,
+      "start_frame": 11856,
+      "duration_frames": 144,
+      "timecode": "08:14",
+      "framing": "CU",
+      "camera": "static",
+      "action": "Pebble VOID: 'Huh.' Hops into NULL's hand; into pocket.",
+      "svg_assets": [
+        "char/void.pebble",
+        "char/null.hand"
+      ],
+      "animation": [
+        "hop arc 10f"
+      ],
+      "audio": {
+        "sfx": [
+          "tiny_hop"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D081"
+      ]
+    },
+    {
+      "shot": "06-055",
+      "scene": 6,
+      "start_s": 500,
+      "duration_s": 8,
+      "start_frame": 12000,
+      "duration_frames": 192,
+      "timecode": "08:20",
+      "framing": "WS",
+      "camera": "static",
+      "action": "CLUNK — galleries going dark. SYSTEM: THE MUSEUM CLOSES WHEN THE VISITOR DECIDES.",
+      "svg_assets": [
+        "bg/workshop",
+        "ui/system_caption"
+      ],
+      "animation": [
+        "background darkening steps"
+      ],
+      "audio": {
+        "sfx": [
+          "breaker_clunk x2"
+        ]
+      },
+      "on_screen_text": [
+        "system:THE MUSEUM CLOSES WHEN THE VISITOR DECIDES."
+      ],
+      "dialogue_refs": [
+        "S008"
+      ]
+    },
+    {
+      "shot": "06-056",
+      "scene": 6,
+      "start_s": 508,
+      "duration_s": 14,
+      "start_frame": 12192,
+      "duration_frames": 336,
+      "timecode": "08:28",
+      "framing": "2-SHOT (across threshold)",
+      "camera": "static",
+      "action": "'Come with me.' / 'Different wing.' / 'What happened when you came in here?' / 'I touched something.' CLUNK. 'Go on. You're holding up the lights.' / 'How do I leave?' Eva holds up one finger: 'Rule one.'",
+      "svg_assets": [
+        "char/null.standing",
+        "char/eva.doorway"
+      ],
+      "animation": [
+        "gallery behind Eva goes dark on CLUNK"
+      ],
+      "audio": {
+        "sfx": [
+          "breaker_clunk"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D082",
+        "D083",
+        "D084",
+        "D085",
+        "D086",
+        "D087",
+        "D088"
+      ]
+    },
+    {
+      "shot": "06-057",
+      "scene": 6,
+      "start_s": 522,
+      "duration_s": 8,
+      "start_frame": 12528,
+      "duration_frames": 192,
+      "timecode": "08:42",
+      "framing": "CU → white",
+      "camera": "push into diorama",
+      "action": "NULL reaches through the glass and touches his frozen self's hand. White.",
+      "svg_assets": [
+        "diorama/apartment_frozen",
+        "char/null.hand"
+      ],
+      "animation": [
+        "hand passes glass with displacement filter",
+        "flash to white 6f"
+      ],
+      "audio": {
+        "music": "organ_drone_A reversed",
+        "sfx": [
+          "glass_ripple"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "07-058",
+      "scene": 7,
+      "start_s": 530,
+      "duration_s": 4,
+      "start_frame": 12720,
+      "duration_frames": 96,
+      "timecode": "08:50",
+      "framing": "ECU",
+      "camera": "static",
+      "action": "SOUND SLAMS BACK. Thumb lands: DECLINE. Phone goes dark.",
+      "svg_assets": [
+        "prop/phone.closeup",
+        "char/null.hand"
+      ],
+      "animation": [
+        "thumb tap 3f",
+        "screen off 2f"
+      ],
+      "audio": {
+        "sfx": [
+          "room_tone_hard_in",
+          "distant_bus",
+          "tap"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "07-059",
+      "scene": 7,
+      "start_s": 534,
+      "duration_s": 4,
+      "start_frame": 12816,
+      "duration_frames": 96,
+      "timecode": "08:54",
+      "framing": "MS",
+      "camera": "static",
+      "action": "Hard silent beat. NULL looks at the phone.",
+      "svg_assets": [
+        "char/null.sitting",
+        "bg/apartment_day"
+      ],
+      "animation": [
+        "hold"
+      ],
+      "audio": {
+        "sfx": [
+          "room_tone"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "07-060",
+      "scene": 7,
+      "start_s": 538,
+      "duration_s": 8,
+      "start_frame": 12912,
+      "duration_frames": 192,
+      "timecode": "08:58",
+      "framing": "INSERT",
+      "camera": "static",
+      "action": "He finishes the note: ...THE ONES WE COME BACK TO. Presses it to the wall.",
+      "svg_assets": [
+        "prop/note_closeup",
+        "prop/sticky_wall"
+      ],
+      "animation": [
+        "write-on 72f",
+        "note place 8f"
+      ],
+      "audio": {
+        "sfx": [
+          "pen_scratch"
+        ]
+      },
+      "on_screen_text": [
+        "note:WE ARE NOT THE CHOICES WE MAKE. WE ARE THE ONES WE COME BACK TO."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "07-061",
+      "scene": 7,
+      "start_s": 546,
+      "duration_s": 4,
+      "start_frame": 13104,
+      "duration_frames": 96,
+      "timecode": "09:06",
+      "framing": "MS",
+      "camera": "static",
+      "action": "He calls back. One ring.",
+      "svg_assets": [
+        "char/null.sitting.phone",
+        "prop/phone.calling"
+      ],
+      "animation": [],
+      "audio": {
+        "sfx": [
+          "ringback_once"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "07-062",
+      "scene": 7,
+      "start_s": 550,
+      "duration_s": 16,
+      "start_frame": 13200,
+      "duration_frames": 384,
+      "timecode": "09:10",
+      "framing": "MCU",
+      "camera": "static",
+      "action": "'You declined me.' / 'I was finishing a sentence.' / 'Did you finish it?' / 'Yes.' / 'Was it good?' — looks at note — 'It's okay.'",
+      "svg_assets": [
+        "char/null.sitting.phone",
+        "prop/sticky_wall"
+      ],
+      "animation": [
+        "slash micro-tilts",
+        "glance at wall 12f"
+      ],
+      "audio": {
+        "sfx": [
+          "phone_eq_voice"
+        ]
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D089",
+        "D090",
+        "D091",
+        "D092",
+        "D093",
+        "D094"
+      ]
+    },
+    {
+      "shot": "07-063",
+      "scene": 7,
+      "start_s": 566,
+      "duration_s": 18,
+      "start_frame": 13584,
+      "duration_frames": 432,
+      "timecode": "09:26",
+      "framing": "MCU",
+      "camera": "slow push",
+      "action": "Keyboard, forty dollars, missing middle C. 'Keep it. I'll come Sunday.' / 'You hate Sundays.' / 'I'll play around it.'",
+      "svg_assets": [
+        "char/null.sitting.phone"
+      ],
+      "animation": [
+        "slash tilt on 'middle C'"
+      ],
+      "audio": {
+        "music": "piano_motif (with gap where middle C should be)"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D095",
+        "D096",
+        "D097",
+        "D098",
+        "D099",
+        "D100"
+      ]
+    },
+    {
+      "shot": "07-064",
+      "scene": 7,
+      "start_s": 584,
+      "duration_s": 8,
+      "start_frame": 14016,
+      "duration_frames": 192,
+      "timecode": "09:44",
+      "framing": "MS",
+      "camera": "static",
+      "action": "'That's the most you thing you've ever said.' NULL laughs, head back, at the desk (not the couch).",
+      "svg_assets": [
+        "char/null.laugh_desk"
+      ],
+      "animation": [
+        "laugh head-tilt cycle 3x"
+      ],
+      "audio": {
+        "music": "amber_motif full"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": [
+        "D101"
+      ]
+    },
+    {
+      "shot": "07-065",
+      "scene": 7,
+      "start_s": 592,
+      "duration_s": 6,
+      "start_frame": 14208,
+      "duration_frames": 144,
+      "timecode": "09:52",
+      "framing": "INSERT",
+      "camera": "static",
+      "action": "Desk: pebble VOID sitting on ticket 0; looks at camera, shrugs. Ticket edge: ONE EXCHANGE REMAINING.",
+      "svg_assets": [
+        "char/void.pebble",
+        "prop/ticket_0.back"
+      ],
+      "animation": [
+        "shrug 8f"
+      ],
+      "audio": {},
+      "on_screen_text": [
+        "ticket:ONE EXCHANGE REMAINING"
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "07-066",
+      "scene": 7,
+      "start_s": 598,
+      "duration_s": 17,
+      "start_frame": 14352,
+      "duration_frames": 408,
+      "timecode": "09:58",
+      "framing": "WS",
+      "camera": "slow pull-out",
+      "action": "NULL VO: 'So. I answered.' SYSTEM: CORRECTION: HE DECLINED. THEN CALLED BACK. 38 SECONDS LATER. VO: '...Same thing, eventually.' No chime.",
+      "svg_assets": [
+        "bg/apartment_day",
+        "char/null.sitting.phone",
+        "ui/system_caption"
+      ],
+      "animation": [
+        "pull-out 100%→85%"
+      ],
+      "audio": {
+        "sfx": [
+          "system_chime"
+        ],
+        "music": "amber_motif resolve"
+      },
+      "on_screen_text": [
+        "system:CORRECTION: HE DECLINED. THEN CALLED BACK. 38 SECONDS LATER."
+      ],
+      "dialogue_refs": [
+        "D102",
+        "S009",
+        "D103"
+      ]
+    },
+    {
+      "shot": "08-067",
+      "scene": 8,
+      "start_s": 615,
+      "duration_s": 10,
+      "start_frame": 14760,
+      "duration_frames": 240,
+      "timecode": "10:15",
+      "framing": "MS",
+      "camera": "static",
+      "action": "Dark Gallery Two, emergency light. Empty box. Placard: DEACCESSIONED. OWNER ACQUIRED A SIMILAR MODEL.",
+      "svg_assets": [
+        "bg/gallery_two.dark",
+        "diorama/answered.empty",
+        "prop/placard"
+      ],
+      "animation": [
+        "emergency light hum flicker"
+      ],
+      "audio": {
+        "music": "museum_ambience (low)"
+      },
+      "on_screen_text": [
+        "placard:THE MAN WHO ANSWERED / DEACCESSIONED. / OWNER ACQUIRED A SIMILAR MODEL."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "09-068",
+      "scene": 9,
+      "start_s": 625,
+      "duration_s": 12,
+      "start_frame": 15000,
+      "duration_frames": 288,
+      "timecode": "10:25",
+      "framing": "INSERT",
+      "camera": "static",
+      "action": "Workshop lamp. Dust square where diorama was. Label finishes: THE MAN WHO DECIDED. STATUS: IN USE. NOT FOR ACQUISITION. Strip drops.",
+      "svg_assets": [
+        "prop/work_lamp",
+        "prop/label_maker",
+        "prop/label_strip"
+      ],
+      "animation": [
+        "print 1 char/6f",
+        "strip curl + drop 14f"
+      ],
+      "audio": {
+        "sfx": [
+          "label_click_run"
+        ]
+      },
+      "on_screen_text": [
+        "label:THE MAN WHO DECIDED.",
+        "label:STATUS: IN USE. NOT FOR ACQUISITION."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "09-069",
+      "scene": 9,
+      "start_s": 637,
+      "duration_s": 13,
+      "start_frame": 15288,
+      "duration_frames": 312,
+      "timecode": "10:37",
+      "framing": "INSERT",
+      "camera": "static",
+      "action": "Dark. Label maker restarts, slower: EVA — ... ACQUISITION: ANTICIPATED.",
+      "svg_assets": [
+        "prop/label_maker",
+        "prop/label_strip"
+      ],
+      "animation": [
+        "print 1 char/10f, 36f pause after dash"
+      ],
+      "audio": {
+        "sfx": [
+          "label_click_slow"
+        ],
+        "music": "silence"
+      },
+      "on_screen_text": [
+        "label:EVA —",
+        "label:ACQUISITION: ANTICIPATED."
+      ],
+      "dialogue_refs": []
+    },
+    {
+      "shot": "10-070",
+      "scene": 10,
+      "start_s": 650,
+      "duration_s": 15,
+      "start_frame": 15600,
+      "duration_frames": 360,
+      "timecode": "10:50",
+      "framing": "MWS",
+      "camera": "static → slow push",
+      "action": "Eva alone on the bench. Hears the faint click. Looks up. Uncaps pen. Corrects nothing. Black.",
+      "svg_assets": [
+        "bg/lobby.dim",
+        "char/eva.sitting",
+        "prop/bench"
+      ],
+      "animation": [
+        "eva head lift 12f",
+        "pen uncap",
+        "fade to black 24f"
+      ],
+      "audio": {
+        "sfx": [
+          "label_click_far",
+          "pen_cap_click"
+        ],
+        "music": "eva_motif (single note) → out"
+      },
+      "on_screen_text": [],
+      "dialogue_refs": []
+    }
+  ],
+  "asset_manifest": {
+    "count": 75,
+    "assets": [
+      "bg/apartment_day",
+      "bg/gallery_one",
+      "bg/gallery_two",
+      "bg/gallery_two.dark",
+      "bg/lobby",
+      "bg/lobby.dim",
+      "bg/staff_corridor",
+      "bg/workshop",
+      "char/eva.doorway",
+      "char/eva.sitting",
+      "char/eva.standing",
+      "char/eva.standing→walk",
+      "char/eva.walk",
+      "char/null.astronaut",
+      "char/null.couch_laugh",
+      "char/null.hand",
+      "char/null.laugh_desk",
+      "char/null.prodigy",
+      "char/null.sitting",
+      "char/null.sitting.phone",
+      "char/null.sitting_stool",
+      "char/null.standing",
+      "char/null.tiny_frozen",
+      "char/null.walk",
+      "char/void.astronaut",
+      "char/void.attendant",
+      "char/void.blob",
+      "char/void.crowd",
+      "char/void.mirror_null",
+      "char/void.mirror_null→pebble",
+      "char/void.pebble",
+      "char/void.salesman",
+      "char/void.tailcoat",
+      "diorama/answered",
+      "diorama/answered.empty",
+      "diorama/apartment_frozen",
+      "diorama/astronaut",
+      "diorama/astronaut.bg",
+      "diorama/astronaut.tablet",
+      "diorama/beloved",
+      "diorama/beloved.crowd_eyes",
+      "diorama/dog.small",
+      "diorama/prodigy",
+      "diorama/swim.small",
+      "fx/blind_light",
+      "fx/dust_particles",
+      "fx/red_pen_edit",
+      "prop/bench",
+      "prop/clock_412",
+      "prop/coat_counter",
+      "prop/cost_flap",
+      "prop/diorama_frame.x3",
+      "prop/empty_frames",
+      "prop/label_maker",
+      "prop/label_strip",
+      "prop/museum_plaque",
+      "prop/note_closeup",
+      "prop/pen",
+      "prop/phone.calling",
+      "prop/phone.closeup",
+      "prop/phone.ringing",
+      "prop/placard",
+      "prop/placard_cost",
+      "prop/rules_plaque",
+      "prop/shelf_almosts.instanced",
+      "prop/staff_door",
+      "prop/sticky_door",
+      "prop/sticky_note.instanced",
+      "prop/sticky_wall",
+      "prop/ticket_0",
+      "prop/ticket_0.back",
+      "prop/work_lamp",
+      "title/null_logo",
+      "ui/system_caption",
+      "ui/system_sign.x4"
+    ]
+  }
+}
