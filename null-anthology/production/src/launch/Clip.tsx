@@ -24,13 +24,14 @@ export const VClip: React.FC<{idx: number}> = ({idx}) => {
       <defs><linearGradient id="vb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="rgba(0,0,0,0.0)" /><stop offset="1" stopColor="rgba(0,0,0,0.78)" /></linearGradient><linearGradient id="vt" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stopColor="rgba(0,0,0,0.0)" /><stop offset="1" stopColor="rgba(0,0,0,0.65)" /></linearGradient></defs>
       <rect y={0} width={1080} height={340} fill="url(#vt)" /><rect y={1340} width={1080} height={580} fill="url(#vb)" />
       <g transform="translate(0,50)"><Bug /></g>
-      {c.hook && ts < 3.2 && <text x={540} y={250} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={c.hook.length > 30 ? 46 : 62} letterSpacing={6} fill="#ECEFF4" opacity={clamp(ts / 0.4) * clamp((3.2 - ts) / 0.5)}>{c.hook}</text>}
+      {c.hook && ts < 3.2 && (() => { const ls = hookLines(c.hook); const n = Math.max(...ls.map((x: string) => x.length)); const fs = Math.min(62, (940 / n - 6) / 0.76); return (<text textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={fs} letterSpacing={6} fill="#ECEFF4" opacity={clamp(ts / 0.4) * clamp((3.2 - ts) / 0.5)}>{ls.map((t: string, k: number) => <tspan key={k} x={540} y={250 + k * fs * 1.25}>{t}</tspan>)}</text>); })()}
       {l && <g><text x={540} y={1620} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={50} fill={SPK[l.cls] || '#ECEFF4'} stroke="rgba(0,0,0,0.9)" strokeWidth={8} paintOrder="stroke" style={{whiteSpace: 'pre'}}>{wrap(l.text.replace(/\s+/g, ' '), 26).map((t, i, a) => <tspan key={i} x={540} dy={i === 0 ? -(a.length - 1) * 30 : 60}>{t}</tspan>)}</text></g>}
       {sy && <g><rect x={0} y={1560} width={1080} height={110} fill="rgba(10,13,20,0.72)" /><text x={540} y={1630} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={40} letterSpacing={5} fill="#ECEFF4"><tspan fill="#88C0D0">{sy.text.startsWith('CORRECTION:') ? 'CORRECTION: ' : ''}</tspan>{sy.text.replace(/^CORRECTION:\s*/, '')}</text></g>}
       <rect width={1080} height={1920} fill="#000" opacity={1 - fadeOut} />
     </svg>
   </AbsoluteFill>);
 };
+export function hookLines(t: string): string[] { if (t.length <= 24) return [t]; const w = t.split(' '); let best = 0, bd = 1e9; for (let k = 1; k < w.length; k++) { const d = Math.abs(w.slice(0, k).join(' ').length - w.slice(k).join(' ').length); if (d < bd) { bd = d; best = k; } } return [w.slice(0, best).join(' '), w.slice(best).join(' ')]; }
 export function wrap(t: string, n: number): string[] { const w = t.split(' '); const out: string[] = []; let cur = ''; w.forEach((x) => { if ((cur + ' ' + x).trim().length > n) { out.push(cur.trim()); cur = x; } else cur = cur + ' ' + x; }); if (cur.trim()) out.push(cur.trim()); return out; }
 // ----- horizontal hooks: concatenated segments, with 6-frame dips
 export const Hook: React.FC<{idx: number}> = ({idx}) => {

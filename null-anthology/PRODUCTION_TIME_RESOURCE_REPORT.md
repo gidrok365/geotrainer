@@ -22,3 +22,11 @@ Additional spend: **$0.00**. All tools are local/open-source; no paid APIs, stoc
 
 ## Why it is cheap
 Everything is vector (SVG) drawn from code; one timeline JSON (`src/data/timeline.json`) drives animation, audio and captions; rigs/sets are reusable. No raster assets, no stock footage, no paid voices or music.
+
+## Final production pass (фактические данные)
+| Job | Frames | Resolution | Wall time | Output |
+|---|---|---|---|---|
+| Final episode render (crf 17) | 15,816 (659.0 s) | 1920×1080 | **39 m 21 s** (≈6.7 fps, shared CPU with small side jobs) | 463 MB (with AAC 256k audio) |
+| Audio loudness normalisation (2-pass EBU R128, linear) | — | 48 kHz | ≈1 min | episode −16.0 LUFS, TP −1.3 dBFS |
+| 6 vertical clips re-render (fit-mode for text inserts) | 4 × ~720 f … | 1080×1920 | see ФИНАЛЬНЫЙ_ОТЧЁТ.md | — |
+Peak RAM during renders ≈2.8 GB of 16 GB; disk: out/ 1.3 GB, output/ ≈0.8 GB, audio 619 MB, voices 302 MB. Additional spend: $0.
