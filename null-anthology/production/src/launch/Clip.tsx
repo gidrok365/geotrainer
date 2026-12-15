@@ -12,9 +12,14 @@ const Bug = () => (<g transform="translate(60,70)"><circle r={22} fill="none" st
 export const VClip: React.FC<{idx: number}> = ({idx}) => {
   const c = VCLIPS[idx]; const f = useCurrentFrame(); const ts = f / FPS; const gf = Math.round(c.start * FPS) + f; const k = 1920 / 1080;
   const fx = T(f, c.focus.map(([t, x]) => [t, x, 'io'] as any)); const left = clamp(fx * k - 540, 0, 1920 * k - 1080);
-  const l = subs(gf); const sy = sysNow(gf); const dur = c.len; const fadeOut = clamp((dur - ts) / 0.7);
+  const l = subs(gf); const sy = sysNow(gf); const dur = c.len;
+  const fitNow = ((c as any).fit || []).some(([id, d]: [string, number]) => { const sh = TL.shots.find((x: any) => x.id === id); return !!sh && gf >= sh.start && gf < sh.start + (d ? d * FPS : sh.dur); }); const fadeOut = clamp((dur - ts) / 0.7);
   return (<AbsoluteFill style={{background: '#000'}}>
-    <div style={{position: 'absolute', left: -left, top: 0, width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: '0 0'}}><Episode gf={gf} bars={false} sys={false} fade={false} /></div>
+    {fitNow ? (<>
+      <div style={{position: 'absolute', left: -(1920 * k - 1080) / 2, top: 0, width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: '0 0', filter: 'blur(38px) brightness(0.42)'}}><Episode gf={gf} bars={false} sys={false} fade={false} /></div>
+      <div style={{position: 'absolute', left: 0, top: 860 - 304, width: 1920, height: 1080, transform: 'scale(0.5625)', transformOrigin: '0 0', boxShadow: '0 0 80px rgba(0,0,0,0.6)'}}><Episode gf={gf} bars={false} sys={false} fade={false} /></div>
+    </>) : (
+    <div style={{position: 'absolute', left: -left, top: 0, width: 1920, height: 1080, transform: `scale(${k})`, transformOrigin: '0 0'}}><Episode gf={gf} bars={false} sys={false} fade={false} /></div>)}
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', left: 0, top: 0}}>
       <defs><linearGradient id="vb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="rgba(0,0,0,0.0)" /><stop offset="1" stopColor="rgba(0,0,0,0.78)" /></linearGradient><linearGradient id="vt" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stopColor="rgba(0,0,0,0.0)" /><stop offset="1" stopColor="rgba(0,0,0,0.65)" /></linearGradient></defs>
       <rect y={0} width={1080} height={340} fill="url(#vt)" /><rect y={1340} width={1080} height={580} fill="url(#vb)" />

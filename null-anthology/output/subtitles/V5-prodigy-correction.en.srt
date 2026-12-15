@@ -1,0 +1,26 @@
+1
+00:00:00,500 --> 00:00:03,567
+This one's a mistake. I never really
+wanted to play.
+
+2
+00:00:03,625 --> 00:00:06,575
+SYSTEM: CORRECTION: AGES 9 TO 14.
+
+3
+00:00:06,833 --> 00:00:08,006
+It fact-checks you?
+
+4
+00:00:08,292 --> 00:00:09,080
+Apparently.
+
+5
+00:00:13,292 --> 00:00:13,892
+Ignore that.
+
+6
+00:00:18,500 --> 00:00:20,733
+I'd have liked to be good at something
+that much.
+
