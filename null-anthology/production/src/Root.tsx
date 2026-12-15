@@ -6,6 +6,7 @@ import {LobbyTest} from './scenes/LobbyTest';
 import {VClip, Hook, hookFrames, Trailer, trailerFrames} from './launch/Clip';
 import {VCLIPS, HOOKS} from './launch/plan';
 import {MaskClip, MASK_DUR} from './micro/Mask';
+import {PriceClip, PRICE_DUR, PRICE_FPS} from './micro/Price';
 import {KitView} from './brandkit/View';
 import {ASSETS} from './brandkit/Kit';
 import {Thumb, Poster, Quote, Avatar, Banner, CharIntro} from './launch/Brand';
@@ -25,5 +26,7 @@ export const Root: React.FC = () => (<>
   {ASSETS.map((a) => <Composition key={a.id} id={a.id} component={KitView as any} defaultProps={{id: a.id, guides: false}} durationInFrames={1} fps={24} width={a.w} height={a.h} />)}
   <Composition id="Banner-facebook" component={Banner as any} defaultProps={{kind: 'fb'}} durationInFrames={1} fps={24} width={1640} height={624} />
   <Composition id="MicroMaskCover" component={MaskClip as any} defaultProps={{cover: true, at: 70}} durationInFrames={1} fps={24} width={1080} height={1920} />
+  <Composition id="MicroPrice" component={PriceClip as any} durationInFrames={PRICE_DUR} fps={PRICE_FPS} width={1080} height={1920} />
+  <Composition id="MicroPriceCover" component={PriceClip as any} defaultProps={{cover: true, at: 470}} durationInFrames={1} fps={PRICE_FPS} width={1080} height={1920} />
   <Composition id="MicroMask" component={MaskClip} durationInFrames={MASK_DUR} fps={24} width={1080} height={1920} />
 </>);
