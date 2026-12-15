@@ -1,9 +1,9 @@
 1
-00:00:02,000 --> 00:00:03,423
+00:00:02,000 --> 00:00:03,388
 My landlord wants a year.
 
 2
-00:00:06,000 --> 00:00:08,090
+00:00:06,000 --> 00:00:08,055
 I can give him a fairly definite Thursday.
 
 3
@@ -11,19 +11,19 @@ I can give him a fairly definite Thursday.
 Hang on.
 
 4
-00:00:14,000 --> 00:00:15,195
+00:00:14,000 --> 00:00:15,288
 There's someone under the paper.
 
 5
-00:00:21,000 --> 00:00:22,669
+00:00:21,000 --> 00:00:22,809
 Hello? I'm on the fourth floor.
 
 6
-00:00:25,000 --> 00:00:26,474
+00:00:25,000 --> 00:00:26,449
 I appear to be coming down.
 
 7
-00:00:30,000 --> 00:00:31,130
+00:00:30,000 --> 00:00:31,149
 Mind the staples.
 
 8
@@ -35,11 +35,11 @@ Eva?
 Other foot.
 
 10
-00:00:41,000 --> 00:00:41,800
+00:00:41,000 --> 00:00:41,842
 My client will take the stairs.
 
 11
-00:00:45,000 --> 00:00:45,975
+00:00:45,000 --> 00:00:46,068
 Where's the elevator?
 
 12
@@ -47,27 +47,27 @@ Where's the elevator?
 You waived it on the way down.
 
 13
-00:00:52,000 --> 00:00:53,240
+00:00:52,000 --> 00:00:53,149
 I didn't sign anything.
 
 14
-00:00:55,000 --> 00:00:55,956
+00:00:55,000 --> 00:00:56,026
 Exactly. You're a flight risk.
 
 15
-00:01:04,000 --> 00:01:05,636
+00:01:04,000 --> 00:01:05,634
 I only wanted to renew my lease.
 
 16
-00:01:08,000 --> 00:01:11,196
+00:01:08,000 --> 00:01:11,264
 Nobody reads the terms. That's what makes them terms.
 
 17
-00:01:16,000 --> 00:01:17,008
+00:01:16,000 --> 00:01:17,067
 How many clauses?
 
 18
-00:01:22,000 --> 00:01:23,550
+00:01:22,000 --> 00:01:23,503
 You shall always be slightly cold in other people's houses.
 
 19
@@ -75,7 +75,7 @@ You shall always be slightly cold in other people's houses.
 That's absurd.
 
 20
-00:01:31,000 --> 00:01:32,085
+00:01:31,000 --> 00:01:32,167
 Would you like my coat?
 
 21
@@ -83,55 +83,55 @@ Would you like my coat?
 Very much.
 
 22
-00:01:41,000 --> 00:01:42,160
+00:01:41,000 --> 00:01:42,116
 Pick a cheap one. Something you won't miss.
 
 23
-00:01:47,000 --> 00:01:48,788
+00:01:47,000 --> 00:01:48,829
 I have never left the last biscuit.
 
 24
-00:01:54,000 --> 00:01:55,834
+00:01:54,000 --> 00:01:56,077
 All right. I challenge fifteen.
 
 25
-00:02:03,000 --> 00:02:04,238
+00:02:03,000 --> 00:02:04,160
 There were two cups.
 
 26
-00:02:07,000 --> 00:02:08,463
+00:02:07,000 --> 00:02:08,569
 What did the other one look like?
 
 27
-00:02:11,000 --> 00:02:11,871
+00:02:11,000 --> 00:02:11,870
 I just saw it.
 
 28
-00:02:15,000 --> 00:02:16,277
+00:02:15,000 --> 00:02:16,331
 Why can't I tell you?
 
 29
-00:02:21,000 --> 00:02:22,434
+00:02:21,000 --> 00:02:22,516
 Withdraw it. Put it back.
 
 30
-00:02:27,000 --> 00:02:28,996
+00:02:27,000 --> 00:02:28,891
 Blue. With a chip where your lip goes.
 
 31
-00:02:32,000 --> 00:02:33,039
+00:02:32,000 --> 00:02:33,180
 Who drank out of it?
 
 32
-00:02:36,000 --> 00:02:36,813
+00:02:36,000 --> 00:02:36,800
 My sister.
 
 33
-00:02:41,000 --> 00:02:43,795
+00:02:41,000 --> 00:02:43,766
 Mira used to knock on the wall between our rooms.
 
 34
-00:02:46,000 --> 00:02:47,822
+00:02:46,000 --> 00:02:47,892
 Two taps. Then she'd wait.
 
 35
@@ -139,15 +139,15 @@ Two taps. Then she'd wait.
 For what?
 
 36
-00:02:54,000 --> 00:02:55,565
+00:02:54,000 --> 00:02:55,485
 Me. I did the third.
 
 37
-00:03:01,000 --> 00:03:01,824
+00:03:01,000 --> 00:03:01,882
 Shall we go up to the music room?
 
 38
-00:03:05,000 --> 00:03:06,393
+00:03:05,000 --> 00:03:06,428
 These stairs are going down.
 
 39
@@ -155,7 +155,7 @@ These stairs are going down.
 Walk on the writing.
 
 40
-00:03:13,000 --> 00:03:14,346
+00:03:13,000 --> 00:03:14,428
 What happens if I step off?
 
 41
@@ -163,11 +163,11 @@ What happens if I step off?
 Smaller print.
 
 42
-00:03:21,000 --> 00:03:23,216
+00:03:21,000 --> 00:03:23,298
 We played a duet at school. I froze.
 
 43
-00:03:26,000 --> 00:03:28,751
+00:03:26,000 --> 00:03:28,701
 Just sat there on the bench, in front of everybody.
 
 44
@@ -175,19 +175,19 @@ Just sat there on the bench, in front of everybody.
 And Mira?
 
 45
-00:03:34,000 --> 00:03:35,961
+00:03:34,000 --> 00:03:36,160
 Played my half. With her left hand.
 
 46
-00:03:43,000 --> 00:03:46,065
+00:03:43,000 --> 00:03:46,121
 The subscriber agrees to be forgiven by his sister...
 
 47
-00:03:49,000 --> 00:03:49,843
+00:03:49,000 --> 00:03:49,940
 without asking.
 
 48
-00:03:53,000 --> 00:03:53,800
+00:03:53,000 --> 00:03:53,833
 Beautiful. Initial here.
 
 49
@@ -195,19 +195,19 @@ Beautiful. Initial here.
 Strike it.
 
 50
-00:04:00,500 --> 00:04:01,300
+00:04:00,500 --> 00:04:01,323
 You're objecting to being forgiven?
 
 51
-00:04:05,000 --> 00:04:06,704
+00:04:05,000 --> 00:04:06,707
 I'm objecting to her having to do it.
 
 52
-00:04:10,000 --> 00:04:11,483
+00:04:10,000 --> 00:04:11,434
 Where does it say she has to?
 
 53
-00:04:15,000 --> 00:04:16,775
+00:04:15,000 --> 00:04:16,646
 I challenge clause eighty-eight.
 
 54
@@ -215,43 +215,43 @@ I challenge clause eighty-eight.
 For the record, we can still walk away.
 
 55
-00:04:28,000 --> 00:04:29,706
+00:04:28,000 --> 00:04:29,764
 That's the cup. That's the piano.
 
 56
-00:04:33,000 --> 00:04:34,218
+00:04:33,000 --> 00:04:34,245
 Why are they taking the wall?
 
 57
-00:04:41,000 --> 00:04:41,800
+00:04:41,000 --> 00:04:41,858
 Two taps.
 
 58
-00:04:46,000 --> 00:04:47,065
+00:04:46,000 --> 00:04:46,983
 What comes next?
 
 59
-00:04:51,000 --> 00:04:52,520
+00:04:51,000 --> 00:04:52,432
 Eva, what comes next?
 
 60
-00:04:56,000 --> 00:04:56,915
+00:04:56,000 --> 00:04:56,905
 I wasn't there.
 
 61
-00:05:01,000 --> 00:05:02,413
+00:05:01,000 --> 00:05:02,442
 We can keep the facts. Dates. Addresses.
 
 62
-00:05:06,000 --> 00:05:07,404
+00:05:06,000 --> 00:05:07,405
 I remember breaking the cup.
 
 63
-00:05:10,000 --> 00:05:11,381
+00:05:10,000 --> 00:05:11,360
 I remember the audience.
 
 64
-00:05:15,000 --> 00:05:15,993
+00:05:15,000 --> 00:05:15,916
 Was I up there alone?
 
 65
@@ -259,7 +259,7 @@ Was I up there alone?
 You want the bad part to stay.
 
 66
-00:05:26,000 --> 00:05:26,837
+00:05:26,000 --> 00:05:26,803
 That way you can serve your time.
 
 67
@@ -271,47 +271,47 @@ And then?
 Then you get to stop counting.
 
 69
-00:05:41,000 --> 00:05:44,107
+00:05:41,000 --> 00:05:44,046
 I came for my file. I found this in yours.
 
 70
-00:05:48,000 --> 00:05:49,149
+00:05:48,000 --> 00:05:49,196
 Is that your signature?
 
 71
-00:05:51,000 --> 00:05:52,218
+00:05:51,000 --> 00:05:52,244
 Down to the ink stain.
 
 72
-00:05:55,000 --> 00:05:56,312
+00:05:55,000 --> 00:05:56,365
 I was born in ninety-one.
 
 73
-00:06:01,000 --> 00:06:02,404
+00:06:01,000 --> 00:06:02,367
 There's ink on both sides.
 
 74
-00:06:05,000 --> 00:06:05,842
+00:06:05,000 --> 00:06:05,805
 Look at the stain.
 
 75
-00:06:09,000 --> 00:06:10,573
+00:06:09,000 --> 00:06:10,690
 It's on the wrong side of your name.
 
 76
-00:06:14,000 --> 00:06:15,425
+00:06:14,000 --> 00:06:15,457
 Depends where you're standing.
 
 77
-00:06:21,000 --> 00:06:23,078
+00:06:21,000 --> 00:06:23,089
 Two holes. Right through the paper.
 
 78
-00:06:26,000 --> 00:06:28,016
+00:06:26,000 --> 00:06:27,819
 That isn't a stain. It's a knock.
 
 79
-00:06:31,000 --> 00:06:32,311
+00:06:31,000 --> 00:06:32,287
 There's a space for a third.
 
 80
@@ -323,70 +323,70 @@ Counsel recommends knocking.
 Mira?
 
 82
-00:06:47,000 --> 00:06:48,984
+00:06:47,000 --> 00:06:48,927
 I reserve the right to forgive my brother...
 
 83
-00:06:52,000 --> 00:06:53,055
+00:06:52,000 --> 00:06:53,043
 whenever I please.
 
 84
-00:06:56,000 --> 00:06:56,946
+00:06:56,000 --> 00:06:56,994
 Signed, Mira.
 
 85
-00:07:01,000 --> 00:07:02,070
+00:07:01,000 --> 00:07:02,132
 She played my half.
 
 86
-00:07:05,000 --> 00:07:07,135
+00:07:05,000 --> 00:07:07,192
 I'd forgotten what she did with her right hand.
 
 87
-00:07:13,000 --> 00:07:14,475
+00:07:13,000 --> 00:07:14,359
 She was knocking on the bench.
 
 88
-00:07:17,000 --> 00:07:17,804
+00:07:17,000 --> 00:07:17,835
 Waiting for me.
 
 89
-00:07:21,000 --> 00:07:22,184
+00:07:21,000 --> 00:07:22,183
 I want her to forgive me.
 
 90
-00:07:25,000 --> 00:07:26,818
+00:07:25,000 --> 00:07:26,753
 And I still owe her an apology.
 
 91
-00:07:30,000 --> 00:07:31,207
+00:07:30,000 --> 00:07:31,184
 Leave eighty-eight in.
 
 92
-00:07:36,000 --> 00:07:36,952
+00:07:36,000 --> 00:07:36,871
 I'll take the year.
 
 93
-00:07:43,000 --> 00:07:44,361
+00:07:43,000 --> 00:07:44,312
 Thursday's in there somewhere.
 
 94
-00:07:49,000 --> 00:07:50,056
+00:07:49,000 --> 00:07:50,022
 I'd better make room.
 
 95
-00:07:54,000 --> 00:07:55,347
+00:07:54,000 --> 00:07:55,310
 It's quite a big keyboard.
 
 96
-00:08:01,000 --> 00:08:03,541
+00:08:01,000 --> 00:08:03,473
 I thought I was signing up for a year by myself.
 
 97
-00:08:08,000 --> 00:08:09,695
+00:08:08,000 --> 00:08:09,579
 I put a second chair by the window.
 
 98
-00:08:14,000 --> 00:08:15,181
+00:08:14,000 --> 00:08:15,172
 She likes the chipped one.
 
