@@ -5,6 +5,7 @@ import {TL} from './lib/stage';
 import {LobbyTest} from './scenes/LobbyTest';
 import {VClip, Hook, hookFrames, Trailer, trailerFrames} from './launch/Clip';
 import {VCLIPS, HOOKS} from './launch/plan';
+import {MaskClip, MASK_DUR} from './micro/Mask';
 import {KitView} from './brandkit/View';
 import {ASSETS} from './brandkit/Kit';
 import {Thumb, Poster, Quote, Avatar, Banner, CharIntro} from './launch/Brand';
@@ -23,4 +24,6 @@ export const Root: React.FC = () => (<>
   <Composition id="Banner-youtube" component={Banner as any} defaultProps={{kind: 'yt'}} durationInFrames={1} fps={24} width={2560} height={1440} />
   {ASSETS.map((a) => <Composition key={a.id} id={a.id} component={KitView as any} defaultProps={{id: a.id, guides: false}} durationInFrames={1} fps={24} width={a.w} height={a.h} />)}
   <Composition id="Banner-facebook" component={Banner as any} defaultProps={{kind: 'fb'}} durationInFrames={1} fps={24} width={1640} height={624} />
+  <Composition id="MicroMaskCover" component={MaskClip as any} defaultProps={{cover: true, at: 70}} durationInFrames={1} fps={24} width={1080} height={1920} />
+  <Composition id="MicroMask" component={MaskClip} durationInFrames={MASK_DUR} fps={24} width={1080} height={1920} />
 </>);
