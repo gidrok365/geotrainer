@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FPS = 24
 sb = json.load(open(f'{ROOT}/../EPISODE_01_STORYBOARD.json')); vm = json.load(open(f'{ROOT}/src/data/voice_meta.json'))
 DUR_OVERRIDE = {'01-001': 5, '01-002': 3.5, '01-003': 4, '01-004': 4, '01-005': 5, '01-006': 8, '01-007': 4, '01-008': 3.5, '01-009': 4}
-LEAD = {'01-001': 2.3, '01-003': 0.9, '01-007': 0.7, '04-044': 1.0, '06-064': 0.4}   # seconds before first line
+LEAD = {'01-001': 2.3, '01-003': 0.9, '01-007': 0.7, '04-044': 1.0, '06-064': 0.4, '03-025': 3.3}   # seconds before first line
 GAP = {'NULL_VO': 0.7}
 SYS_DUR = {'S001': 2.6, 'S002': 2.8, 'S003': 4.4, 'S004': 1.7, 'S005': 1.7, 'S006': 1.7, 'S007': 2.4, 'S008': 3.2, 'S009': 3.8}
 shots = []; lines = []; t = 0.0

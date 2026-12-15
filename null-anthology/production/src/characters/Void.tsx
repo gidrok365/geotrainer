@@ -36,7 +36,7 @@ export function Void({p, frame, talk = 0, shadow, tint = [1, 1, 1], opacity = 1,
   const ms = p.mirror;
   return (
     <g opacity={opacity} transform={`scale(${flip},1)`}>
-      {ms < 1 && <g opacity={1 - ms} transform={`scale(${lerp(1, 3.1, ms)})`}>
+      {ms < 1 && <g opacity={1 - ms} transform={`scale(1)`}>
         {!shadow && <path d={body} fill="none" stroke="#6b7a99" strokeWidth={10} opacity={0.22 * p.glow} style={{filter: 'blur(8px)'}} />}
         {p.tails > 0.02 && <g opacity={p.tails}><path d={`M -${p.rx * 0.5} -${p.ry * 0.35} L -${p.rx * 0.8} 4 L -${p.rx * 0.1} -${p.ry * 0.3} Z M ${p.rx * 0.5} -${p.ry * 0.35} L ${p.rx * 0.8} 4 L ${p.rx * 0.1} -${p.ry * 0.3} Z`} fill={shadow ? '#000' : '#0B0D12'} /></g>}
         <path d={body} fill={shadow ? '#000' : '#0B0D12'} stroke={shadow ? '#000' : '#3B4252'} strokeWidth={2.4} />

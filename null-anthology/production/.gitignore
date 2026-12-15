@@ -5,3 +5,5 @@ audio/raw/
 audio/voices/
 audio/sfx/
 audio/*.wav
+audio/mix_full_raw.wav
+out/
