@@ -1,0 +1,7 @@
+node_modules/
+out/
+voices/*.onnx
+audio/raw/
+audio/voices/
+audio/sfx/
+audio/*.wav
