@@ -4,6 +4,7 @@ import {clamp, lerp, T, rnd} from '../lib/math';
 import {FPS} from '../lib/math';
 import {AstroFig, Earth, TinyFuneral} from '../sets/Dioramas';
 // brass placard close-up with a velvet cost flap. flap: [liftStart, liftEnd, lowerStart, lowerEnd] in seconds from insert start (null = stays open)
+const fit = (n: number, ls: number, mx: number, Wd: number) => Math.max(18, Math.min(mx, (Wd / Math.max(1, n) - ls) / 0.64));
 export function PlacardInsert({frame, start, title, chose, cost, flapT = [1.0, 1.9, null, null], flapKeys, tone = [190, 160, 100], hand = true, extraLine, shake = 0}: any) {
   const s = (frame - start) / FPS; const [a, b, c, d] = flapT;
   const open = c == null ? clamp((s - a) / (b - a)) : clamp((s - a) / (b - a)) * (1 - clamp((s - c) / (d - c)));
@@ -20,11 +21,11 @@ export function PlacardInsert({frame, start, title, chose, cost, flapT = [1.0, 1
     <rect x={410} y={210} width={1100} height={660} rx={8} fill="none" stroke="rgba(60,44,16,0.6)" strokeWidth={3} />
     {[[430, 230], [1490, 230], [430, 850], [1490, 850]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={9} fill="#4a3d1f" />)}
     <text x={W / 2} y={340} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={Math.min(86, 1000 / Math.max(8, title.length) * 1.9)} letterSpacing={title.length > 14 ? 8 : 14} fill="#2b2210">{title}</text>
-    <text x={W / 2} y={420} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={36} letterSpacing={6} fill="#3d321a">{chose}</text>
+    <text x={W / 2} y={420} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={fit(chose.length, 4, 36, 1020)} letterSpacing={4} fill="#3d321a">{chose}</text>
     <line x1={560} y1={470} x2={1360} y2={470} stroke="#4a3d1f" strokeWidth={3} />
     {/* cost cavity */}
     <rect x={460} y={500} width={1000} height={300} rx={6} fill="#1a150b" />
-    <g opacity={eo}>{cost.map((t: string, i: number) => <text key={i} x={W / 2} y={i === 0 ? 610 : 610 + i * 70} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={i === 0 ? 50 : 30} letterSpacing={i === 0 ? 5 : 3} fill={i === 0 ? '#e6cf93' : '#c9b57a'}>{i === 0 ? <tspan>COST: </tspan> : null}{t}</text>)}</g>
+    <g opacity={eo}>{cost.map((t: string, i: number) => <text key={i} x={W / 2} y={i === 0 ? 610 : 610 + i * 70} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={fit(t.length + (i === 0 ? 6 : 0), 3, i === 0 ? 50 : 32, 940)} letterSpacing={3} fill={i === 0 ? '#e6cf93' : '#c9b57a'}>{i === 0 ? <tspan>COST: </tspan> : null}{t}</text>)}</g>
     {extraLine && <text x={W / 2} y={chose ? 458 : 440} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={32} letterSpacing={5} fill="#3d321a">{extraLine}</text>}
     {/* velvet flap hinged at its top edge (y=500) */}
     <g transform={`translate(460,500) scale(1,${lerp(1, 0.06, eo)})`}>

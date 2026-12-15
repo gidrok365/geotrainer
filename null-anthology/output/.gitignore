@@ -1,4 +1,4 @@
-output/*.mp4
-output/**/*.mp4
-output/**/*.png
-output/**/*.wav
+*.mp4
+*.png
+*.wav
+*.mov
