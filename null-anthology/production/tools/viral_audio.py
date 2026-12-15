@@ -118,7 +118,19 @@ creak = S.bp(S.noise(2.6), 300, 1600) * (0.5 + 0.5 * np.sin(2 * np.pi * np.cumsu
 for t0, nt in [(13.6, 'D5'), (14.4, 'F#5'), (15.2, 'A5'), (24.0, 'F#5'), (27.0, 'D5'), (33.0, 'B4')]: x = S.piano(n(nt), 4.0, 0.4); m.put(x, t0, 0.5); m.wet(x, t0, 0.6)
 m.put(S.thump(60, 0.8, 1.0), 24.2, 0.7)
 m.render('C3', 3.4, 0.9, 0.4)
-HOOKS = {'B1': 'THE PERSON YOU NEVER BECAME', 'B2': 'THE LAST TIME', 'B3': 'YOU ARE NOT YOUR THOUGHTS', 'C1': 'THE MEMORY PARADOX', 'C2': 'THE PARADOX OF HAPPINESS', 'C3': 'THE DOOR TO YOUR UNLIVED LIFE'}
+# ===== D1 (60 s short film) =====
+m = Mix(60.0)
+D1 = [('VOID', "Five a.m. Nobody's watching. Sleep.", 1.8), ('NULL', "I said I'd get up.", 5.6), ('VOID', 'You said that yesterday.', 8.0), ('NULL', 'I know.', 10.4), ('VOID', 'So why start now?', 11.6), ('NULL', "Because I'm tired of saying it.", 13.6),
+      ('NAR', 'Day one, he got up and hated every second.', 17.0), ('NAR', 'Day nine, the voice was louder than the alarm.', 21.5), ('NAR', 'Day twenty, it was only a whisper.', 25.8), ('VOID', "Fine. I'll walk with you.", 29.4),
+      ('NAR', "Discipline isn't punishment.", 32.0), ('NAR', "It's a promise to someone you haven't met yet.", 35.0), ('VOID', 'Who is that?', 40.0), ('NULL', 'Him.', 42.2), ('NAR', 'The voice never leaves. It just gets smaller than the road.', 45.0)]
+LINES['D1'] = run_dialog(m, 'D1', D1, 1.0, 0.3) + [card('Do it tired.\nDo it anyway.\nDo it kind.', 51.6, 59.0)]
+padn(m, ['C3', 'G3', 'Eb4'], 0, 16, 0.4, 800, 2.0, 2.5); padn(m, ['Ab2', 'Eb3', 'C4', 'Eb4'], 15, 24, 0.5, 1200, 3.0, 3.0); padn(m, ['F2', 'C3', 'A3', 'C4', 'G4'], 38, 22, 0.55, 1800, 3.0, 3.5)
+for k, t0 in enumerate(np.arange(1.0, 15.0, 3.2)): m.put(S.thump(60, 0.5, 0.9), t0, 0.3)
+for t0 in (1.0, 1.6, 2.2, 2.8, 3.4, 4.0): m.put(S.chime(1800, 0.3) * 0.4, t0, 0.35, 0.3)
+for t0 in np.arange(16.0, 38.0, 0.5): m.put(S.thump(70, 0.1, 0.4) * 0.7, t0, 0.22)
+for k, t0 in enumerate(np.arange(18.0, 51.0, 1.6)): x = S.piano(n(['C5', 'Eb5', 'G5', 'Bb4', 'Ab4', 'G4'][k % 6]), 3.0, 0.3 + 0.2 * (t0 / 51)); m.put(x, t0, 0.4, (-1) ** k * 0.3); m.wet(x, t0, 0.5)
+m.render('D1', 3.4, 0.9, 0.4)
+HOOKS = {'B1': 'THE PERSON YOU NEVER BECAME', 'B2': 'THE LAST TIME', 'B3': 'YOU ARE NOT YOUR THOUGHTS', 'C1': 'THE MEMORY PARADOX', 'C2': 'THE PARADOX OF HAPPINESS', 'C3': 'THE DOOR TO YOUR UNLIVED LIFE', 'D1': 'THE VOICE AT 5 A.M.'}
 for k, v in HOOKS.items(): LINES[k].insert(0, dict(t=0.1, e=1.6, text=v, card=True, hook=True, who='NULL'))
 json.dump(LINES, open(f'{ROOT}/src/viral/lines.json', 'w'), indent=1)
 print('ok')

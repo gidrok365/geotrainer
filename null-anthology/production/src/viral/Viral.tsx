@@ -11,6 +11,7 @@ export const VFPS = 30; const W = 1080, H = 1920;
 export const VIDS: Record<string, {dur: number; title: string; sub: string; at: number}> = {
   A1: {dur: 7, title: 'YOU MISS A LIFE', sub: 'YOU NEVER LIVED', at: 150}, A2: {dur: 7, title: 'ORDINARY', sub: 'BECAME A MEMORY', at: 120}, A3: {dur: 8, title: 'WHAT IF SILENCE', sub: 'IS THE ANSWER?', at: 100},
   B1: {dur: 26, title: 'THE PERSON YOU', sub: 'NEVER BECAME', at: 500}, B2: {dur: 28, title: 'THE LAST TIME', sub: 'YOU DIDN’T KNOW', at: 560}, B3: {dur: 26, title: 'YOU ARE NOT', sub: 'YOUR THOUGHTS', at: 640},
+  D1: {dur: 60, title: 'THE VOICE', sub: 'AT 5 A.M.', at: 1500},
   C1: {dur: 38, title: 'THE MEMORY', sub: 'PARADOX', at: 880}, C2: {dur: 38, title: 'THE PARADOX', sub: 'OF HAPPINESS', at: 560}, C3: {dur: 40, title: 'THE DOOR TO YOUR', sub: 'UNLIVED LIFE', at: 800},
 };
 export const vFrames = (id: string) => Math.round(VIDS[id].dur * VFPS);
@@ -203,8 +204,54 @@ const C3 = ({t, f}: any) => { const appr = sm(t, 0.5, 6); const open = sm(t, 11,
     <g opacity={out2}><DoorFrame x={190} y={1480} s={1.3} open={1} lit={0.8} hue="b"><rect x={-118} y={-428} width={236} height={428} fill="#ffd9a0" /><rect x={-80} y={-250} width={160} height={110} fill="#8a5a36" /><text x={0} y={-60} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={26} fill="#5a3620">HOME</text></DoorFrame></g>
     <Dust t={t} n={40} c="#ffe0b0" k={0.4 * open} />
   </g>); };
+
+// ================= D1: The Voice at 5 A.M. (60 s short film) =================
+const Bldgs = ({off, y, c, seed, n = 9, win = 0}: any) => (<g>{Array.from({length: n}, (_, i) => { const w = 150 + rnd(i + seed) * 120; const h = 260 + rnd(i + seed + 7) * 520; const x = ((i * 230 - off) % (n * 230) + n * 230) % (n * 230) - 200; return (<g key={i}><rect x={x} y={y - h} width={w} height={h + 800} fill={c} />{win > 0 && Array.from({length: 7}, (_, j) => rnd(i * 9 + j + seed) > 0.62 ? <rect key={j} x={x + 22 + (j % 3) * 40} y={y - h + 40 + Math.floor(j / 3) * 70} width={20} height={32} fill="#ffd9a0" opacity={win * 0.8} /> : null)}</g>); })}</g>);
+const D1 = ({t, f}: any) => {
+  const p1 = 1 - sm(t, 15, 17); const p2 = sm(t, 15.5, 17.5) * (1 - sm(t, 38.5, 41)); const p3 = sm(t, 38.5, 41); const dawn = sm(t, 17, 40);
+  const vs = t < 16 ? 1.7 + 0.12 * Math.sin(t * 1.3) : lerp(1.7, 0.6, sm(t, 18, 38)); const alarm = t > 1 && t < 5 ? 1 : 0;
+  const day = t < 16.5 ? 0 : t < 20.5 ? 1 : t < 24.5 ? 9 : t < 28.5 ? 20 : t < 33 ? 30 : 0; const dayT = t < 20.5 ? 16.5 : t < 24.5 ? 20.5 : t < 28.5 ? 24.5 : 28.5; const dayA = day ? Math.min(sm(t, dayT, dayT + 0.8), 1 - sm(t, dayT + 2.7 + (day === 30 ? 1 : 0), dayT + 3.5 + (day === 30 ? 1 : 0))) : 0;
+  const stand = sm(t, 13.2, 15);
+  return (<g>
+    <defs><Grad id="d1a" a={mix(hx('#0b0f24'), hx('#f0a070'), dawn * dawn)} b={mix(hx('#1a1830'), hx('#ffd9a8'), dawn)} /><Grad id="d1r" a={hx('#14132a')} b={hx('#06050e')} /><Glow id="d1s" c={hx('#ffd08a')} a={0.95} /></defs>
+    <rect width={W} height={H} fill="url(#d1a)" />
+    {/* ---- bedroom ---- */}
+    <g opacity={p1}>
+      <rect width={W} height={H} fill="url(#d1r)" />
+      <rect x={640} y={420} width={300} height={420} fill="#101a3a" stroke="#2a3460" strokeWidth={10} /><line x1={790} y1={420} x2={790} y2={840} stroke="#2a3460" strokeWidth={6} />
+      <Bldgs off={0} y={840} c="#0a0e22" seed={4} n={4} win={0.9} />
+      <rect y={1480} width={W} height={440} fill="#0a0814" />
+      {!stand && <g><NullF x={320} y={1340} s={1.4} f={f} p={{sit: 1, lean: 8 - sm(t, 4, 6) * 10, head: 6, breath: 0.6, lookX: -2}} talk={tk('D1', t, 'NULL')} /></g>}
+      {stand > 0 && <NullF x={320 + stand * 120} y={1490} s={1.4} f={f} p={{lean: 4, breath: 0.6, lookX: 2}} talk={tk('D1', t, 'NULL')} />}
+      <rect x={60} y={1290} width={540} height={200} rx={14} fill="#26305a" /><rect x={60} y={1250} width={140} height={240} rx={10} fill="#323d70" /><rect x={90} y={1300} width={330} height={36} rx={18} fill="#3b4780" opacity={0.7} />
+      <rect x={640} y={1360} width={260} height={120} fill="#1a1a34" /><rect x={660} y={1270} width={220} height={92} rx={10} fill="#0e0c18" stroke="#2a2848" strokeWidth={5} />
+      <text x={770} y={1342} textAnchor="middle" fontFamily="Plex Mono" fontWeight={700} fontSize={64} fill="#ff4a4a" opacity={0.6 + 0.3 * (alarm ? 0.5 + 0.5 * Math.sin(t * 6) : 0.4)}>5:00</text>
+      {alarm ? [1, 2, 3].map((n) => <circle key={n} cx={770} cy={1316} r={70 + n * 36 + ((t * 40) % 36)} fill="none" stroke="#ff6a5a" strokeWidth={4} opacity={0.35 / n} />) : null}
+      <VoidF x={t < 13 ? 760 : 760 + (t - 13) * 40} y={1000 + Math.sin(t * 1.3) * 18} s={vs} f={f} seed={6} p={{rx: 62, ry: 58}} op={1 - stand * 0.0} talk={tk('D1', t, 'VOID')} />
+    </g>
+    {/* ---- street at dawn ---- */}
+    <g opacity={p2}>
+      <ellipse cx={780} cy={1050 - dawn * 120} rx={520} ry={520} fill="url(#d1s)" opacity={0.15 + 0.6 * dawn} />
+      <Bldgs off={t * 50} y={1260} c={rgb(mix(hx('#12142c'), hx('#3a2e48'), dawn))} seed={11} n={9} win={1 - dawn} />
+      <Bldgs off={t * 110} y={1400} c={rgb(mix(hx('#0a0b1c'), hx('#241c30'), dawn))} seed={3} n={8} />
+      <rect y={1480} width={W} height={440} fill={rgb(mix(hx('#080810'), hx('#2a2030'), dawn))} />
+      {Array.from({length: 8}, (_, i) => <rect key={i} x={((i * 220 - t * 300) % 1760 + 1760) % 1760 - 200} y={1700} width={120} height={10} fill="#ffffff" opacity={0.12} />)}
+      {day ? <Txt x={540} y={320} s={120} a={dayA} ls={8} c="#ffd0b0">{`DAY ${day}`}</Txt> : null}
+      <NullF x={330} y={1480} s={1.5} f={f} tint={[1, 1, 1.1]} p={{walk: t * 7.2, walkAmp: 1, lean: 6, bob: Math.sin(t * 14) * 4, lookX: 1}} talk={tk('D1', t, 'NULL')} />
+      <VoidF x={lerp(760, 640, sm(t, 18, 38))} y={1470 - 40 - Math.sin(t * 1.6) * 16} s={vs} f={f} seed={6} p={{rx: 62, ry: 58}} talk={tk('D1', t, 'VOID')} />
+    </g>
+    {/* ---- sunrise ---- */}
+    <g opacity={p3}>
+      <ellipse cx={540} cy={1100 - sm(t, 40, 58) * 80} rx={700} ry={700} fill="url(#d1s)" opacity={0.7} />
+      <Ridge y={1300} c={rgb(hx('#3b2a42'))} amp={60} seed={2} f={0.003} /><Ridge y={1480} c="#1c1424" amp={40} seed={5} f={0.004} />
+      <g opacity={sm(t, 36, 41)}><NullF x={830} y={1300} s={0.42} f={f} tint={[1.3, 1.2, 1]} p={{back: 1, breath: 0.4}} /><ellipse cx={830} cy={1230} rx={80} ry={110} fill="url(#d1s)" opacity={0.7} /></g>
+      <NullF x={400} y={1480} s={1.55} f={f} tint={[1.15, 1.05, 1]} p={{back: 1, breath: 0.6, lookX: 2}} talk={0} />
+      <VoidF x={600 + Math.sin(t * 0.8) * 6} y={1450 - Math.sin(t * 1.5) * 10} s={0.55} f={f} seed={6} p={{rx: 62, ry: 58}} talk={tk('D1', t, 'VOID')} />
+      <Dust t={t} n={40} c="#ffe2b8" k={0.7} />
+    </g>
+  </g>); };
 const labelX = (t: number) => 70 - 25 * sm(t, 14.5, 17);
-const SCENES: Record<string, any> = {A1, A2, A3, B1, B2, B3, C1, C2, C3};
+const SCENES: Record<string, any> = {A1, A2, A3, B1, B2, B3, C1, C2, C3, D1};
 export const ViralShort: React.FC<{id: string; cover?: boolean; at?: number}> = ({id, cover, at = 0}) => {
   const fr = useCurrentFrame() + at; const t = fr / VFPS; const S = SCENES[id]; const info = VIDS[id]; const dur = info.dur;
   const fadeIn = 1; const fadeOut = id[0] === 'A' ? 1 : 1 - sm(t, dur - 0.7, dur);

@@ -37,43 +37,43 @@
   },
   {
    "t": 1.4,
-   "e": 3.61,
+   "e": 3.49,
    "text": "There's a version of you who said yes.",
    "who": "NULL"
   },
   {
-   "t": 4.31,
-   "e": 9.55,
+   "t": 4.19,
+   "e": 9.43,
    "text": "Moved cities. Stayed. Left. Called back.",
    "who": "NULL"
   },
   {
-   "t": 10.35,
-   "e": 12.5,
+   "t": 10.23,
+   "e": 12.43,
    "text": "You think about them on quiet nights.",
    "who": "NULL"
   },
   {
-   "t": 13.3,
-   "e": 16.8,
+   "t": 13.23,
+   "e": 16.71,
    "text": "They aren't ghosts. They're maps of what you wanted.",
    "who": "NULL"
   },
   {
-   "t": 17.4,
-   "e": 19.96,
+   "t": 17.31,
+   "e": 19.92,
    "text": "And every one of them points the same way.",
    "who": "NULL"
   },
   {
-   "t": 20.66,
-   "e": 21.11,
+   "t": 20.62,
+   "e": 21.16,
    "text": "Forward.",
    "who": "NULL"
   },
   {
-   "t": 21.61,
-   "e": 24.42,
+   "t": 21.66,
+   "e": 24.3,
    "text": "Toward whoever you're still allowed to become.",
    "who": "NULL"
   }
@@ -89,43 +89,43 @@
   },
   {
    "t": 1.1,
-   "e": 3.67,
+   "e": 3.62,
    "text": "Nobody tells you when it's the last time.",
    "who": "NULL"
   },
   {
-   "t": 4.47,
-   "e": 6.43,
+   "t": 4.42,
+   "e": 6.37,
    "text": "The last time you were carried.",
    "who": "NULL"
   },
   {
-   "t": 7.13,
-   "e": 9.75,
+   "t": 7.07,
+   "e": 9.58,
    "text": "The last time you ran to the door.",
    "who": "NULL"
   },
   {
-   "t": 10.45,
-   "e": 13.62,
+   "t": 10.28,
+   "e": 13.52,
    "text": "The last time someone called you by that name.",
    "who": "NULL"
   },
   {
-   "t": 14.52,
-   "e": 18.34,
+   "t": 14.42,
+   "e": 17.95,
    "text": "It was an ordinary Tuesday. It always is.",
    "who": "NULL"
   },
   {
-   "t": 19.14,
-   "e": 21.27,
+   "t": 18.75,
+   "e": 20.76,
    "text": "So if tonight someone is still here,",
    "who": "NULL"
   },
   {
-   "t": 21.87,
-   "e": 26.97,
+   "t": 21.36,
+   "e": 25.5,
    "text": "Be there. It might be the last time.",
    "who": "NULL"
   }
@@ -141,37 +141,37 @@
   },
   {
    "t": 1.1,
-   "e": 3.63,
+   "e": 3.55,
    "text": "You've had thousands of thoughts today.",
    "who": "NULL"
   },
   {
-   "t": 4.43,
-   "e": 9.58,
+   "t": 4.35,
+   "e": 9.31,
    "text": "Some cruel. Some loud. Some about things that never happened.",
    "who": "NULL"
   },
   {
-   "t": 10.38,
-   "e": 11.9,
+   "t": 10.11,
+   "e": 11.59,
    "text": "But notice: you heard them.",
    "who": "NULL"
   },
   {
-   "t": 12.6,
-   "e": 14.41,
+   "t": 12.29,
+   "e": 14.19,
    "text": "Something in you was listening.",
    "who": "NULL"
   },
   {
-   "t": 15.01,
-   "e": 18.46,
+   "t": 14.79,
+   "e": 18.23,
    "text": "Something quiet. Something that didn't flinch.",
    "who": "NULL"
   },
   {
-   "t": 19.26,
-   "e": 22.02,
+   "t": 19.03,
+   "e": 21.8,
    "text": "Thoughts are weather. You are the sky.",
    "who": "NULL"
   }
@@ -187,42 +187,42 @@
   },
   {
    "t": 0.8,
-   "e": 2.18,
+   "e": 2.06,
    "text": "Here's a paradox.",
    "who": "VOID",
    "spk": "VOID"
   },
   {
    "t": 3.0,
-   "e": 4.87,
+   "e": 4.88,
    "text": "I remember her perfectly.",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 6.0,
-   "e": 8.5,
+   "e": 8.52,
    "text": "Every time you remember, you rewrite.",
    "who": "VOID",
    "spk": "VOID"
   },
   {
    "t": 10.4,
-   "e": 11.72,
+   "e": 11.73,
    "text": "Then it's getting clearer.",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 13.2,
-   "e": 14.82,
+   "e": 15.08,
    "text": "Clearer. Not truer.",
    "who": "VOID",
    "spk": "VOID"
   },
   {
    "t": 24.0,
-   "e": 25.54,
+   "e": 25.38,
    "text": "I never wore a scarf.",
    "who": "EVA",
    "spk": "EVA"
@@ -236,7 +236,7 @@
   },
   {
    "t": 29.4,
-   "e": 30.7,
+   "e": 30.52,
    "text": "That's how you know.",
    "who": "VOID",
    "spk": "VOID"
@@ -260,56 +260,56 @@
   },
   {
    "t": 0.7,
-   "e": 2.59,
+   "e": 2.49,
    "text": "I'll be happy when I catch it.",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 5.2,
-   "e": 7.02,
+   "e": 6.86,
    "text": "How long have you been running?",
    "who": "VOID",
    "spk": "VOID"
   },
   {
    "t": 8.6,
-   "e": 9.98,
+   "e": 9.91,
    "text": "Since I can remember.",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 11.0,
-   "e": 12.25,
+   "e": 12.34,
    "text": "And does it get closer?",
    "who": "VOID",
    "spk": "VOID"
   },
   {
    "t": 13.8,
-   "e": 16.03,
+   "e": 15.95,
    "text": "No. It never does.",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 16.6,
-   "e": 19.94,
+   "e": 19.81,
    "text": "Then try something stupid. Stop.",
    "who": "VOID",
    "spk": "VOID"
   },
   {
    "t": 27.2,
-   "e": 28.69,
+   "e": 28.77,
    "text": "It was never ahead of me.",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 30.0,
-   "e": 33.7,
+   "e": 33.71,
    "text": "It was behind you, waiting for you to slow down.",
    "who": "VOID",
    "spk": "VOID"
@@ -333,56 +333,56 @@
   },
   {
    "t": 0.8,
-   "e": 3.77,
+   "e": 3.36,
    "text": "A door. In the middle of nowhere.",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 4.0,
-   "e": 5.9,
+   "e": 6.09,
    "text": "It leads to the life you didn't choose.",
    "who": "VOID",
    "spk": "VOID"
   },
   {
    "t": 8.0,
-   "e": 9.0,
+   "e": 8.97,
    "text": "Can I go in?",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 10.0,
-   "e": 12.1,
+   "e": 12.09,
    "text": "You can look. Looking is free.",
    "who": "VOID",
    "spk": "VOID"
   },
   {
    "t": 16.0,
-   "e": 19.1,
+   "e": 19.18,
    "text": "I watch your life through a door, too.",
    "who": "NULL",
    "spk": "OTHER"
   },
   {
    "t": 19.6,
-   "e": 20.33,
+   "e": 20.53,
    "text": "You do?",
    "who": "NULL",
    "spk": "NULL"
   },
   {
    "t": 21.6,
-   "e": 23.13,
+   "e": 22.91,
    "text": "Yours looks quieter.",
    "who": "NULL",
    "spk": "OTHER"
   },
   {
    "t": 26.0,
-   "e": 31.55,
+   "e": 30.39,
    "text": "Funny. Everyone's door is someone else's window.",
    "who": "VOID",
    "spk": "VOID"
@@ -391,6 +391,128 @@
    "t": 35.2,
    "e": 39.2,
    "text": "Somewhere, you are the life\nsomeone else didn't choose.",
+   "card": true,
+   "who": "NULL"
+  }
+ ],
+ "D1": [
+  {
+   "t": 0.1,
+   "e": 1.6,
+   "text": "THE VOICE AT 5 A.M.",
+   "card": true,
+   "hook": true,
+   "who": "NULL"
+  },
+  {
+   "t": 1.8,
+   "e": 5.14,
+   "text": "Five a.m. Nobody's watching. Sleep.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 5.6,
+   "e": 7.28,
+   "text": "I said I'd get up.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 8.0,
+   "e": 9.28,
+   "text": "You said that yesterday.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 10.4,
+   "e": 11.01,
+   "text": "I know.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 11.6,
+   "e": 12.86,
+   "text": "So why start now?",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 13.6,
+   "e": 15.68,
+   "text": "Because I'm tired of saying it.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 17.0,
+   "e": 21.02,
+   "text": "Day one, he got up and hated every second.",
+   "who": "NULL",
+   "spk": "NAR"
+  },
+  {
+   "t": 21.5,
+   "e": 25.26,
+   "text": "Day nine, the voice was louder than the alarm.",
+   "who": "NULL",
+   "spk": "NAR"
+  },
+  {
+   "t": 25.8,
+   "e": 28.43,
+   "text": "Day twenty, it was only a whisper.",
+   "who": "NULL",
+   "spk": "NAR"
+  },
+  {
+   "t": 29.4,
+   "e": 31.3,
+   "text": "Fine. I'll walk with you.",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 32.0,
+   "e": 34.19,
+   "text": "Discipline isn't punishment.",
+   "who": "NULL",
+   "spk": "NAR"
+  },
+  {
+   "t": 35.0,
+   "e": 37.9,
+   "text": "It's a promise to someone you haven't met yet.",
+   "who": "NULL",
+   "spk": "NAR"
+  },
+  {
+   "t": 40.0,
+   "e": 40.51,
+   "text": "Who is that?",
+   "who": "VOID",
+   "spk": "VOID"
+  },
+  {
+   "t": 42.2,
+   "e": 42.63,
+   "text": "Him.",
+   "who": "NULL",
+   "spk": "NULL"
+  },
+  {
+   "t": 45.0,
+   "e": 49.48,
+   "text": "The voice never leaves. It just gets smaller than the road.",
+   "who": "NULL",
+   "spk": "NAR"
+  },
+  {
+   "t": 51.6,
+   "e": 59.0,
+   "text": "Do it tired.\nDo it anyway.\nDo it kind.",
    "card": true,
    "who": "NULL"
   }
