@@ -20,7 +20,7 @@ export function PlacardInsert({frame, start, title, chose, cost, flapT = [1.0, 1
     <rect x={380} y={180} width={1160} height={720} rx={14} fill="url(#brs)" stroke="#4a3d1f" strokeWidth={6} />
     <rect x={410} y={210} width={1100} height={660} rx={8} fill="none" stroke="rgba(60,44,16,0.6)" strokeWidth={3} />
     {[[430, 230], [1490, 230], [430, 850], [1490, 850]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={9} fill="#4a3d1f" />)}
-    <text x={W / 2} y={340} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={Math.min(86, 1000 / Math.max(8, title.length) * 1.9)} letterSpacing={title.length > 14 ? 8 : 14} fill="#2b2210">{title}</text>
+    <text x={W / 2} y={340} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={Math.max(34, Math.min(86, ((1000 / Math.max(1, title.length)) - (title.length > 14 ? 8 : 14)) / 0.78))} letterSpacing={title.length > 14 ? 8 : 14} fill="#2b2210">{title}</text>
     <text x={W / 2} y={420} textAnchor="middle" fontFamily="Inter" fontWeight={700} fontSize={fit(chose.length, 4, 36, 1020)} letterSpacing={4} fill="#3d321a">{chose}</text>
     <line x1={560} y1={470} x2={1360} y2={470} stroke="#4a3d1f" strokeWidth={3} />
     {/* cost cavity */}
