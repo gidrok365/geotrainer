@@ -5,6 +5,8 @@ import {TL} from './lib/stage';
 import {LobbyTest} from './scenes/LobbyTest';
 import {VClip, Hook, hookFrames, Trailer, trailerFrames} from './launch/Clip';
 import {VCLIPS, HOOKS} from './launch/plan';
+import {KitView} from './brandkit/View';
+import {ASSETS} from './brandkit/Kit';
 import {Thumb, Poster, Quote, Avatar, Banner, CharIntro} from './launch/Brand';
 export const Root: React.FC = () => (<>
   <Composition id="Episode" component={Episode} durationInFrames={TL.total} fps={24} width={1920} height={1080} />
@@ -19,5 +21,6 @@ export const Root: React.FC = () => (<>
   {[0, 1, 2, 3, 4].map((n) => <Composition key={'qu' + n} id={'Quote' + (n + 1)} component={Quote as any} defaultProps={{n}} durationInFrames={1} fps={24} width={1080} height={1350} />)}
   {['null', 'eva', 'series'].map((w) => <Composition key={'av' + w} id={'Avatar-' + w} component={Avatar as any} defaultProps={{who: w}} durationInFrames={1} fps={24} width={1080} height={1080} />)}
   <Composition id="Banner-youtube" component={Banner as any} defaultProps={{kind: 'yt'}} durationInFrames={1} fps={24} width={2560} height={1440} />
+  {ASSETS.map((a) => <Composition key={a.id} id={a.id} component={KitView as any} defaultProps={{id: a.id, guides: false}} durationInFrames={1} fps={24} width={a.w} height={a.h} />)}
   <Composition id="Banner-facebook" component={Banner as any} defaultProps={{kind: 'fb'}} durationInFrames={1} fps={24} width={1640} height={624} />
 </>);
