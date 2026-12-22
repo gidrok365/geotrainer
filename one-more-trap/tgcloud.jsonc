@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  "static": {
+    "source": "dist",
+    "immutable": ["/assets/*"]
+  },
+  "schedules": {
+    "nightly": { "task": "nightly", "cron": "20 3 * * *" }
+  }
+}

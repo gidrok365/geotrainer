@@ -1,0 +1,29 @@
+{
+  "name": "one-more-trap",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram Mini App: survive a tower of traps, add one more, pass it on.",
+  "scripts": {
+    "dev": "node dev/server.mjs",
+    "typecheck": "tsc -p .",
+    "build": "tsc -p . && vite build",
+    "test": "node --import ./dev/register.mjs --test tests/*.test.mjs",
+    "test:e2e": "npm run build && node tests/e2e.mjs",
+    "assets": "node promo/render.mjs",
+    "check": "npm run typecheck && npm test && npm run test:e2e",
+    "push": "npm run build && tgcloud push",
+    "migrate": "tgcloud migrate"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@fontsource-variable/golos-text": "^5.3.1",
+    "@fontsource/dela-gothic-one": "^5.3.1",
+    "@tgcloud/cli": "^0.3.0",
+    "@types/telegram-web-app": "^10.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
