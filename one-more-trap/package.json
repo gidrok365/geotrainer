@@ -10,6 +10,7 @@
     "build": "tsc -p . && vite build",
     "test": "node --import ./dev/register.mjs --test tests/*.test.mjs",
     "test:e2e": "npm run build && node tests/e2e.mjs",
+    "demo": "node dev/demo/build.mjs",
     "assets": "node promo/render.mjs",
     "check": "npm run typecheck && npm test && npm run test:e2e",
     "push": "npm run build && tgcloud push",
@@ -23,6 +24,7 @@
     "@fontsource/dela-gothic-one": "^5.3.1",
     "@tgcloud/cli": "^0.3.0",
     "@types/telegram-web-app": "^10.1.0",
+    "sql.js": "^1.13.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.5"
   }

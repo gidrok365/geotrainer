@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>One More Trap</title>
+<meta name="claude:search" content="A one-tap platform game, playable preview. A small runner crosses a five-floor cutaway house full of traps; survive, add one trap of your own, prove the house can still be survived and pass it to a friend. Also has a daily endless fall. Colourful cartoon look with thick outlines, similar in spirit to Level Devil and Ultimate Chicken Horse.">
+<style>
+:root { --tg-safe-area-inset-top: env(safe-area-inset-top, 0px); --tg-safe-area-inset-bottom: env(safe-area-inset-bottom, 0px); }
+.demo { position: fixed; z-index: 60; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 12px); max-width: 480px; margin: auto; padding: 18px; display: grid; gap: 10px; background: var(--paper); color: var(--text); border: 3px solid var(--line); border-radius: 20px; font-weight: 600; }
+.demo p { margin: 0 0 4px; }
+</style>
+</head>
+<body>
+<canvas id="stage" aria-label="One More Trap"></canvas>
+<header id="hud"></header>
+<div id="rooms"></div>
+<section id="tray" aria-live="polite"></section>
+<div id="over" hidden></div>
+<div id="toast" role="status"></div>
+<script type="module" src="./demo.js"></script>
+</body>
+</html>
