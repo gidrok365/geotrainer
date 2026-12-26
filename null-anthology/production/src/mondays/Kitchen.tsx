@@ -2,6 +2,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Fonts} from '../Fonts';
+import {Bare} from './bare';
 import {Room, Salesman, Void, Coat, Tube, Hand} from './Toon';
 import {StickHead, M, mixP, spring} from './Stick';
 import D from './kitchen.json';
@@ -60,7 +61,8 @@ export const KitchenScene: React.FC = () => {
   let cam = CAM[0]; CAM.forEach((c) => { if (t >= c[0]) cam = c; });
   const z = cam[3] * (1 + (t - cam[0]) * 0.012);
   const cx = Math.max(960 / z, Math.min(1920 - 960 / z, cam[1])), cy = Math.max(540 / z, Math.min(1080 - 540 / z, cam[2]));
-  const cur = C.find((c) => t >= c.a - 0.05 && t <= c.b + 0.3);
+  const bare = React.useContext(Bare);
+  const cur = bare ? undefined : C.find((c) => t >= c.a - 0.05 && t <= c.b + 0.3);
   const col: any = {NULL: '#ffd25e', SALESMAN: '#7be08a', VOID: '#c6a6ff'};
   const card = t > mid + 1.45 && t < C[11].a - 0.1 ? spring(t - mid - 1.45) : 0;
   return (<AbsoluteFill style={{background: K}}><Fonts />

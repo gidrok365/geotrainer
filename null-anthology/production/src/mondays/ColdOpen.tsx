@@ -2,6 +2,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Fonts} from '../Fonts';
+import {Bare} from './bare';
 import {Coat, Tube, Hand} from './Toon';
 import {StickHead, M, mixP, spring} from './Stick';
 import D from './cold.json';
@@ -109,7 +110,8 @@ export const ColdOpenScene: React.FC = () => {
   const z = cam[3] * (1 + (t - cam[0]) * 0.012);
   const cx = Math.max(960 / z, Math.min(1920 - 960 / z, cam[1])), cy = Math.max(540 / z, Math.min(1080 - 540 / z, cam[2]));
   const froze = real >= D.freeze, card = froze ? spring(real - D.freeze - 0.45) : 0;
-  const cur = froze ? null : C.find((c) => t >= c.a - 0.05 && t <= c.b + 0.3);
+  const bare = React.useContext(Bare);
+  const cur = froze || bare ? null : C.find((c) => t >= c.a - 0.05 && t <= c.b + 0.3);
   const col: any = {NULL: '#ffd25e', EVA: '#ffb27a', LAWYER: '#9fd0ff'};
   const hype = t < C[0].a - 0.2 ? 1 : 0.18;
   return (<AbsoluteFill style={{background: K}}><Fonts />

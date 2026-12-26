@@ -15,6 +15,7 @@ import {KitchenScene, KITCHEN_FRAMES} from './mondays/Kitchen';
 import {ColdOpenScene, COLD_FRAMES} from './mondays/ColdOpen';
 import {ActsScene, ACTS_FRAMES} from './mondays/Acts';
 import {RewindScene, REWIND_FRAMES} from './mondays/Rewind';
+import {Short, shortFrames, MondayThumb} from './mondays/Shorts';
 import {KitView} from './brandkit/View';
 import {ASSETS} from './brandkit/Kit';
 import {Thumb, Poster, Quote, Avatar, Banner, CharIntro} from './launch/Brand';
@@ -47,4 +48,6 @@ export const Root: React.FC = () => (<>
   <Composition id="Mondays-cold" component={ColdOpenScene} durationInFrames={COLD_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="Mondays-rewind" component={RewindScene} durationInFrames={REWIND_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="Mondays-acts" component={ActsScene} durationInFrames={ACTS_FRAMES} fps={30} width={1920} height={1080} />
+  {['deal', 'tuesday', 'goose'].map((k) => <Composition key={'sh' + k} id={'Short-' + k} component={Short as any} defaultProps={{id: k}} durationInFrames={shortFrames(k)} fps={30} width={1080} height={1920} />)}
+  <Composition id="Mondays-thumb" component={MondayThumb} durationInFrames={1} fps={30} width={1280} height={720} />
 </>);

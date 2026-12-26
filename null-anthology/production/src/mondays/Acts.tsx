@@ -2,6 +2,7 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Fonts} from '../Fonts';
+import {Bare} from './bare';
 import {Room, Salesman, Void, Coat, Tube, Hand} from './Toon';
 import {StickHead, M, mixP, spring} from './Stick';
 import {Square, Crowd, Null, Eva, Goose} from './ColdOpen';
@@ -199,7 +200,8 @@ export const ActsScene: React.FC = () => {
   const z = zz * (1 + (t - from) * 0.012);
   const cx = Math.max(960 / z, Math.min(1920 - 960 / z, x)), cy = Math.max(540 / z, Math.min(1080 - 540 / z, y));
   const c: C = {t, f, id: sc.id, e, talk, mood: {p, m: em, a: ea, k: ek}, shot};
-  const cur: any = D.cues.find((q) => now >= q.a - 0.05 && now <= q.b + 0.25);
+  const bare = React.useContext(Bare);
+  const cur: any = bare ? null : D.cues.find((q) => now >= q.a - 0.05 && now <= q.b + 0.25);
   const card = sc.cards.find(([s, d]: any) => t >= s && t < s + d);
   const black = shot === 'black' ? sm(t, e('end'), e('end') + 0.25) : 0;
   const lines = cur ? wrap(cur.text) : [];

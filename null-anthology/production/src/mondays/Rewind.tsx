@@ -1,14 +1,15 @@
 // "MONDAYS" — the jump back: the cold open rewinds while the hours count down
 import React from 'react';
-import {AbsoluteFill, Freeze, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {Fonts} from '../Fonts';
 import {ColdOpenScene, COLD_FRAMES} from './ColdOpen';
 import D from './cold.json';
+import {AtFrame} from './AtFrame';
 
 const K = '#1a1226', F = 30;
 export const REWIND_FRAMES = Math.round(3.6 * F);
 const cl = (v: number) => Math.max(0, Math.min(1, v));
-const Shot = ({frame}: {frame: number}) => (<Freeze frame={Math.max(0, Math.min(COLD_FRAMES - 1, Math.round(frame)))}><ColdOpenScene /></Freeze>);
+const Shot = ({frame}: {frame: number}) => (<AtFrame frame={Math.max(0, Math.min(COLD_FRAMES - 1, Math.round(frame)))}><ColdOpenScene /></AtFrame>);
 
 export const RewindScene: React.FC = () => {
   const f = useCurrentFrame(), t = f / F, u = cl(t / 3.0);
