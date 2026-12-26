@@ -13,3 +13,6 @@
 - `src/launch/` — `plan.json` (clip shot ranges) + `Clip.tsx` (vertical clips, hooks, trailer) + `Brand.tsx` (posters, thumbs, quotes, avatars, banners, intros).
 
 Composition IDs must use hyphens, not underscores. Rendered media are gitignored (`../output/`).
+
+## Episode 105 "Null and Void"
+`python3 tools/nv.py` cuts the takes in `voices/el_nv/` (gitignored) by `tools/nv_words.json` and writes `src/nullvoid/nv.json` (timing, single source of truth), `out/nv/nv.wav` and `out/nv/nv.en.srt`. `node tools/nv_stills.mjs all` renders one still per shot as contact sheets. Render the composition `NullVoid-episode` muted, then mux it with `nv.wav`.
