@@ -7,3 +7,4 @@ audio/sfx/
 audio/*.wav
 audio/mix_full_raw.wav
 out/
+voices/el_mondays/
