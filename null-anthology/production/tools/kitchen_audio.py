@@ -14,8 +14,12 @@ L = [('NULL', "In two minutes, it's Monday.", 1.0), ('NULL', "I'd rather be hit 
 cues = []; clips = []; t = 0
 for i, (spk, text, gap) in enumerate(L):
     ls, fx = FX[spk]
-    with wave.open('out/mondays/k_r.wav', 'wb') as w: V.synthesize_wav(text, w, SynthesisConfig(length_scale=ls))
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', 'out/mondays/k_r.wav', '-ac', '1', '-ar', str(SR), '-af', 'aresample=22050,' + fx + f',aresample={SR},silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-48dB,areverse', 'out/mondays/k.wav'], check=True)
+    el = f'voices/el_mondays/{i:02d}.mp3'  # ElevenLabs takes (flow ZCMtAoD1lXQgaotqZlo8); Piper is the fallback
+    if os.path.exists(el):
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', el, '-ac', '1', '-ar', str(SR), '-af', 'silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-48dB,areverse', 'out/mondays/k.wav'], check=True)
+    else:
+        with wave.open('out/mondays/k_r.wav', 'wb') as w: V.synthesize_wav(text, w, SynthesisConfig(length_scale=ls))
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', 'out/mondays/k_r.wav', '-ac', '1', '-ar', str(SR), '-af', 'aresample=22050,' + fx + f',aresample={SR},silenceremove=start_periods=1:start_threshold=-48dB,areverse,silenceremove=start_periods=1:start_threshold=-48dB,areverse', 'out/mondays/k.wav'], check=True)
     with wave.open('out/mondays/k.wav') as w: x = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
     x = x / np.abs(x).max() * 0.8; t += gap; cues.append(dict(spk=spk, text=text, a=round(t, 2), b=round(t + len(x) / SR, 2))); clips.append((x, t)); t += len(x) / SR
 dur = round(t + 1.8, 2); N = int(dur * SR); mix = np.zeros(N); env = {k: np.zeros(int(dur * FPS)) for k in FX}; h = SR // FPS
