@@ -7,7 +7,7 @@ import D from './stick.json';
 
 const K = '#1a1226';
 type P = {ang: number; len: number; bend: number; s: number; y: number; dot: number; jag: number};
-const M: Record<string, P> = {
+export const M: Record<string, P> = {
   neutral: {ang: -60, len: 320, bend: 0, s: 0, y: 0, dot: 0, jag: 0},
   sleepy: {ang: 0, len: 180, bend: 16, s: 0, y: 42, dot: 0, jag: 0},
   shock: {ang: -90, len: 130, bend: 0, s: 0, y: -26, dot: 1, jag: 0},
@@ -16,12 +16,12 @@ const M: Record<string, P> = {
   angry: {ang: -10, len: 210, bend: -20, s: 0, y: 8, dot: 0, jag: 26},
   sad: {ang: 0, len: 170, bend: -48, s: 0, y: 46, dot: 0, jag: 0},
 };
-const mixP = (a: P, b: P, t: number): P => Object.fromEntries(Object.keys(a).map((k) => [k, (a as any)[k] + ((b as any)[k] - (a as any)[k]) * t])) as any;
-const spring = (t: number) => t <= 0 ? 0 : 1 - Math.exp(-t * 11) * Math.cos(t * 17);
+export const mixP = (a: P, b: P, t: number): P => Object.fromEntries(Object.keys(a).map((k) => [k, (a as any)[k] + ((b as any)[k] - (a as any)[k]) * t])) as any;
+export const spring = (t: number) => t <= 0 ? 0 : 1 - Math.exp(-t * 11) * Math.cos(t * 17);
 const path = (p: P, talk: number, frame: number) => {
   const a = p.ang * Math.PI / 180, ux = Math.cos(a), uy = Math.sin(a), nx = -uy, ny = ux;
   return 'M ' + Array.from({length: 61}, (_, i) => { const u = i / 60, q = (u - 0.5) * p.len; const env = Math.sin(u * Math.PI);
-    const d = p.bend * env + p.s * Math.sin(u * Math.PI * 2) + p.jag * env * (Math.floor(u * 8) % 2 ? 1 : -1) + talk * 46 * env * Math.sin(u * Math.PI * 7 - frame * 1.5);
+    const d = p.bend * env + p.s * Math.sin(u * Math.PI * 2) + p.jag * env * (Math.floor(u * 8) % 2 ? 1 : -1) + talk * (46 - 30 * p.dot) * env * Math.sin(u * Math.PI * 7 - frame * 1.5);
     return `${(ux * q + nx * d).toFixed(1)} ${(p.y + uy * q + ny * d).toFixed(1)}`; }).join(' L ');
 };
 

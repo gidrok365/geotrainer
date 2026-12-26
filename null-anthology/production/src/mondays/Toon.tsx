@@ -7,11 +7,11 @@ import {rnd} from '../lib/math';
 const K = '#1a1226';
 const O = {stroke: K, strokeWidth: 6, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
 const T = {...O, strokeWidth: 3.5};
-const Tube = ({d, w, c, shade}: any) => (<g fill="none" strokeLinecap="round" strokeLinejoin="round">
+export const Tube = ({d, w, c, shade}: any) => (<g fill="none" strokeLinecap="round" strokeLinejoin="round">
   <path d={d} stroke={K} strokeWidth={w + 12} /><path d={d} stroke={c} strokeWidth={w} />
   {shade && <path d={d} stroke={shade} strokeWidth={w * 0.34} transform={`translate(0,${w * 0.24})`} />}</g>);
 // four-finger hand, pointing along +x
-const Hand = ({x, y, r = 0, s = 1, c = '#f2f4fb', flip = 1}: any) => (<g transform={`translate(${x},${y}) rotate(${r}) scale(${s},${s * flip})`}>
+export const Hand = ({x, y, r = 0, s = 1, c = '#f2f4fb', flip = 1}: any) => (<g transform={`translate(${x},${y}) rotate(${r}) scale(${s},${s * flip})`}>
   <path d="M -14 -22 C 8 -30 22 -28 28 -20 L 52 -26 C 66 -28 68 -10 54 -8 L 34 -5 L 60 -1 C 73 1 70 18 57 17 L 32 14 L 49 22 C 60 28 52 41 40 36 L 14 25 C 2 30 -10 26 -16 20 Z" fill={c} {...O} strokeWidth={5} />
   <path d="M 2 -24 C 6 -40 26 -46 30 -36 C 32 -28 22 -24 16 -18" fill={c} {...O} strokeWidth={5} />
   <rect x={-28} y={-24} width={18} height={48} rx={6} fill="#cfd5e6" {...O} strokeWidth={5} /></g>);
@@ -51,7 +51,7 @@ export const Coat = ({c, s, h}: any) => (<g>
   {[-50, 10, 70].map((y) => <circle key={y} cx={24} cy={y} r={10} fill="#d9b14a" {...T} />)}
   <path d="M -106 60 L -44 66 M 58 66 L 114 58" fill="none" stroke={K} strokeWidth={5} strokeLinecap="round" /></g>);
 
-const Room = () => (<g>
+export const Room = ({day = 'SUNDAY', date = '31', min = 0, morning = 0}: any) => (<g>
   <rect width={1920} height={1080} fill="#4b3f6e" />
   {Array.from({length: 24}, (_, i) => <rect key={i} x={i * 84} width={34} height={760} fill="#544779" />)}
   {/* window */}
@@ -59,11 +59,12 @@ const Room = () => (<g>
   {Array.from({length: 26}, (_, i) => <circle key={i} cx={120 + rnd(i) * 370} cy={130 + rnd(i + 9) * 190} r={2 + rnd(i + 3) * 2} fill="#fff" />)}
   <circle cx={420} cy={200} r={50} fill="#fdf3c4" /><circle cx={402} cy={188} r={11} fill="#e6d99c" /><circle cx={436} cy={216} r={7} fill="#e6d99c" />
   {[[100, 330, 90], [190, 280, 74], [264, 350, 100], [364, 300, 70], [434, 360, 78]].map(([x, y, w], i) => <g key={i}><rect x={x} y={y} width={w} height={456 - y} fill="#0b1030" />{Array.from({length: 8}, (_, j) => rnd(i * 11 + j) > 0.45 ? <rect key={j} x={x + 12 + (j % 2) * 32} y={y + 14 + Math.floor(j / 2) * 30} width={16} height={18} fill="#ffd977" /> : null)}</g>)}
+  <rect x={101} y={115} width={410} height={340} fill="#8fd0ff" opacity={morning * 0.85} /><circle cx={200} cy={420 - morning * 230} r={46} fill="#ffd25e" opacity={morning} />
   <path d="M 306 110 V 460 M 96 285 H 516" stroke={K} strokeWidth={10} /><rect x={74} y={456} width={464} height={30} rx={6} fill="#8a6bab" {...O} />
   <path d="M 70 84 C 150 140 130 330 72 470 L 58 470 L 58 84 Z M 542 84 C 462 140 482 330 540 470 L 554 470 L 554 84 Z" fill="#c2475a" {...O} /><rect x={46} y={74} width={520} height={22} rx={10} fill="#d9b14a" {...O} />
   {/* clock + calendar */}
-  <g transform="translate(700,190)"><circle r={90} fill="#d9b14a" {...O} /><circle r={72} fill="#fbf7ea" {...T} />{Array.from({length: 12}, (_, i) => <line key={i} x1={0} y1={-64} x2={0} y2={-54} stroke={K} strokeWidth={5} transform={`rotate(${i * 30})`} />)}<line y2={-54} stroke={K} strokeWidth={8} strokeLinecap="round" /><line x2={-9} y2={-44} stroke="#d8323f" strokeWidth={10} strokeLinecap="round" /><circle r={8} fill={K} /></g>
-  <g transform="translate(1100,180) rotate(3)"><rect x={-80} y={-70} width={160} height={180} rx={8} fill="#fbf7ea" {...O} /><rect x={-80} y={-70} width={160} height={50} fill="#d8323f" {...O} /><text textAnchor="middle" y={-34} fontFamily="Inter" fontWeight={900} fontSize={30} fill="#fff">SUNDAY</text><text textAnchor="middle" y={76} fontFamily="Inter" fontWeight={900} fontSize={84} fill={K}>31</text></g>
+  <g transform="translate(700,190)"><circle r={90} fill="#d9b14a" {...O} /><circle r={72} fill="#fbf7ea" {...T} />{Array.from({length: 12}, (_, i) => <line key={i} x1={0} y1={-64} x2={0} y2={-54} stroke={K} strokeWidth={5} transform={`rotate(${i * 30})`} />)}<line y2={-54} stroke={K} strokeWidth={8} strokeLinecap="round" transform={`rotate(${min / 12})`} /><line y2={-46} stroke="#d8323f" strokeWidth={10} strokeLinecap="round" transform={`rotate(${min})`} /><circle r={8} fill={K} /></g>
+  <g transform="translate(1100,180) rotate(3)"><rect x={-80} y={-70} width={160} height={180} rx={8} fill="#fbf7ea" {...O} /><rect x={-80} y={-70} width={160} height={50} fill="#d8323f" {...O} /><text textAnchor="middle" y={-34} fontFamily="Inter" fontWeight={900} fontSize={30} fill="#fff">{day}</text><text textAnchor="middle" y={76} fontFamily="Inter" fontWeight={900} fontSize={84} fill={K}>{date}</text></g>
   {/* floor */}
   <rect y={760} width={1920} height={320} fill="#7a5468" />
   {Array.from({length: 4}, (_, r) => Array.from({length: 17}, (_, i) => (i + r) % 2 ? null : <path key={`${r}-${i}`} d={`M ${960 + (i - 8.5) * (130 + r * 34)} ${760 + r * 80} L ${960 + (i - 7.5) * (130 + r * 34)} ${760 + r * 80} L ${960 + (i - 7.5) * (164 + r * 34)} ${840 + r * 80} L ${960 + (i - 8.5) * (164 + r * 34)} ${840 + r * 80} Z`} fill="#92697c" />))}
@@ -87,7 +88,7 @@ const Fridge = () => (<g>
   <g transform="translate(1820,190) rotate(8)"><rect x={-44} y={-50} width={88} height={100} fill="#fff" {...T} /><text textAnchor="middle" y={-8} fontFamily="Caveat" fontSize={30} fill={K}>CALL</text><text textAnchor="middle" y={28} fontFamily="Caveat" fontSize={30} fill="#d8323f">MOM</text></g>
 </g>);
 
-const Salesman = () => (<g transform="translate(1500,610)">
+export const Salesman = ({talk = 0}: any) => (<g transform="translate(1500,610)">
   <Tube d="M -46 180 L -54 330" w={38} c="#2d2440" /><Tube d="M 52 180 L 62 330" w={38} c="#2d2440" />
   <path d="M -96 312 h 70 q 14 34 -8 40 h -96 q -10 -30 34 -40 Z M 40 312 h 64 q 46 6 42 40 h -108 Z" fill="#171020" {...O} />
   <Coat c="#8a5a34" s="#6b4127" h="#a9774a" />
@@ -97,7 +98,7 @@ const Salesman = () => (<g transform="translate(1500,610)">
   <g transform="translate(-4,-304)">
     <circle r={106} fill="#1b1030" {...O} strokeWidth={8} />
     {[-40, 30].map((x) => <path key={x} d={`M ${x - 28} -6 Q ${x} -30 ${x + 28} -12 Q ${x} 8 ${x - 28} -6 Z`} fill="#ffe36b" />)}
-    <path d="M -64 40 Q -4 66 56 32 Q 30 86 -14 84 Q -50 78 -64 40 Z" fill="#fff" {...T} />{[-36, -10, 16, 38].map((x) => <path key={x} d={`M ${x} 52 l 3 28`} stroke={K} strokeWidth={3} />)}
+    <g transform={`translate(0,44) scale(1,${1 + talk * 0.75}) translate(0,-44)`}><path d="M -64 40 Q -4 66 56 32 Q 30 86 -14 84 Q -50 78 -64 40 Z" fill="#fff" {...T} />{[-36, -10, 16, 38].map((x) => <path key={x} d={`M ${x} 52 l 3 28`} stroke={K} strokeWidth={3} />)}</g>
     <g transform="translate(0,-74) rotate(-7)"><ellipse rx={168} ry={34} fill="#5d3522" {...O} strokeWidth={8} /><path d="M -96 -6 C -100 -166 -30 -150 0 -126 C 40 -160 104 -146 96 -6 Q 0 22 -96 -6 Z" fill="#74442c" {...O} strokeWidth={8} /><path d="M -97 -44 Q 0 -14 97 -46 L 96 -8 Q 0 22 -96 -8 Z" fill="#c9354a" {...T} /></g>
   </g>
   {/* arm with contract */}
@@ -106,19 +107,20 @@ const Salesman = () => (<g transform="translate(1500,610)">
   <Hand x={-300} y={-96} r={190} s={0.9} c="#cbb8e6" flip={-1} />
 </g>);
 
-const Cereal = () => (<g>
+export const Cereal = () => (<g>
   <path d="M -70 -104 L -20 -92 L -10 -112 L 14 -90 L 40 -108 L 70 -96 L 66 108 L -66 108 Z" fill="#ff9d3d" {...O} />
   <path d="M 40 -100 L 70 -96 L 66 108 L 40 108 Z" fill="#d9761f" />
   <text textAnchor="middle" y={-36} fontFamily="Inter" fontWeight={900} fontSize={34} fill="#fff" stroke={K} strokeWidth={6} paintOrder="stroke">VOID-O's</text>
   {[[-26, 20], [18, 34], [-6, 66]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={20} fill="none" stroke="#ffe36b" strokeWidth={11} />)}</g>);
-const Void = () => (<g transform="translate(300,830)">
+export const Void = ({chew = 1, look = 0}: any) => (<g transform="translate(300,830)">
   <ellipse cy={176} rx={180} ry={26} fill="#000" opacity={0.3} />
   <path d="M -160 20 C -176 -110 -70 -170 20 -156 C 130 -150 182 -60 164 40 C 160 90 186 130 150 164 C 120 188 104 150 76 170 C 40 196 0 168 -30 176 C -70 190 -96 164 -120 170 C -184 178 -150 100 -160 20 Z" fill="#171023" {...O} strokeWidth={8} />
   <path d="M -126 -54 C -100 -116 -46 -138 4 -136" fill="none" stroke="#6a54a8" strokeWidth={14} strokeLinecap="round" />
-  <ellipse cx={-48} cy={-48} rx={42} ry={50} fill="#fff" {...T} /><ellipse cx={52} cy={-56} rx={30} ry={36} fill="#fff" {...T} /><circle cx={-32} cy={-40} r={10} fill={K} /><circle cx={44} cy={-60} r={7} fill={K} />
+  <ellipse cx={-48} cy={-48} rx={42} ry={50} fill="#fff" {...T} /><ellipse cx={52} cy={-56} rx={30} ry={36} fill="#fff" {...T} /><circle cx={-32 + look} cy={-40} r={10} fill={K} /><circle cx={44 + look * 0.7} cy={-60} r={7} fill={K} />
+  <g transform={`translate(0,20) scale(1,${chew}) translate(0,-20)`}>
   <path d="M -84 28 Q 10 6 100 22 C 90 122 -60 132 -84 28 Z" fill="#6b1233" {...O} />
   <path d="M -78 30 l 20 30 l 18 -34 l 22 32 l 20 -34 l 22 32 l 22 -34 l 18 30 l 22 -28 Q 10 6 -78 30 Z" fill="#fff" {...T} />
-  <path d="M -30 96 C 0 70 46 74 60 94 C 36 116 -4 118 -30 96 Z" fill="#e8607a" />
+  <path d="M -30 96 C 0 70 46 74 60 94 C 36 116 -4 118 -30 96 Z" fill="#e8607a" /></g>
   <g transform="translate(152,6) rotate(38)"><Cereal /></g>
   <Tube d="M 120 90 Q 190 90 186 40" w={30} c="#171023" />
   {Array.from({length: 9}, (_, i) => <circle key={i} cx={-60 + rnd(i) * 220} cy={110 + rnd(i + 5) * 90} r={8} fill="none" stroke="#ffc94d" strokeWidth={6} />)}
