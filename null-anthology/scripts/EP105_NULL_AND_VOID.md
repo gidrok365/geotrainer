@@ -1,4 +1,4 @@
-# NULL: "NULL AND VOID" (~6 min, 16:9, adult animated comedy)
+# NULL: "NULL AND VOID" (v2, ~6 min, 16:9, adult animated comedy)
 
 **Logline:** VOID has been secretly releasing NULL's inner monologue as a podcast. It's a hit. To get his own head back, NULL has to do the one thing he never does: say it out loud.
 
@@ -6,14 +6,16 @@
 
 **How we see it:** when NULL talks, the stick on his face moves. When he thinks (V.O.), the stick is dead still.
 
+**The chain of cause and effect:** secret podcast -> it's a hit -> people wear it all day and mistake his thoughts for their own -> he thinks about skipping work, so the city skips work -> an advertiser sees that power and buys it -> the contract covers only what he *doesn't* say -> so he says it.
+
 ---
 
 ## COLD OPEN (0:00-0:35)
 
-INT. ELEVATOR - DAY. NULL, EVA, a NEIGHBOR in earbuds, a GOOSE in a tiny tie. Total silence. NULL's stick does not move.
+INT. ELEVATOR - DAY. NULL and a NEIGHBOR in earbuds. Total silence. NULL's stick does not move.
 
 NULL (V.O.): Okay. Elevator. Be normal.
-NULL (V.O.): You're just a guy. In a box. With a goose.
+NULL (V.O.): You're just a guy. In a box. With a woman whose name you should know by now.
 
 The NEIGHBOR giggles at her phone.
 
@@ -30,7 +32,9 @@ One. Two. Three. Four.
 
 NEIGHBOR (delighted): "Don't panic." Oh, he's gonna panic.
 
-NULL slams every button. The elevator goes sideways.
+The doors open. The lobby is packed. Everyone is wearing earbuds. Everyone is already laughing.
+
+NULL presses "close door". Forty times.
 
 **TITLE CARD: NULL AND VOID**
 
@@ -38,141 +42,190 @@ NULL slams every button. The elevator goes sideways.
 
 ## ACT 1: THE SHOW (0:35-1:45)
 
-INT. KITCHEN. VOID, in huge headphones, records into a ladle. Foam egg cartons on the walls. Some still have eggs.
+INT. KITCHEN. VOID, in huge headphones, records into a ladle. EVA reads her phone.
 
 NULL: You're broadcasting my thoughts?!
 VOID: Only the ones you don't say. The ones you say are terrible.
 NULL: That was private!
 VOID: It *was* private. Then it was weekly. Now it's daily, with merch.
 
-VOID is wearing the merch. The shirt reads: **"IS SHE LAUGHING AT ME?"**
+VOID's shirt reads: **"IS SHE LAUGHING AT ME?"**
 
-EVA (scrolling): Four point nine stars.
+NULL: I told you things in confidence! You're worse at secrets than when you were a spy!
+
+> **CUTAWAY.** Dark cell. VOID tied to a chair, tiny fake mustache. An INTERROGATOR leans in.
+> INTERROGATOR: Name.
+> VOID: The bomb's in the cake.
+> INTERROGATOR: ...I just need it for the form.
+> VOID: Kevin made the cake.
+> INTERROGATOR (slowly turning around): *Kevin?*
+> KEVIN, holding cake, puts down the cake.
+
+BACK TO KITCHEN.
+
+EVA: Four point nine stars.
 NULL: ...Out of how many?
 EVA: Five.
 NULL (V.O.): That's the best I've ever done at anything.
 
 Four seconds. Through the walls, the entire building goes: *"Awwww."*
 
+NULL: I'm fine with this.
+NULL (V.O.): I am not fine with this.
+Four seconds. The entire building laughs.
+NULL (to the wall): STOP LISTENING!
+
 EVA: Here's your very first review. "He sounds tired. Is he eating?" Five stars.
 
 The username glows amber: **LISTENER_1**. Nobody notices.
 
-**CONFESSIONAL: NULL** (alone, to camera)
-NULL: I'm fine with it.
-NULL (V.O.): I'm not fine with it.
-(Four seconds. The camera crew laughs.)
-NULL: This format doesn't work for me.
-
-**CONFESSIONAL: EVA**
-EVA: I don't listen to it.
+NULL: Do *you* listen to it?
+EVA: No.
 (beat)
 EVA: Episode 140 is forty minutes about my coat.
 (beat)
-EVA: He's right about the buttons.
+EVA: You're right about the buttons.
 
-BACK TO KITCHEN. NULL hyperventilates. VOID leans into the ladle.
+NULL starts to hyperventilate. VOID leans into the ladle.
 
 VOID (smooth): This panic attack is brought to you by Regretly. Regretly: we text your ex, so it's not your fault.
 
+NULL (V.O.): This is worse than the time I waved.
+
+> **CUTAWAY. CARD: "2011".** A street. A MAN waves. NULL waves back. The MAN was waving at someone behind him. NULL keeps his arm up. Turns the wave into a stretch. Turns the stretch into hailing a cab. Gets in the cab.
+> DRIVER: Where to?
+> NULL: Another city.
+> He never gets his arm down.
+
 ---
 
-## ACT 2: FAMOUS FOR NOTHING (1:45-2:35)
+## ACT 2: FAMOUS FOR NOTHING (1:45-2:40)
 
 **CARD: "TUESDAY. COFFEE."**
-BARISTA: Name?
-NULL: Null.
-She hands him a cup. It says: **"SAY 'YOU TOO'. NO. DON'T SAY 'YOU TOO'."**
 BARISTA: Enjoy your coffee!
 NULL: You too.
-The whole café applauds.
+NULL (V.O.): "You too"? She's not having coffee. Move. Change your name.
+Four seconds. The whole café gives him a standing ovation.
 
 **CARD: "WEDNESDAY. WORK."**
 INT. MEETING ROOM. The BOSS finishes a slide titled "SYNERGY 2: THIS TIME IT'S SYNERGY". Everyone wears one earbud.
 NULL: Great presentation.
+NULL (V.O.): Why does he always smell like soup?
 Four seconds. Everyone slowly turns to the BOSS.
 BOSS (touching his earbud): ...I smell like soup?
 COWORKER: We thought it was the carpet.
-BOSS: Six months. I've smelled like soup for six months, and *nobody said anything*?
-He hugs NULL. It lasts a while.
+BOSS: Six months. And *nobody said anything*?
+
+He hugs NULL. NULL has no idea what to do.
+
+NULL (V.O.): One. Two. Three. And release.
+
+The BOSS does not release. The hug goes on. The meeting ends. People leave. The hug goes on. The lights switch off by themselves. A JANITOR vacuums around them, lifts NULL's foot, vacuums under it, puts the foot back. The hug goes on.
+
 NULL (V.O.): It's minestrone.
 Four seconds.
-BOSS (whispering): It is.
+BOSS (whispering, in the dark): It is.
 
 **CARD: "THURSDAY. FANS."**
-A support group on the street. Banner: **"OVERTHINKERS ANONYMOUS. 7 PM. UNLESS 7 IS WEIRD."**
-FAN: You say what we're all thinking!
-NULL: I specifically *don't*!
+Street. A FAN with bloodshot eyes and earbuds that have clearly never come out.
+FAN: I listen eighteen hours a day! I can't even tell which thoughts are mine anymore!
+NULL (V.O.): That's really unhealthy.
+Four seconds.
+FAN (frowning): Huh. That's really unhealthy.
+(beat)
+FAN (tapping his own head, proud): See, that one was me.
+
+NULL's stick tilts. That's a problem.
 
 ---
 
-## ACT 3: IT SPREADS (2:35-3:35)
+## ACT 3: THE CITY LISTENS (2:40-3:45)
 
-EXT. PARK POND. NULL alone on a bench. Finally, peace. A goose floats by.
+INT. BEDROOM - THURSDAY NIGHT. NULL in the dark, staring at his alarm clock.
 
-NULL (V.O.): You know, I could just take a goose. Who'd stop me?
+NULL (V.O.): What if I just... didn't go to work tomorrow?
 
-Four seconds. Every single person in the park stops walking. Turns. Looks at the pond.
+Four seconds. Through the window: a whole city of lit bedrooms. One by one, a thousand hands reach out and switch off a thousand alarms.
 
-SMASH CUT TO: NEWS STUDIO.
-ANCHOR: Day three of the goose crisis. Police have narrowed the suspects down to "everybody".
-A honk under the desk.
-ANCHOR: That's my stomach.
-Ticker: **POND "FEELS EMPTY," SAYS POND.**
+**CARD: "FRIDAY."**
 
-GOOSE'S LAWYER (outside court): My client is a public figure, and he will not be... ma'am. Ma'am, put him *down*.
+INT. NEWS STUDIO. An empty anchor chair. Ten seconds of it.
+CAMERAMAN (O.S.): He's not coming. I'm just here for the parking.
+Ticker: **NO NEWS. LITERALLY. NOBODY WROTE ANY.**
 
-STREET. A crowd corners NULL. They look scared of him.
-NEIGHBOR: Please. Just think about something harmless.
-NULL: Okay! Okay. At least I'm not thinking about be-
-EVERYONE: DON'T.
+INT. OPERATING ROOM. A PATIENT sits up. Nobody there. He's holding something of his.
+PATIENT: Hello? Does this go back in, or...
 
-**CONFESSIONAL: NULL**
-He sits very still. Sweat. Ten full seconds of not thinking about bees... we cut at three.
+EXT. BURNING HOUSE. A sign on the fire station next door: **"DIDN'T FEEL LIKE IT."**
+
+STREET. An angry crowd corners NULL. The NEIGHBOR is at the front.
+NEIGHBOR: You thought "skip work" and we all thought it was *us*! Fix it! Think that you love your job!
+NULL: Okay. Okay.
+NULL (V.O.): I love my job. I can't wait to get to work.
+
+One. Two. Three. Four.
+
+The entire street collapses laughing. A man has to sit down.
+NEIGHBOR (wiping a tear): Best episode yet.
 
 INT. KITCHEN - NIGHT. The fridge opens. THE EXECUTIVE steps out: a very good suit, frost on the shoulders.
 
-EXECUTIVE: We love the show. We love the pain. Could the pain be, like, ten percent younger?
+EXECUTIVE: You told a city to stay home, and it stayed home. Do you know what advertisers pay for that?
 NULL: It's not for sale.
-VOID (already counting): Do you have it in twenties?
+EXECUTIVE: It's sold.
+He unrolls a contract. At the bottom: VOID's signature.
 NULL: VOID!
-EXECUTIVE: One tiny note. We're replacing the host.
-NULL: I'm the host! It's my *head*!
+VOID (not meeting his eyes): They had twenties.
+EXECUTIVE: One tiny note. You can't sell a drink sounding like *that*. We're replacing the host.
+NULL: It's my *head*! You can't replace a voice!
+EXECUTIVE: We do it all the time.
 
-EXECUTIVE snaps his fingers. NULL's head goes silent. Then a huge, velvety movie-trailer baritone:
+> **CUTAWAY. CARD: "1969".** The Moon. An ASTRONAUT steps off the ladder.
+> ASTRONAUT: That's one small step for ma-
+> MONSTER TRUCK ANNOUNCER (V.O.): SUNDAY! SUNDAY! SUNDAY!
+> The astronaut looks at his own mouth.
+
+BACK TO KITCHEN. The EXECUTIVE snaps his fingers. NULL's head goes silent. Then a huge, velvety movie-trailer baritone:
 
 BIG VOICE (V.O.): In a world... where Null has to pee...
 NULL: Who is that?!
 EXECUTIVE: That's you. He tested better.
-BIG VOICE (V.O.): I feel amazing about this.
-NULL: No I don't!
-BIG VOICE (V.O.): One man... was wrong.
+BIG VOICE (V.O.): One man... was thirsty... for *Glorp*.
+
+Four seconds. Outside, a thousand doors open. A thousand people march to the store in pajamas.
+CROWD (flat): Glorp.
+
+NULL looks down. He is holding a Glorp. He is already drinking it.
+NULL: It's *warm*!
 
 ---
 
-## ACT 4: INSIDE THE FRIDGE (3:35-4:10)
+## ACT 4: INSIDE THE FRIDGE (3:45-4:20)
 
-NULL and EVA climb in through the vegetable drawer.
+NULL grabs EVA and the contract. They climb in the way the EXECUTIVE came out: through the fridge.
 
-INT. THE NETWORK. Endless shelves of boxed tapes with labels: **"THINGS YOU SHOULD'VE SAID, 2014." "COMEBACKS (LATE)." "COMEBACKS (SHOWER)." "BEES."**
+INT. THE NETWORK. Endless shelves of boxed tapes, everything NULL never said: **"THINGS YOU SHOULD'VE SAID, 2014." "COMEBACKS (LATE)." "COMEBACKS (SHOWER)." "COAT, PARTS 1-9."**
+
+NULL steps in front of the last one.
+EVA: I saw it.
 
 BIG VOICE (V.O.): They entered the fridge. *Dramatically.*
 NULL: I hate him.
 EVA: He's paced better than you.
 
-At the end, a glass booth. A sign: **TONIGHT, LIVE: THE EPISODE HE NEVER AIRED.** Inside, VOID, shrunk to the size of a pebble, sits on top of one tape. He won't move. The label: **EPISODE 0**.
+At the end, a glass booth. A sign: **TONIGHT, LIVE: EPISODE 0. THE ONE THEY NEVER RELEASED.** Inside, VOID, shrunk to the size of a pebble, sits on top of one tape. He won't move.
 
-NULL: You sold my head for fifty bucks!
+NULL: You sold my head for twenties!
 VOID: Yeah.
 NULL: *Why would you even start this?!*
 
-VOID doesn't make the joke. He turns a monitor around. A graph. Week 1: one listener. Week 10: one listener. Week 100: one listener.
+VOID doesn't make the joke. He turns a monitor around. A graph. Week 1: one listener. Week 10: one listener. Week 20: one listener.
 
 ---
 
-## ACT 5: LISTENER ONE (4:10-4:45, no jokes, no music)
+## ACT 5: LISTENER ONE (4:20-4:55, no jokes, no cutaways, no music)
 
-NULL: Who listens to a hundred episodes of nothing?
+NULL: Who listens to that much of nothing?
 
 VOID: She calls every Sunday. She says, "How are you?" And you say, "Good. Busy."
 (beat)
@@ -183,47 +236,51 @@ NULL's stick stops moving.
 VOID: One night you were asleep and she called back. I picked up. She said, "How is he *really*?"
 (beat)
 VOID: I didn't know how to say it. So I held the phone up to your head.
+He looks at the tape under him.
+VOID: That's Episode 0. That one was just for her.
 
 NULL: ...Mira.
 
-VOID: One listener. A hundred episodes.
-(beat)
-VOID: Best show we ever did.
+VOID: The suit said he'd keep the show on forever. I thought, great. She never has to hear "Good, busy" again.
 
 Silence. A red light clicks on: **ON AIR**.
 
 ---
 
-## ACT 6: SAY IT (4:45-5:35)
+## ACT 6: SAY IT (4:55-5:45)
 
 EXECUTIVE (on speaker): And we're live! Give me the tape!
 EVA has the contract open. Red pen.
 EVA: "The Network owns everything Null thinks and does not say."
 NULL: So it's over.
-EVA: Null. *Does not say.*
+EVA: Null. *Does not say.* If you say it, it isn't theirs.
 
 NULL looks at the mic. Grabs it.
 
-NULL: I don't know how to hug! I just count to three and leave!
+NULL: I don't know how to hug! I count to three and leave!
 
-The BIG VOICE glitches. On the wall, the live audience meter drops.
+On the shelves, a tape goes blank. The BIG VOICE glitches. The audience meter drops.
 
 NULL: In 2011 I waved back at someone who wasn't waving at me! I *moved cities*!
+VOICE FROM THE STREET (the MAN from 2011, older): THAT WAS YOU?!
+
+More tapes go blank.
+
 BIG VOICE (V.O.): In a... in a world...
 NULL: Neighbor from the elevator! Six years! I don't know your name!
-NEIGHBOR (from the street, screaming up): IT'S DANA!
+NEIGHBOR (screaming up from the street): IT'S DANA!
 NULL: THAT'S A GREAT NAME!
-NULL: Eva. Episode 140 wasn't about the coat.
-EVA: I know. I edited it.
+NULL: Eva. "Coat, parts one through nine" isn't about the coat.
+EVA: I know. Who do you think *edits* this show?
 
 A pause that could be a whole other episode.
 
 BIG VOICE (V.O.): In a world where... yeah, no. I got nothing.
 He clears his throat, picks up his bag, and leaves NULL's head through the ear.
 
-The meter: **1 LISTENER.** Amber.
+EXECUTIVE (on speaker): There's still the tape! Play Episode 0!
 
-NULL takes out his phone. Dials. Out in the city, thousands of people press their earbuds in. Nothing. Dead air. One by one, they take them out.
+VOID hands the tape to NULL. NULL doesn't play it. He takes out his phone and dials.
 
 MIRA (phone): Hey, you! How are you?
 NULL: Goo-
@@ -237,7 +294,7 @@ NULL: Not great, actually.
 MIRA: Yeah. I know.
 NULL: I know you know. I wanted you to hear it from me.
 
-(quiet)
+The label on the last tape fades to white. Out in the city, dead air. One by one, people take out their earbuds.
 
 MIRA: ...Are you eating?
 NULL: Soup.
@@ -245,31 +302,34 @@ MIRA: Alphabetically?
 
 NULL laughs. We have never heard him laugh before.
 
-The meter: **0 LISTENERS.** VOID, back to normal size, switches off the light. In the street, DANA looks at her dead earbuds, then dials someone too.
+The meter: **0 LISTENERS.** VOID, back to normal size, switches off the light. In the street, DANA has a thought. She checks: no earbuds. It's hers. She smiles and calls someone.
 
 ---
 
-## TAG (5:35-6:00)
+## TAG (5:45-6:10)
 
-**CONFESSIONAL: NULL**
+INT. KITCHEN. NULL, EVA and VOID at the table. Soup.
+
 NULL: I'm fine.
-He waits. Four seconds. Nothing airs.
+He waits. Four seconds. Nobody laughs. It's just true.
 NULL: ...Huh.
 
-**CONFESSIONAL: THE GOOSE.** It stares into the lens.
-GOOSE (V.O., weary British stage actor): I am legally a city. No one ever asks what that's like.
+EVA eats. Her mouth does not move.
 
-PULL BACK: VOID holds the ladle up to its head.
-VOID (whispering): *Gold.*
+EVA (V.O.): He has a nice laugh.
+EVA (V.O.): ...Why did that echo?
 
-INT. KITCHEN. Everyone at the table. Soup. Peace.
-NULL (V.O., from the radio): Bees.
-Everyone freezes.
-VOID: Relax! It's a rerun!
+She slowly looks up. NULL has one earbud in.
 
 One. Two. Three. Four.
 
-Bzzzzzz.
+NULL's stick tilts into something like a smile.
+
+EVA turns to VOID. VOID is holding the ladle to the back of her head. New shirt: **"HE HAS A NICE LAUGH."**
+
+EVA: How did you print that already?
+
+VOID runs. The red pen flies.
 
 **CUT TO BLACK.**
 
@@ -279,38 +339,40 @@ Bzzzzzz.
 
 | Planted | Pays off |
 |---|---|
-| Four-second delay (elevator) | NULL's four-second silence before "Not great, actually"; the bees |
-| "He sounds tired. Is he eating?" | Mira: "Are you eating?" |
-| Amber LISTENER_1 | The graph, then the last listener on the meter |
-| Boss and the soup | "You alphabetized the soup", then "Alphabetically?" |
-| Episode 140, the coat | "It wasn't about the coat." "I know. I edited it." |
+| Four-second delay (elevator) | Alarms going off, "I love my job", the pause with Mira, the tag |
+| "Can't tell which thoughts are mine" | The city obeys his thoughts; Dana's own thought at the end |
+| "He sounds tired. Is he eating?" (LISTENER_1) | The graph, then Mira: "Are you eating?" |
+| 2011 cutaway | Confession in Act 6, "THAT WAS YOU?!" |
+| "One. Two. Three. And release." | "I count to three and leave!" |
+| Episode 140, the coat | "Who do you think edits this show?", then the tag |
 | Nameless NEIGHBOR | "IT'S DANA!" |
-| "I'm fine" (confessional 1) | "I'm fine" (tag), and this time it's true |
-| "About be-" "DON'T." | Last sound of the episode |
+| Boss and the soup | "You alphabetized the soup", then "Alphabetically?" |
+| VOID "had twenties" | His real reason in Act 5 |
 
 ## Toolkit (techniques only, no borrowed characters or jokes)
 
 | Source | Technique | Where |
 |---|---|---|
-| The Simpsons | Background signs, a whole town acting as one idiot, deadpan news | Pond, news, banners, tape labels |
-| Futurama | One sci-fi rule played strictly, legal loophole solves it, honest gut-punch | The rule, the contract, Act 5 |
-| Modern Family | Talking heads that contradict the scene, farce, warmth at the end | Confessionals, the call |
-| The Big Bang Theory | Friends arguing literally over wording, social awkwardness, running callbacks | "Does not say", hugs, "You too" |
+| Family Guy | Cutaways set up by a line, a gag held far too long, dark one-panel jokes | Spy, 2011, Moon; the hug; operating room |
+| The Simpsons | Background signs, a whole town acting as one idiot | Friday, ticker, fire station |
+| Futurama | One sci-fi rule played strictly, a legal loophole solves it, honest gut-punch | The rule, the contract, Act 5 |
+| The Big Bang Theory | Literal arguing over wording, social awkwardness, running callbacks | "Does not say", "You too", the hug |
+
+**Cutaway rule:** a character's line must trigger it, 15 seconds at most, and none after Act 3. The 2011 one is also a clue.
 
 ## Retention map (design intent, not measured data)
 
 - **0:00-0:03** The V.O. starts on frame one. No logo, no intro.
 - **0:12** The hook lands: his thoughts are public.
-- **0:35, 1:45, 2:35, 3:35, 4:10, 4:45** A new problem at every act break, never a recap.
-- **3:20** The host is replaced. The premise flips just past the middle, where attention sags.
-- **4:10** Hard drop to silence.
-- **5:55** The last joke is a button on the first act's rule, so it loops back into the opening.
+- **0:35, 1:45, 2:40, 3:45, 4:20, 4:55** A new problem at every act break, never a recap.
+- **3:25** The host is replaced. The premise flips just past the middle.
+- **4:20** Hard drop to silence.
+- **5:45** The tag turns the rule on a new victim.
 
-**Shorts cutdowns:** "No spoilers" (elevator, 30 s), "I smell like soup?" (20 s), "Take a goose" (25 s), "I held the phone up to your head" (35 s).
+**Shorts cutdowns:** "No spoilers" (30 s), "I smell like soup?" with the hug (30 s), "What if I didn't go to work" (35 s), "I held the phone up to your head" (35 s).
 
 ## Production notes
 
-- **Reused sets:** kitchen with fridge, street, news studio. **New:** elevator, meeting room, pond, booth, one flat confessional backdrop.
-- **Voices:** NULL (dry and close-mic for V.O., roomy for speech), VOID, EVA, NEIGHBOR/DANA, MIRA (phone filter), EXECUTIVE, BIG VOICE, GOOSE, plus one-line bits.
+- **Reused sets:** kitchen with fridge, street, news studio. **New:** elevator, meeting room, bedroom, network booth; one-shot backdrops for the operating room, fire station and three cutaways.
 - **Never shorten the four-second pauses.** They are the joke, and later they are the drama.
-- Regretly is an invented brand. Check the name before release.
+- Regretly and Glorp are invented brands. Check the names before release.
