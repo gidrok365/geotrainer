@@ -6,7 +6,7 @@ L = [('NULL', 'null1', "What is happening?!", 0), ('EVA', 'eva', "You're marryin
 cues, clips, t = [], [], 2.9
 for spk, n, text, gap in L:
     x = W.load(D + n + '.mp3', 0.8); t += gap; cues.append(dict(spk=spk, text=text, a=round(t, 2), b=round(t + len(x) / SR, 2))); clips.append(x); t += len(x) / SR
-freeze = round(t + 1.35, 2); dur = round(freeze + 3.0, 2); mix = np.zeros(int(dur * SR)); env = {k: np.zeros(int(dur * FPS)) for k in ('NULL', 'EVA', 'LAWYER')}
+freeze = round(t + 1.35, 2); dur = round(freeze + 1.8, 2); mix = np.zeros(int(dur * SR)); env = {k: np.zeros(int(dur * FPS)) for k in ('NULL', 'EVA', 'LAWYER')}
 for x, c in zip(clips, cues): W.put(mix, x, c['a']); W.envelope(env[c['spk']], x, c['a'])
 cr = W.load(D + 'crowd.mp3', 0.45, dur=7.0, fin=0.02, fout=1.0); crowd = np.zeros(int(freeze * SR))
 for k in range(3): W.put(crowd, cr, k * 6.0)

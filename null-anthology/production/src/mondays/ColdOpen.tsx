@@ -14,7 +14,7 @@ const C = D.cues, F = 30;
 export const COLD_FRAMES = Math.round(D.dur * F);
 const rnd = (i: number) => { const x = Math.sin(i * 91.7) * 43758.5; return x - Math.floor(x); };
 
-const Square = () => (<g>
+export const Square = () => (<g>
   <rect x={-100} y={-100} width={2120} height={1280} fill="#8fd4f2" />
   {[[260, 120], [1500, 90], [1780, 220]].map(([x, y], i) => <path key={i} transform={`translate(${x},${y})`} d="M -90 30 q -10 -50 40 -46 q 20 -44 70 -12 q 52 -8 48 34 q 26 30 -20 34 h -120 q -30 0 -18 -10 Z" fill="#fff" {...T} />)}
   <path d="M 420 260 L 960 60 L 1500 260 Z" fill="#e9dcc3" {...O} strokeWidth={9} /><circle cx={960} cy={185} r={44} fill="#d9b14a" {...O} />
@@ -27,9 +27,9 @@ const Square = () => (<g>
   {[0, 1, 2].map((i) => <rect key={i} x={380 - i * 70} y={710 + i * 44} width={1160 + i * 140} height={44} fill={i % 2 ? '#ded4c0' : '#efe6d2'} {...O} />)}
 </g>);
 
-const Banner = () => (<g transform="translate(960,412)"><path d="M -520 -40 Q 0 -6 520 -40 L 500 40 Q 0 74 -500 40 Z" fill="#c9354a" {...O} /><text textAnchor="middle" y={38} fontFamily="Inter" fontWeight={900} fontSize={40} fill="#fff">CITY WEDDING  ·  2:00 PM  ·  NO REFUNDS</text></g>);
+export const Banner = () => (<g transform="translate(960,412)"><path d="M -520 -40 Q 0 -6 520 -40 L 500 40 Q 0 74 -500 40 Z" fill="#c9354a" {...O} /><text textAnchor="middle" y={38} fontFamily="Inter" fontWeight={900} fontSize={40} fill="#fff">CITY WEDDING  ·  2:00 PM  ·  NO REFUNDS</text></g>);
 
-const Crowd = ({t, hype}: any) => (<g>{Array.from({length: 13}, (_, i) => {
+export const Crowd = ({t, hype}: any) => (<g>{Array.from({length: 13}, (_, i) => {
   const x = -20 + i * 165 + (i % 2) * 20, jump = Math.abs(Math.sin(t * (6 + rnd(i) * 3) + i)) * 34 * hype, c = ['#3f8c93', '#8a5a9c', '#c2763a', '#4a6fb5', '#7a9a4a'][i % 5];
   return (<g key={i} transform={`translate(${x},${1040 + (i % 2) * 34 - jump})`}>
     <path d="M -74 130 C -74 -10 74 -10 74 130 Z" fill={c} {...O} />
@@ -39,19 +39,18 @@ const Crowd = ({t, hype}: any) => (<g>{Array.from({length: 13}, (_, i) => {
     {i % 4 === 1 && <g transform={`translate(58,-40) rotate(${Math.sin(t * 5 + i) * 8})`}><line y2={-60} {...O} /><rect x={-64} y={-124} width={128} height={70} rx={8} fill="#fffaf0" {...O} /><text textAnchor="middle" y={-78} fontFamily="Inter" fontWeight={900} fontSize={30} fill="#d8323f">MAYOR!</text></g>}
   </g>); })}</g>);
 
-const Null = ({t, f, talk, mood}: any) => (<g transform="translate(960,640)">
+export const Null = ({t, f, talk, mood, sash = true, skate = true}: any) => (<g transform="translate(960,640)">
   <Tube d="M -50 170 L -58 318" w={42} c="#2c3148" /><Tube d="M 52 170 L 62 318" w={42} c="#2c3148" />
   <path d="M -96 312 h 70 q 14 34 -8 40 h -90 q -12 -30 28 -40 Z" fill="#171020" {...O} />
-  {/* one roller skate */}
-  <g transform="translate(66,324)"><path d="M -30 -26 h 46 q 4 24 40 30 q 14 6 8 22 h -100 Z" fill="#ff7ab0" {...O} />{[-18, 14, 46].map((x) => <g key={x} transform={`translate(${x},40)`}><circle r={15} fill="#ffd25e" {...O} /><circle r={4} fill={K} /></g>)}</g>
+  {skate ? <g transform="translate(66,324)"><path d="M -30 -26 h 46 q 4 24 40 30 q 14 6 8 22 h -100 Z" fill="#ff7ab0" {...O} />{[-18, 14, 46].map((x) => <g key={x} transform={`translate(${x},40)`}><circle r={15} fill="#ffd25e" {...O} /><circle r={4} fill={K} /></g>)}</g> : <path d="M 40 312 h 64 q 46 6 42 40 h -108 Z" fill="#171020" {...O} />}
   <Coat c="#3d4560" s="#2c3148" h="#5b668a" />
-  <path d="M -86 -186 L -44 -206 L 130 128 L 98 162 Z" fill="#ffd25e" {...O} /><text transform="translate(34,0) rotate(61)" textAnchor="middle" y={10} fontFamily="Inter" fontWeight={900} fontSize={38} fill={K}>MAYOR</text>
+  {sash && <g><path d="M -86 -186 L -44 -206 L 130 128 L 98 162 Z" fill="#ffd25e" {...O} /><text transform="translate(34,0) rotate(61)" textAnchor="middle" y={10} fontFamily="Inter" fontWeight={900} fontSize={38} fill={K}>MAYOR</text></g>}
   <Tube d="M -90 -160 Q -170 -40 -150 80" w={50} c="#3d4560" shade="#2c3148" /><Hand x={-150} y={100} r={96} />
   <Tube d="M 90 -160 Q 176 -40 156 80" w={50} c="#3d4560" shade="#2c3148" /><Hand x={156} y={100} r={84} />
   <g transform={`translate(4,${-322 - talk * 10}) rotate(${Math.sin(t * 2) * 2 + talk * 3}) scale(${1 + talk * 0.02},${1 - talk * 0.015})`}><StickHead p={mood.p} m={mood.m} a={mood.a} k={mood.k} talk={talk} frame={f} blink={(f % 89) < 4 && f > 30 ? 1 : 0} /></g>
 </g>);
 
-const Eva = ({t, talk, f}: any) => (<g transform="translate(520,660)">
+export const Eva = ({t, talk, f}: any) => (<g transform="translate(520,660)">
   <Tube d="M -34 170 L -40 320" w={32} c="#2d2440" /><Tube d="M 36 170 L 44 320" w={32} c="#2d2440" />
   <path d="M -78 312 h 56 q 12 30 -8 36 h -68 q -10 -26 20 -36 Z M 24 312 h 50 q 34 8 30 36 h -80 Z" fill="#171020" {...O} />
   <g transform="scale(0.9)"><Coat c="#d9a02c" s="#b07f1d" h="#f0c35a" /></g>
@@ -68,7 +67,7 @@ const Eva = ({t, talk, f}: any) => (<g transform="translate(520,660)">
   </g>
 </g>);
 
-const Goose = ({t, honk}: any) => { const h = honk > 0 && honk < 0.5 ? Math.sin(cl(honk / 0.5) * Math.PI) : 0; return (<g transform="translate(1275,880)">
+export const Goose = ({t, honk}: any) => { const h = honk > 0 && honk < 0.5 ? Math.sin(cl(honk / 0.5) * Math.PI) : 0; return (<g transform="translate(1275,880)">
   <path d="M -30 70 v 66 l -26 8 M 34 70 v 66 l -26 8" fill="none" stroke="#f08a24" strokeWidth={13} strokeLinecap="round" />
   <path d="M -100 -10 C -110 90 90 120 130 20 L 176 -30 L 108 -22 C 60 -66 -60 -64 -100 -10 Z" fill="#fbfbff" {...O} />
   <path d="M -40 10 q 60 50 120 0 q -40 6 -60 -16 q -30 4 -60 16 Z" fill="#dfe2f0" {...T} />
@@ -80,7 +79,7 @@ const Goose = ({t, honk}: any) => { const h = honk > 0 && honk < 0.5 ? Math.sin(
   <path d="M -84 -54 L -62 -50 L -58 16 L -72 34 L -86 14 Z" fill="#c9354a" {...T} />
 </g>); };
 
-const Lawyer = ({t, talk}: any) => (<g transform="translate(1520,730)">
+export const Lawyer = ({t, talk}: any) => (<g transform="translate(1520,730)">
   <Tube d="M -26 120 L -30 240" w={34} c="#232a3a" /><Tube d="M 30 120 L 36 240" w={34} c="#232a3a" />
   <path d="M -66 234 h 52 q 10 28 -8 32 h -64 q -8 -22 20 -32 Z M 18 234 h 48 q 32 8 28 32 h -76 Z" fill="#171020" {...O} />
   <path d="M -90 -110 C -130 0 -120 130 -90 150 H 96 C 126 130 132 0 92 -110 Z" fill="#5a6070" {...O} />
