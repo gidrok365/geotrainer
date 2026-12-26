@@ -6,7 +6,8 @@ import {Bare} from './bare';
 import {ColdOpenScene} from './ColdOpen';
 import {KitchenScene} from './Kitchen';
 import {ActsScene} from './Acts';
-import {Salesman} from './Toon';
+import {Salesman, Coat} from './Toon';
+import {Null, Goose} from './ColdOpen';
 import {StickHead, M} from './Stick';
 import D from './shorts.json';
 import {AtFrame} from './AtFrame';
@@ -58,4 +59,27 @@ export const MondayThumb: React.FC = () => (<AbsoluteFill><Fonts /><svg width={1
     <text x={34} y={116} fontSize={100} fill="#fff" strokeWidth={22}>HE SOLD ALL</text>
     <text x={34} y={232} fontSize={112} fill="#ffd25e" strokeWidth={24}>HIS MONDAYS</text></g>
   <g transform="translate(700,590) rotate(-9)"><rect x={-160} y={-86} width={320} height={172} rx={26} fill="#e0344a" stroke={K} strokeWidth={12} /><text textAnchor="middle" y={46} fontFamily="Inter" fontWeight={900} fontSize={132} fill="#fff">$50</text></g>
+</svg></AbsoluteFill>);
+
+const Big = ({x, y, size, fill, children, anchor = 'start'}: any) => <text x={x} y={y} textAnchor={anchor} fontFamily="Inter" fontWeight={900} fontSize={size} fill={fill} stroke={K} strokeWidth={size * 0.22} paintOrder="stroke" strokeLinejoin="round">{children}</text>;
+const Bust = ({x, mood, c, sh, h, s = 1.75, rot = 0}: any) => <g transform={`translate(${x},668) scale(${s})`}><g transform="translate(0,90)"><Coat c={c} s={sh} h={h} /></g><g transform={`translate(0,-190) rotate(${rot})`}><StickHead p={M[mood]} m={mood} a={mood} k={1} talk={0} frame={20} /></g></g>;
+/** B: the tired owner against the one who lives his Mondays */
+export const ThumbB: React.FC = () => (<AbsoluteFill><Fonts /><svg width={1280} height={720} viewBox="0 0 1280 720">
+  <rect width={640} height={720} fill="#2b2350" /><rect x={640} width={640} height={720} fill="#ffb52e" />
+  <svg x={640} width={640} height={720} viewBox="640 0 640 720">{Array.from({length: 14}, (_, i) => <path key={i} d="M 0 0 L 900 -60 L 900 60 Z" fill="#ffc752" transform={`translate(960,430) rotate(${i * 26})`} />)}</svg>
+  <rect x={640} width={6} height={720} fill="#2b2350" />
+  <Bust x={310} mood="sad" c="#3d4560" sh="#2c3148" h="#5b668a" rot={-9} />
+  <Bust x={970} mood="happy" c="#5b8f9a" sh="#40707c" h="#86b7c0" rot={7} />
+  <path d="M 640 -10 L 640 730" stroke={K} strokeWidth={16} />
+  <Big x={320} y={112} size={96} fill="#fff" anchor="middle">ME</Big><Big x={960} y={112} size={76} fill="#fff" anchor="middle">ME ON MONDAY</Big>
+  <g transform="translate(640,620) rotate(-4)"><rect x={-350} y={-62} width={700} height={124} rx={24} fill="#e0344a" stroke={K} strokeWidth={11} /><text textAnchor="middle" y={24} fontFamily="Inter" fontWeight={900} fontSize={66} fill="#fff">I NEVER MET HIM</text></g>
+</svg></AbsoluteFill>);
+/** C: the mayor and the goose */
+export const ThumbC: React.FC = () => (<AbsoluteFill><Fonts /><svg width={1280} height={720} viewBox="0 0 1280 720">
+  <rect width={1280} height={720} fill="#6fc6ee" />
+  {Array.from({length: 18}, (_, i) => <path key={i} d="M 0 0 L 1500 -100 L 1500 100 Z" fill="#8fd4f2" transform={`translate(380,420) rotate(${i * 20})`} />)}
+  <g transform="translate(360,590) scale(1.3) translate(-960,-640)"><Null t={1} f={30} talk={0.3} mood={{p: M.shock, m: 'shock', a: 'shock', k: 1}} sash skate /></g>
+  <g transform="translate(1080,752) scale(1.85) translate(-1275,-880)"><Goose t={1} honk={0.25} /></g>
+  <Big x={1240} y={126} size={104} fill="#fff" anchor="end">I'M THE</Big><Big x={1240} y={262} size={132} fill="#ffd25e" anchor="end">MAYOR?!</Big>
+  {Array.from({length: 40}, (_, i) => <rect key={i} x={(i * 337) % 1280} y={(i * 191) % 300} width={14} height={22} rx={4} fill={['#ffd25e', '#ff7ab0', '#7be08a', '#b58cff'][i % 4]} transform={`rotate(${i * 40} ${(i * 337) % 1280} ${(i * 191) % 300})`} />)}
 </svg></AbsoluteFill>);
