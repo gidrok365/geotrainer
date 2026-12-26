@@ -4,8 +4,8 @@ J = {'cold': json.load(open('src/mondays/cold.json')), 'kitchen': json.load(open
 # segments: (source, start, end, focus_x in the 16:9 frame)
 S = {
  'deal': dict(hook=['HE SOLD EVERY MONDAY', 'FOR $50'], segs=[('kitchen', 19.75, 27.6, 960), ('kitchen', 0.8, 4.3, 830), ('kitchen', 6.7, 13.4, 1080), ('kitchen', 13.5, 19.6, 1050), ('kitchen', 27.7, 37.6, 960)]),
- 'tuesday': dict(hook=['YOUR BODY LIVES', 'MONDAY WITHOUT YOU'], segs=[('acts', 14.3, 18.4, 960), ('acts', 1.9, 11.2, 960), ('acts', 21.7, 34.5, 700), ('acts', 37.2, 46.3, 800)]),
- 'goose': dict(hook=['HE WOKE UP', 'AS THE MAYOR?!'], segs=[('cold', 0.0, 13.6, 960), ('acts', 186.8, 196.7, 960)]),
+ 'tuesday': dict(hook=['YOUR BODY LIVES', 'MONDAY WITHOUT YOU'], segs=[('acts', 14.3, 18.4, 960), ('acts', 1.9, 11.2, 960), ('acts', 21.7, 34.5, 700), ('acts', 37.2, 42.3, 620), ('acts', 42.3, 45.73, 1690)]),
+ 'goose': dict(hook=['HE WOKE UP', 'AS THE MAYOR?!'], segs=[('cold', 0.0, 13.6, 960), ('acts', 186.8, 194.4, 960), ('acts', 194.4, 196.7, 1480)]),
 }
 out = {}
 for name, d in S.items():
