@@ -10,6 +10,7 @@ import {PriceClip, PRICE_DUR, PRICE_FPS} from './micro/Price';
 import {ViralShort, VIDS, vFrames, VFPS} from './viral/Viral';
 import {MondayFrame} from './mondays/Frames';
 import {ToonFrame} from './mondays/Toon';
+import {StickTest, StickSheet, STICK_FRAMES} from './mondays/Stick';
 import {KitView} from './brandkit/View';
 import {ASSETS} from './brandkit/Kit';
 import {Thumb, Poster, Quote, Avatar, Banner, CharIntro} from './launch/Brand';
@@ -36,4 +37,6 @@ export const Root: React.FC = () => (<>
   <Composition id="MicroMask" component={MaskClip} durationInFrames={MASK_DUR} fps={24} width={1080} height={1920} />
   {['f1', 'f2', 'f3'].map((k) => <Composition key={'mf' + k} id={'Mondays-' + k} component={MondayFrame as any} defaultProps={{id: k}} durationInFrames={1} fps={24} width={1920} height={1080} />)}
   {['kitchen', 'faces'].map((k) => <Composition key={'mt' + k} id={'Toon-' + k} component={ToonFrame as any} defaultProps={{id: k}} durationInFrames={1} fps={24} width={1920} height={1080} />)}
+  <Composition id="Stick-test" component={StickTest} durationInFrames={STICK_FRAMES} fps={30} width={1920} height={1080} />
+  <Composition id="Stick-sheet" component={StickSheet} durationInFrames={1} fps={30} width={1920} height={1080} />
 </>);

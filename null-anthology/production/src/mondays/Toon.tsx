@@ -39,7 +39,7 @@ export const NullHead = ({mood = 'tired'}: {mood?: Mood}) => {
     {smug && <path d="M -40 56 Q 6 92 48 44" fill="none" stroke="#f4f6ff" strokeWidth={8} strokeLinecap="round" />}
   </g>); };
 
-const Coat = ({c, s, h}: any) => (<g>
+export const Coat = ({c, s, h}: any) => (<g>
   <path d="M -92 -200 C -130 -120 -150 40 -158 170 C -60 196 70 196 160 170 C 146 30 128 -130 90 -200 C 40 -224 -46 -224 -92 -200 Z" fill={c} {...O} strokeWidth={7} />
   <path d="M 90 -200 C 128 -130 146 30 160 170 C 130 178 104 182 78 184 C 96 60 80 -100 40 -190 Z" fill={s} />
   <path d="M -92 -200 C -120 -130 -134 -40 -140 30" fill="none" stroke={h} strokeWidth={9} strokeLinecap="round" />
