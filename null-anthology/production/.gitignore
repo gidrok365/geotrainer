@@ -1,0 +1,12 @@
+node_modules/
+out/
+voices/*.onnx
+audio/raw/
+audio/voices/
+audio/sfx/
+audio/*.wav
+audio/mix_full_raw.wav
+out/
+voices/el_mondays/
+voices/el_cold/
+voices/el_acts/

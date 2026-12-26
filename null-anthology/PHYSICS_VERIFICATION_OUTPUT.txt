@@ -1,0 +1,19 @@
+one-way light time, Earth <-> Moon
+  perigee   356,500 km  ->  1.189 s  =  28.5 frames @24   round trip 2.378 s
+  mean      384,400 km  ->  1.282 s  =  30.8 frames @24   round trip 2.564 s
+  apogee    406,700 km  ->  1.357 s  =  32.6 frames @24   round trip 2.713 s
+PLACARD: "1.3 seconds" == mean one-way latency 1.282 s  [OK]  (range 1.19-1.36 s)
+ANIMATION: LIGHT_DELAY=1.282 s matches physics  [OK]
+  coffin passes on Earth        t = 1.200 s
+  astronaut sees it (tablet)    t = 2.482 s   (+1.282 s light delay)
+  astronaut waves               t = 2.982 s   (+0.5 s human reaction)
+  mourners on Earth see the wave t = 4.264 s   (total 3.064 s after the coffin; 2 x light time = 2.564 s)
+STORYBOARD 03-021: wave at f+31 = 1.292 s  vs 1.282 s light delay (diff 10 ms, < 1 frame = 41.7 ms)  [OK]
+HOP apex 0.5 m: flight time 1.57 s (38 frames); on Earth the same hop lasts 0.64 s
+HOP apex 1.0 m: flight time 2.22 s (53 frames); on Earth the same hop lasts 0.90 s
+HOP apex 1.5 m: flight time 2.72 s (65 frames); on Earth the same hop lasts 1.11 s
+ANIMATION: hop period 2.2 s  ~ a 1.0 m hop on the Moon (2.22 s)  [OK]
+STYLISATION (documented, deliberate):
+  * Earth is drawn larger than true scale (real angular diameter ~1.9 deg).
+  * Landing dust is drawn as a soft puff; on the real Moon ejecta would follow ballistic arcs.
+  * The Earth feed implies a 1-way delay only; a live two-way conversation would suffer ~2.56 s round trip.

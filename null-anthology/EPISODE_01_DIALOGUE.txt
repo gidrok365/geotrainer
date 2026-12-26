@@ -1,0 +1,318 @@
+NULL — EPISODE 101 — "THE MUSEUM OF UNLIVED LIVES"
+DIALOGUE & CAPTION LIST (recording script + subtitle source)
+Status: FINAL DRAFT FOR APPROVAL — do not record final takes until approved.
+Format: ID | TIMECODE (mm:ss.f, target) | SHOT | SPEAKER | DELIVERY | LINE
+SYSTEM lines are ON-SCREEN TEXT ONLY (no voice). Chime: 880 Hz sine, 120 ms, -18 dB.
+MIRA is recorded with phone EQ (band-pass 300–3400 Hz) in post, not at source.
+====================================================================================================
+
+--- SHOT 01-002 @ 00:06 (INSERT) ---
+D001 | 00:07.3 | 01-002 | NULL (V.O.) | calm, intimate, slightly too composed
+      There's a moment, just before you choose, when every option is still alive.
+
+--- SHOT 01-003 @ 00:10 (MS) ---
+D002 | 00:12.7 | 01-003 | NULL (V.O.) | fond, almost confessional
+      I like it there. It's the only place where nothing has been lost yet.
+
+--- SHOT 01-007 @ 00:39 (MS) ---
+D003 | 00:40.2 | 01-007 | NULL | to no one; mild irritation
+      I'm in the middle of something.
+S001 | 00:42.6 | 01-007 | SYSTEM [TEXT] | chime
+      YES. YOU ARE.
+
+--- SHOT 02-011 @ 01:01 (MS) ---
+D004 | 01:02.3 | 02-011 | VOID | bored concierge
+      Coat?
+D005 | 01:04.9 | 02-011 | NULL | polite, firm
+      I'm not staying.
+D006 | 01:07.4 | 02-011 | VOID | flat, unbothered
+      Nobody's staying. Coat.
+
+--- SHOT 02-012 @ 01:10 (INSERT→MS) ---
+D007 | 01:10.8 | 02-012 | NULL | peering at ticket
+      Zero?
+D008 | 01:12.3 | 02-012 | VOID | as if obvious
+      Number of visits.
+D009 | 01:13.9 | 02-012 | NULL | pedantic
+      Then it should say one.
+D010 | 01:15.4 | 02-012 | VOID | pleased with himself
+      Not till you leave.
+
+--- SHOT 02-014 @ 01:25 (2-SHOT) ---
+D011 | 01:26.1 | 02-014 | EVA | not looking up; to the plaque
+      They keep putting it back.
+D012 | 01:28.3 | 02-014 | NULL | —
+      Do you work here?
+D013 | 01:30.5 | 02-014 | EVA | amused offense
+      God, no. I'm a visitor. Different wing.
+D014 | 01:32.6 | 02-014 | NULL | earnest
+      Is any of this real?
+D015 | 01:34.8 | 02-014 | EVA | capping pen; dry
+      Is that the most interesting question you've got?
+
+--- SHOT 02-015 @ 01:37 (2-SHOT) ---
+D016 | 01:39.6 | 02-015 | NULL | after a beat; recalibrating
+      ...What's in the first gallery?
+D017 | 01:44.8 | 02-015 | EVA | standing; light, with a sting
+      You. Doing better.
+
+--- SHOT 03-018 @ 02:06 (2-SHOT) ---
+D018 | 02:07.1 | 03-018 | NULL | quiet recognition
+      I filled that form out. Every line.
+D019 | 02:09.3 | 03-018 | EVA | —
+      And?
+D020 | 02:11.5 | 03-018 | NULL | —
+      I didn't sign it. I thought I'd sleep on it.
+D021 | 02:13.6 | 03-018 | EVA | deadpan
+      How'd you sleep?
+D022 | 02:15.8 | 03-018 | NULL | honest, slightly embarrassed
+      Well, actually.
+
+--- SHOT 03-019 @ 02:18 (MS) ---
+D023 | 02:19.6 | 03-019 | VOID | dreamy salesman
+      Imagine the view, though.
+D024 | 02:22.8 | 03-019 | EVA | without looking; slaps his hand
+      Rule one.
+
+--- SHOT 03-022 @ 02:44 (2-SHOT) ---
+D025 | 02:45.3 | 03-022 | NULL | trying for lightness
+      Reasonable price, for the moon.
+D026 | 02:48.0 | 03-022 | EVA | —
+      You're reading them like receipts.
+D027 | 02:50.7 | 03-022 | NULL | —
+      What are they?
+D028 | 02:53.3 | 03-022 | EVA | simple; no weight added
+      Obituaries.
+
+--- SHOT 03-024 @ 03:04 (2-SHOT) ---
+D029 | 03:05.1 | 03-024 | NULL | breezy denial
+      This one's a mistake. I never really wanted to play.
+S002 | 03:07.3 | 03-024 | SYSTEM [TEXT] | chime; lower third
+      CORRECTION: AGES 9 TO 14.
+D030 | 03:09.6 | 03-024 | EVA | genuinely delighted
+      It fact-checks you?
+D031 | 03:11.8 | 03-024 | NULL | resigned
+      Apparently.
+
+--- SHOT 03-025 @ 03:14 (MS) ---
+D032 | 03:16.7 | 03-025 | VOID | quick, covering
+      Ignore that.
+
+--- SHOT 03-026 @ 03:22 (MCU) ---
+D033 | 03:26.7 | 03-026 | NULL | quiet; true; no chime follows
+      I'd have liked to be good at something that much.
+
+--- SHOT 03-028 @ 03:44 (MS) ---
+D034 | 03:44.9 | 03-028 | VOID (CROWD) | adoring, layered x6
+      We love you! You're incredible!
+D035 | 03:46.7 | 03-028 | VOID (CROWD BLOB) | stage whisper
+      He's exhausting.
+D036 | 03:48.4 | 03-028 | NULL | wistful
+      Everyone loves him.
+D037 | 03:50.2 | 03-028 | EVA | —
+      Look at their eyes.
+
+--- SHOT 03-031 @ 04:06 (2-SHOT) ---
+D038 | 04:07.8 | 03-031 | NULL | noticing her, finally
+      You haven't lifted a single one.
+D039 | 04:11.3 | 03-031 | EVA | practiced line
+      I don't read the price of things I'm not buying.
+D040 | 04:14.9 | 03-031 | NULL | sincere
+      That sounds wise.
+D041 | 04:18.4 | 03-031 | EVA | self-aware, a little sad
+      It's cowardice with good posture.
+
+--- SHOT 04-033 @ 04:30 (2-SHOT) ---
+D042 | 04:31.2 | 04-033 | NULL | almost smiling
+      These are cheap.
+D043 | 04:33.6 | 04-033 | EVA | —
+      These are the ones people walk past.
+
+--- SHOT 04-036 @ 04:52 (2-SHOT) ---
+D044 | 04:53.2 | 04-036 | NULL | dismissive, defensive
+      That's not a life. That's a phone call.
+D045 | 04:55.6 | 04-036 | EVA | gentle
+      Most lives are.
+
+--- SHOT 04-037 @ 04:58 (MS → whip) ---
+D046 | 04:59.6 | 04-037 | NULL | unsettled
+      It's still 4:12.
+D047 | 05:02.8 | 04-037 | EVA | —
+      Nothing moves in here. That's the appeal.
+
+--- SHOT 04-038 @ 05:06 (2-SHOT) ---
+D048 | 05:07.6 | 04-038 | NULL | —
+      Then how is it acquired already?
+D049 | 05:10.8 | 04-038 | EVA | careful; beat before last sentence
+      It isn't. It's anticipated. ... SYSTEM's watched you hesitate before.
+
+--- SHOT 04-039 @ 05:14 (MCU) ---
+D050 | 05:15.6 | 04-039 | NULL | forced casual
+      It doesn't matter. She never calls about anything important.
+S003 | 05:18.7 | 04-039 | SYSTEM [TEXT] | chime; holds 4 seconds
+      CORRECTION: MARCH 14, 2019.
+D051 | 05:21.8 | 04-039 | EVA | carefully
+      What happened in March 2019?
+D052 | 05:24.9 | 04-039 | NULL | clipped; the closest he comes to anger
+      Nothing I'm going to discuss with a sign.
+
+--- SHOT 04-040 @ 05:28 (MS) ---
+D053 | 05:30.0 | 04-040 | VOID | bursting in; game-show energy
+      Okay! Lot of feelings in this corridor. Let's talk options. One exchange per visit. Astronaut's still available. Prodigy, lightly used. Why would you settle for a phone call?
+D054 | 05:34.0 | 04-040 | NULL | grasping
+      Where's mine? The one I'm actually going to have.
+D055 | 05:38.0 | 04-040 | VOID | conspiratorial, delighted
+      Oh, the real one's in the back.
+
+--- SHOT 04-042 @ 05:50 (2-SHOT) ---
+D056 | 05:51.1 | 04-042 | EVA | —
+      I wouldn't.
+D057 | 05:53.3 | 04-042 | NULL | —
+      Have you been in?
+D058 | 05:55.5 | 04-042 | EVA | —
+      Once.
+D059 | 05:57.6 | 04-042 | NULL | —
+      And?
+D060 | 05:59.8 | 04-042 | EVA | closes the subject
+      I'm not allowed back.
+
+--- SHOT 05-043 @ 06:02 (WS) ---
+S004 | 06:04.2 | 05-043 | SYSTEM [TEXT] | chime
+      STAFF ONLY.
+S005 | 06:08.7 | 05-043 | SYSTEM [TEXT] | chime, lower
+      PLEASE TURN BACK.
+S006 | 06:13.1 | 05-043 | SYSTEM [TEXT] | chime, lower
+      THIS MEANS YOU.
+S007 | 06:17.6 | 05-043 | SYSTEM [TEXT] | chime, lowest; small type
+      FINE.
+
+--- SHOT 06-045 @ 06:32 (MS) ---
+D061 | 06:33.2 | 06-045 | NULL | reading labels; sinking
+      These aren't lives.
+D062 | 06:35.6 | 06-045 | VOID | casual
+      They're almosts. Storage is cheap.
+
+--- SHOT 06-048 @ 06:56 (2-SHOT) ---
+D063 | 06:57.6 | 06-048 | NULL | reading the strip
+      "Declined."
+D064 | 07:00.8 | 06-048 | VOID | helpful, cruel by accident
+      Or "deferred." "Detached." They've got a lot of D-words.
+
+--- SHOT 06-049 @ 07:04 (MCU) ---
+D065 | 07:05.6 | 06-049 | NULL | slow realization
+      This isn't my future. ... It's now. They're building now.
+D066 | 07:08.7 | 06-049 | NULL | working it out aloud
+      Rule three. Lives are acquired when they're no longer in use. I'm not using it. I'm standing in a museum looking at the ones I didn't use either.
+D067 | 07:11.8 | 06-049 | NULL | horror with a little laugh in it
+      I'm not visiting. I'm stocking it.
+D068 | 07:14.9 | 06-049 | EVA | from the doorway; quiet
+      There it is.
+
+--- SHOT 06-051 @ 07:26 (2-SHOT (mirror)) ---
+D069 | 07:27.5 | 06-051 | NULL | accusing
+      You brought me here.
+D070 | 07:30.4 | 06-051 | VOID (AS NULL) | plain voice; no salesman
+      You brought you here. I just held the door.
+D071 | 07:33.3 | 06-051 | NULL | —
+      You're the temptation. The astronaut, the applause—
+D072 | 07:36.3 | 06-051 | VOID (AS NULL) | tired, honest
+      I'm the part of you that wanted ten more seconds with that thought.
+D073 | 07:39.2 | 06-051 | VOID (AS NULL) | almost tender
+      It was a good thought. Do you know how rarely you have a good thought? And she always calls right in the middle of one.
+D074 | 07:42.1 | 06-051 | NULL | weak defense
+      She calls once a week.
+D075 | 07:45.1 | 06-051 | VOID (AS NULL) | dry; it lands as a joke and a truth
+      And you have a good thought about once a week. That's the whole problem.
+
+--- SHOT 06-052 @ 07:48 (MS) ---
+D076 | 07:51.3 | 06-052 | VOID (AS NULL) | gently
+      So use the exchange. Take the moon. This one goes on the shelf, and some other you gets to feel bad about it.
+
+--- SHOT 06-053 @ 07:58 (MCU → MS) ---
+D077 | 07:59.8 | 06-053 | NULL | —
+      What happens to you if I go back?
+D078 | 08:03.3 | 06-053 | VOID (AS NULL) | no self-pity
+      Same as always. You pretend I'm not there.
+D079 | 08:06.9 | 06-053 | NULL | after a long moment
+      ...What if I didn't?
+D080 | 08:10.4 | 06-053 | NULL | each 'want' a separate breath
+      I want to finish the thought. That's true. I want to be... good at something that much. That's true. ... And I want to answer my sister.
+
+--- SHOT 06-054 @ 08:14 (CU) ---
+D081 | 08:16.0 | 06-054 | VOID | tiny, surprised
+      Huh.
+
+--- SHOT 06-055 @ 08:20 (WS) ---
+S008 | 08:22.7 | 06-055 | SYSTEM [TEXT] | chime
+      THE MUSEUM CLOSES WHEN THE VISITOR DECIDES.
+
+--- SHOT 06-056 @ 08:28 (2-SHOT (across threshold)) ---
+D082 | 08:28.9 | 06-056 | NULL | —
+      Come with me.
+D083 | 08:30.8 | 06-056 | EVA | light; deflecting
+      Different wing.
+D084 | 08:32.7 | 06-056 | NULL | —
+      What happened when you came in here?
+D085 | 08:34.5 | 06-056 | EVA | long beat first; true and incomplete
+      I touched something.
+D086 | 08:36.4 | 06-056 | EVA | brisk kindness
+      Go on. You're holding up the lights.
+D087 | 08:38.3 | 06-056 | NULL | —
+      How do I leave?
+D088 | 08:40.1 | 06-056 | EVA | holds up one finger
+      Rule one.
+
+--- SHOT 07-062 @ 09:10 (MCU) ---
+D089 | 09:11.2 | 07-062 | MIRA (V.O.) [PHONE] | teasing, not hurt
+      You declined me.
+D090 | 09:13.7 | 07-062 | NULL | —
+      I was finishing a sentence.
+D091 | 09:16.2 | 07-062 | MIRA (V.O.) [PHONE] | —
+      Did you finish it?
+D092 | 09:18.6 | 07-062 | NULL | —
+      Yes.
+D093 | 09:21.1 | 07-062 | MIRA (V.O.) [PHONE] | —
+      Was it good?
+D094 | 09:23.5 | 07-062 | NULL | looking at the note; honest
+      It's okay.
+
+--- SHOT 07-063 @ 09:26 (MCU) ---
+D095 | 09:27.4 | 07-063 | MIRA (V.O.) [PHONE] | laughing, then rapid
+      Okay. Listen. I'm in Mom's garage. I found your old keyboard. Do you want it, or can I sell it? Some guy offered forty dollars.
+D096 | 09:30.2 | 07-063 | NULL | faintly offended
+      Forty.
+D097 | 09:32.9 | 07-063 | MIRA (V.O.) [PHONE] | —
+      It's missing middle C.
+D098 | 09:35.7 | 07-063 | NULL | beat; decided
+      Keep it. I'll come Sunday.
+D099 | 09:38.5 | 07-063 | MIRA (V.O.) [PHONE] | suspicious
+      You hate Sundays.
+D100 | 09:41.2 | 07-063 | NULL | small smile in voice
+      I'll play around it.
+
+--- SHOT 07-064 @ 09:44 (MS) ---
+D101 | 09:46.7 | 07-064 | MIRA (V.O.) [PHONE] | pause; soft
+      That's the most you thing you've ever said.
+
+--- SHOT 07-066 @ 09:58 (WS) ---
+D102 | 10:00.4 | 07-066 | NULL (V.O.) | narrator-smooth; unreliable
+      So. I answered.
+S009 | 10:05.3 | 07-066 | SYSTEM [TEXT] | chime; over real world (non-diegetic)
+      CORRECTION: HE DECLINED. THEN CALLED BACK. 38 SECONDS LATER.
+D103 | 10:10.1 | 07-066 | NULL (V.O.) | conceding, amused
+      ...Same thing, eventually.
+
+====================================================================================================
+LINE COUNT BY CHARACTER
+  EVA: 26
+  MIRA: 7
+  NULL: 51
+  SYSTEM: 9
+  VOID: 19
+
+RECORDING NOTES
+  NULL  — record dry, close mic, low energy; VO lines a touch warmer than on-screen lines.
+  VOID  — record twice: 'salesman' pass and 'plain' pass; D070–D078 use the plain pass only.
+  EVA   — never push for laughs; the jokes are in the timing.
+  MIRA  — record standing, walking around (she's in a garage); allow overlaps/ad-libs on D095.
+  CROWD — D034 layered from VOID actor x6 with pitch ±3 semitones.
